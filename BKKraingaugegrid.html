@@ -219,6 +219,12 @@
 :root[data-theme="light"] ::-webkit-scrollbar-track{background:var(--card2)!important}
 :root[data-theme="light"] ::-webkit-scrollbar-thumb{background:var(--bd)!important}
 </style>
+<style>
+/* Live tiles: darkened in the page's default dark look, normal in light mode (static backup image unchanged). */
+#map .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.92) contrast(.9)}
+:root[data-theme="light"] #map .leaflet-tile-pane{filter:none}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]) #map .leaflet-tile-pane{filter:none}}
+</style>
 </head>
 <body class="min-h-screen flex flex-col">
 
@@ -596,7 +602,7 @@
             
             APP_STATE.map = L.map('map', {
                 zoomControl: false,
-                attributionControl: false
+                attributionControl: true
             }).setView(bkkCenter, 11);
 
             // Add Zoom Control at top-left
@@ -607,7 +613,16 @@
                 [13.50, 100.25], // South-West Lat, Lon corner
                 [13.98, 100.90]  // North-East Lat, Lon corner
             ];
-            L.imageOverlay('bangkok_map.png', imageBounds, { opacity: 0.95 }).addTo(APP_STATE.map);
+            // Backup map: the static image sits BELOW the live tiles (pane z-index 150 < tile pane 200), so any tile
+            // that has not loaded, or fails, is transparent and the static image shows through.
+            APP_STATE.map.createPane('staticPane').style.zIndex = 150;
+            L.imageOverlay('bangkok_map.png', imageBounds, { opacity: 0.95, pane: 'staticPane' }).addTo(APP_STATE.map);
+            const BLANK_TILE = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
+            const liveTiles = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                maxZoom: 18, bounds: imageBounds, errorTileUrl: BLANK_TILE,
+                attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+            }).addTo(APP_STATE.map);
+            L.control.layers(null, { 'Live map': liveTiles }, { collapsed: true, position: 'topright' }).addTo(APP_STATE.map);   // untick = static image only
 
             // Create Layer Group for dynamic weather markers
             APP_STATE.markersGroup = L.layerGroup().addTo(APP_STATE.map);
