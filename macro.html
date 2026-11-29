@@ -30,6 +30,9 @@
 .mini .pill{margin-top:4px}
 .threecol{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}
 .threecol .mini b{display:block;font-size:1.1rem}
+/* Dark mode: the static backup image is darkened like the live tiles (bkk.css does the tiles). */
+:root[data-theme="dark"] #map .leaflet-staticPane-pane{filter:invert(1) hue-rotate(180deg) brightness(.92) contrast(.9)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) #map .leaflet-staticPane-pane{filter:invert(1) hue-rotate(180deg) brightness(.92) contrast(.9)}}
 </style>
 </head>
 <body>
@@ -593,7 +596,7 @@
             L.imageOverlay('IOD_ENSO_map.png', mapImageBounds, { pane: 'staticPane' }).addTo(APP_STATE.map);
             const BLANK_TILE = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
             const liveTiles = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-                maxZoom: 7, bounds: mapImageBounds, errorTileUrl: BLANK_TILE,    // ocean scale: no need to zoom to street level
+                maxZoom: 7, errorTileUrl: BLANK_TILE,    // ocean scale: no need to zoom to street level (no 'bounds': it breaks tiles past 180 degrees)
                 attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
             }).addTo(APP_STATE.map);
             L.control.layers(null, { 'Live map': liveTiles }, { collapsed: true, position: 'topright' }).addTo(APP_STATE.map);   // untick = static image only
