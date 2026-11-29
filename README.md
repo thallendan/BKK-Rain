@@ -8,9 +8,10 @@ Actions and AWS, written to JSON files, and read by the pages in the browser. Th
 | Hub `index.html` | BKK-Rain | `status.json` |
 | Macro climate `macro.html` | BKK-Rain | `data.json` |
 | Monsoon winds `BKKmonsoon.html` | BKK-Rain | `monsoon.json` |
+| Roads `roads.html` | BKK-Rain | `road-flood-latest.json` (CloudFront) |
 | Rain gauges `BKKraingaugegrid.html` | BKK-Rain | `bma-rain-latest.json`, `outlying-rain-latest.json` (CloudFront) |
 | HydroView `HydroView.html` | BKK-Canal | `data.json`, `monsoon.json`, `klongmap-latest.json`, `master_water_level_data.json` |
-| Klongs `localKlongsV.html` | BKK-Canal | `klongmap-latest.json` (CloudFront) |
+| Klongs `localKlongsV.html` | BKK-Canal | `klongmap-latest.json`, `road-flood-latest.json` (CloudFront) |
 
 Shared by all pages (BKK-Rain): `bkk-nav.js` (nav bar and light/dark button), `bkk.css` (shared look),
 `bkk-tokens.css` (colour variables; imported by `bkk.css`, deploy it first).
@@ -62,6 +63,13 @@ watergate counts, and the BMA roadside flood sensors that are wet. Sources run i
 file). Dead sources were removed; `retired_sources` in the file says why (the old `chaophraya_full` page timed out,
 the dam and tide pages returned nothing usable or "Request Rejected", and three BMA endpoints were 404). Dams and the
 Pak Nam tide come from `data.json`. The code is kept here as a copy; the Lambda itself is deployed in AWS.
+
+## Maps
+
+The klongs, rain gauges and macro maps draw live OpenStreetMap tiles over the project's own static map image (`bangna_local_map.png`,
+`bangkok_map.png`, `IOD_ENSO_map.png`). The image sits underneath, so any tile that fails leaves the static map showing. A
+"Live map" box on each map turns the tiles off. OSM's tile server is a donated, best-effort service (attribution is shown); if it
+ever becomes a problem, swap the tile URL for a self-hosted Protomaps file.
 
 ## Deploying changes
 
