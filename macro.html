@@ -576,7 +576,7 @@
 
             APP_STATE.map = L.map('map', {
                 zoomControl: true,
-                attributionControl: false,
+                attributionControl: true,
                 maxBounds: mapImageBounds,
                 maxBoundsViscosity: 0.8,
                 scrollWheelZoom: false,
@@ -587,7 +587,16 @@
 
             APP_STATE.map.fitBounds(mapImageBounds);
 
-            L.imageOverlay('IOD_ENSO_map.png', mapImageBounds).addTo(APP_STATE.map);
+            // Backup map: the static image sits BELOW the live tiles (pane z-index 150 < tile pane 200), so any tile
+            // that has not loaded, or fails, is transparent and the static image shows through.
+            APP_STATE.map.createPane('staticPane').style.zIndex = 150;
+            L.imageOverlay('IOD_ENSO_map.png', mapImageBounds, { pane: 'staticPane' }).addTo(APP_STATE.map);
+            const BLANK_TILE = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
+            const liveTiles = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                maxZoom: 7, bounds: mapImageBounds, errorTileUrl: BLANK_TILE,    // ocean scale: no need to zoom to street level
+                attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+            }).addTo(APP_STATE.map);
+            L.control.layers(null, { 'Live map': liveTiles }, { collapsed: true, position: 'topright' }).addTo(APP_STATE.map);   // untick = static image only
 
             APP_STATE.pixelLayerGroup = L.layerGroup().addTo(APP_STATE.map);
             APP_STATE.mjoLayerGroup = L.layerGroup().addTo(APP_STATE.map);
