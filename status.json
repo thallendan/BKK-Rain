@@ -40,11 +40,11 @@
       "value": "0",
       "detail": "of 242 active sensors",
       "level": "normal",
-      "updated_utc": "2026-11-30T06:00:00Z",
+      "updated_utc": "2026-11-30T07:00:00Z",
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-11-30T07:05:16Z",
+  "generated_utc": "2026-11-30T07:10:20Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions",
@@ -97,7 +97,7 @@
         "Outlying rain: 0 of 479 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-11-30T07:00:00Z",
+      "updated_utc": "2026-11-30T07:05:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -117,7 +117,7 @@
         "C.2 Nakhon Sawan 18.03 m MSL, flow 501 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-11-30T07:00:39Z",
+      "updated_utc": "2026-11-30T07:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
