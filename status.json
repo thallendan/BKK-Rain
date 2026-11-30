@@ -44,11 +44,13 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-11-30T04:18:23Z",
+  "generated_utc": "2026-11-30T04:20:19Z",
   "overall": {
     "level": "warning",
-    "headline": "Warning: significant conditions",
-    "not_current": []
+    "headline": "Warning: significant conditions (1 feed stale or unavailable)",
+    "not_current": [
+      "klongs"
+    ]
   },
   "sites": {
     "macro": {
@@ -133,7 +135,7 @@
       "ok": true,
       "updated_utc": "2026-11-30T03:35:00Z",
       "max_age_min": 45,
-      "stale": false,
+      "stale": true,
       "metrics": {
         "critical": 0,
         "warning": 0,
