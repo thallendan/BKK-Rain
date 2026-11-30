@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "0 mm/h",
-      "detail": "0 of 117 gauges wet",
+      "detail": "0 of 125 gauges wet",
       "level": "normal"
     },
     {
@@ -21,9 +21,9 @@
       "id": "tide",
       "site": "macro",
       "label": "Pak Nam tide",
-      "value": "+1.06 m",
-      "detail": "surge risk moderate",
-      "level": "watch"
+      "value": "+0.96 m",
+      "detail": "surge risk low",
+      "level": "normal"
     },
     {
       "id": "klongs",
@@ -40,88 +40,88 @@
       "value": "0",
       "detail": "of 243 active sensors",
       "level": "normal",
-      "updated_utc": "2026-11-30T09:00:00Z",
+      "updated_utc": "2026-11-30T10:00:00Z",
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-11-30T10:00:35Z",
+  "generated_utc": "2026-11-30T10:05:18Z",
   "overall": {
-    "level": "watch",
-    "headline": "Watch: elevated conditions",
+    "level": "normal",
+    "headline": "All current feeds normal",
     "not_current": []
   },
   "sites": {
     "macro": {
-      "level": "watch",
-      "headline": "Monsoon -51% drier · 4-dam 75% · Pak Nam +1.06 m",
+      "level": "normal",
+      "headline": "Monsoon -51% drier · 4-dam 75% · Pak Nam +0.96 m",
       "details": [
         "Bangkok-zone net teleconnection anomaly -51.2%",
         "MJO phase 2 (amp 1.20)",
         "Nino 3.4 +3.25 C",
         "Chao Phraya 4-dam storage 75.2%",
         "Near full (95%+): pasak, srinagarind",
-        "Pak Nam tide +1.060 m MSL, surge risk MODERATE"
+        "Pak Nam tide +0.960 m MSL, surge risk LOW"
       ],
       "ok": true,
-      "updated_utc": "2026-11-30T09:30:38Z",
+      "updated_utc": "2026-11-30T10:01:03Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "tide_msl": 1.06,
-        "surge_risk": "MODERATE"
+        "tide_msl": 0.96,
+        "surge_risk": "LOW"
       },
-      "level_since_utc": "2026-11-30T06:35:17Z"
+      "level_since_utc": "2026-11-30T10:05:18Z"
     },
     "monsoon": {
       "level": "normal",
-      "headline": "E 9.5 m/s · 0 mm next 24 h · no cyclone",
+      "headline": "E 9.7 m/s · 0 mm next 24 h · no cyclone",
       "details": [
-        "Regime E, 850 hPa wind 9.5 m/s",
+        "Regime E, 850 hPa wind 9.7 m/s",
         "Model rain for Bangkok, next 24 h: 0 mm"
       ],
       "ok": true,
-      "updated_utc": "2026-11-30T09:00:27Z",
+      "updated_utc": "2026-11-30T10:00:29Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "rain24": 0.5
+        "rain24": 0.4
       },
       "level_since_utc": "2026-11-24T14:15:22Z"
     },
     "gauges": {
       "level": "normal",
-      "headline": "0 of 117 gauges wet",
+      "headline": "0 of 125 gauges wet",
       "details": [
-        "117 of 128 gauges fresh",
+        "125 of 128 gauges fresh",
         "Heaviest 1 h: 0.0 mm; heaviest 24 h: 1.0 mm",
         "Outlying rain: 0 of 478 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-11-30T09:55:00Z",
+      "updated_utc": "2026-11-30T10:00:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
         "max_1h": 0.0,
         "wet": 0,
-        "fresh": 117
+        "fresh": 125
       },
       "level_since_utc": "2026-11-30T01:30:28Z"
     },
     "hydro": {
-      "level": "watch",
-      "headline": "klong nodes normal · Pak Nam +1.06 m",
+      "level": "normal",
+      "headline": "klong nodes normal · Pak Nam +0.96 m",
       "details": [
         "15 of 15 klong nodes found, 0 offline",
-        "Pak Nam +1.060 m MSL, surge risk MODERATE",
+        "Pak Nam +0.960 m MSL, surge risk LOW",
         "Dams near full (95%+): pasak, srinagarind",
         "C.2 Nakhon Sawan 18.03 m MSL, flow 501 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-11-30T09:30:38Z",
+      "updated_utc": "2026-11-30T10:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
-      "level_since_utc": "2026-11-30T06:35:17Z"
+      "level_since_utc": "2026-11-30T10:05:18Z"
     },
     "klongs": {
       "level": "normal",
