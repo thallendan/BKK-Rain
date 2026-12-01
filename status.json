@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "0 mm/h",
-      "detail": "0 of 124 gauges wet",
+      "detail": "0 of 125 gauges wet",
       "level": "normal"
     },
     {
@@ -21,7 +21,7 @@
       "id": "tide",
       "site": "macro",
       "label": "Pak Nam tide",
-      "value": "+1.36 m",
+      "value": "+1.39 m",
       "detail": "surge risk moderate",
       "level": "watch"
     },
@@ -40,84 +40,86 @@
       "value": "0",
       "detail": "of 243 active sensors",
       "level": "normal",
-      "updated_utc": "2026-12-01T04:00:00Z",
+      "updated_utc": "2026-12-01T05:00:00Z",
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-01T05:00:30Z",
+  "generated_utc": "2026-12-01T05:05:18Z",
   "overall": {
     "level": "watch",
-    "headline": "Watch: elevated conditions",
-    "not_current": []
+    "headline": "Watch: elevated conditions (1 feed stale or unavailable)",
+    "not_current": [
+      "klongs"
+    ]
   },
   "sites": {
     "macro": {
       "level": "watch",
-      "headline": "Monsoon -51% drier · 4-dam 75% · Pak Nam +1.36 m",
+      "headline": "Monsoon -51% drier · 4-dam 75% · Pak Nam +1.39 m",
       "details": [
         "Bangkok-zone net teleconnection anomaly -51.0%",
         "MJO phase 2 (amp 1.16)",
         "Nino 3.4 +3.25 C",
         "Chao Phraya 4-dam storage 75.2%",
         "Near full (95%+): pasak, srinagarind",
-        "Pak Nam tide +1.360 m MSL, surge risk MODERATE"
+        "Pak Nam tide +1.390 m MSL, surge risk MODERATE"
       ],
       "ok": true,
-      "updated_utc": "2026-12-01T04:30:42Z",
+      "updated_utc": "2026-12-01T05:00:43Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "tide_msl": 1.36,
+        "tide_msl": 1.39,
         "surge_risk": "MODERATE"
       },
       "level_since_utc": "2026-12-01T03:05:27Z"
     },
     "monsoon": {
       "level": "normal",
-      "headline": "E 9.0 m/s · 3 mm next 24 h · no cyclone",
+      "headline": "E 8.8 m/s · 3 mm next 24 h · no cyclone",
       "details": [
-        "Regime E, 850 hPa wind 9.0 m/s",
+        "Regime E, 850 hPa wind 8.8 m/s",
         "Model rain for Bangkok, next 24 h: 3 mm"
       ],
       "ok": true,
-      "updated_utc": "2026-12-01T04:00:25Z",
+      "updated_utc": "2026-12-01T05:00:27Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "rain24": 3.0
+        "rain24": 3.1
       },
       "level_since_utc": "2026-11-24T14:15:22Z"
     },
     "gauges": {
       "level": "watch",
-      "headline": "0 of 124 gauges wet · rain approaching",
+      "headline": "0 of 125 gauges wet · rain approaching",
       "details": [
-        "124 of 128 gauges fresh",
+        "125 of 128 gauges fresh",
         "Heaviest 1 h: 0.0 mm; heaviest 24 h: 0.0 mm",
         "Outlying rain: 1 of 503 stations wet, 0 heavy, rain approaching"
       ],
       "ok": true,
-      "updated_utc": "2026-12-01T04:55:00Z",
+      "updated_utc": "2026-12-01T05:00:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
         "max_1h": 0.0,
         "wet": 0,
-        "fresh": 124
+        "fresh": 125
       },
       "level_since_utc": "2026-12-01T04:45:21Z"
     },
     "hydro": {
       "level": "watch",
-      "headline": "klong nodes normal · Pak Nam +1.36 m",
+      "headline": "klong nodes normal · Pak Nam +1.39 m",
       "details": [
         "15 of 15 klong nodes found, 0 offline",
-        "Pak Nam +1.360 m MSL, surge risk MODERATE",
+        "Pak Nam +1.390 m MSL, surge risk MODERATE",
         "Dams near full (95%+): pasak, srinagarind",
-        "C.2 Nakhon Sawan 18.10 m MSL, flow 521 m3/s"
+        "C.2 Nakhon Sawan 18.11 m MSL, flow 524 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-01T04:30:42Z",
+      "updated_utc": "2026-12-01T05:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
@@ -133,7 +135,7 @@
       "ok": true,
       "updated_utc": "2026-12-01T04:20:00Z",
       "max_age_min": 45,
-      "stale": false,
+      "stale": true,
       "metrics": {
         "critical": 0,
         "warning": 0,
