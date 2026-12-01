@@ -38,13 +38,13 @@
       "site": null,
       "label": "Flooded road sensors (BMA)",
       "value": "0",
-      "detail": "of 243 active sensors",
+      "detail": "of 242 active sensors",
       "level": "normal",
-      "updated_utc": "2026-12-01T06:00:00Z",
+      "updated_utc": "2026-12-01T07:00:00Z",
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-01T07:05:15Z",
+  "generated_utc": "2026-12-01T07:10:25Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions (1 feed stale or unavailable)",
@@ -99,7 +99,7 @@
         "Outlying rain: 0 of 494 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-01T06:55:00Z",
+      "updated_utc": "2026-12-01T07:05:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -119,7 +119,7 @@
         "C.2 Nakhon Sawan 18.12 m MSL, flow 527 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-01T07:00:47Z",
+      "updated_utc": "2026-12-01T07:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
