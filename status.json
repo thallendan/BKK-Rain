@@ -44,11 +44,13 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-01T04:35:16Z",
+  "generated_utc": "2026-12-01T04:40:20Z",
   "overall": {
     "level": "watch",
-    "headline": "Watch: elevated conditions",
-    "not_current": []
+    "headline": "Watch: elevated conditions (1 feed stale or unavailable)",
+    "not_current": [
+      "klongs"
+    ]
   },
   "sites": {
     "macro": {
@@ -92,12 +94,12 @@
       "level": "normal",
       "headline": "0 of 122 gauges wet",
       "details": [
-        "122 of 125 gauges fresh",
+        "122 of 126 gauges fresh",
         "Heaviest 1 h: 0.0 mm; heaviest 24 h: 0.0 mm",
         "Outlying rain data is stale"
       ],
       "ok": true,
-      "updated_utc": "2026-12-01T04:30:00Z",
+      "updated_utc": "2026-12-01T04:35:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -131,9 +133,9 @@
         "0 level sensors reporting offline (-99)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-01T04:20:00Z",
+      "updated_utc": "2026-12-01T03:20:00Z",
       "max_age_min": 45,
-      "stale": false,
+      "stale": true,
       "metrics": {
         "critical": 0,
         "warning": 0,
