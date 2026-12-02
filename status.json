@@ -44,7 +44,7 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-02T04:40:21Z",
+  "generated_utc": "2026-12-02T04:45:23Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions",
@@ -89,15 +89,15 @@
       "level_since_utc": "2026-11-24T14:15:22Z"
     },
     "gauges": {
-      "level": "normal",
-      "headline": "0 of 124 gauges wet",
+      "level": "watch",
+      "headline": "0 of 124 gauges wet · rain approaching",
       "details": [
         "124 of 127 gauges fresh",
         "Heaviest 1 h: 0.0 mm; heaviest 24 h: 0.5 mm",
-        "Outlying rain data is stale"
+        "Outlying rain: 3 of 508 stations wet, 0 heavy, rain approaching"
       ],
       "ok": true,
-      "updated_utc": "2026-12-02T04:35:00Z",
+      "updated_utc": "2026-12-02T04:40:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -105,7 +105,7 @@
         "wet": 0,
         "fresh": 124
       },
-      "level_since_utc": "2026-12-01T05:30:32Z"
+      "level_since_utc": "2026-12-02T04:45:23Z"
     },
     "hydro": {
       "level": "watch",
