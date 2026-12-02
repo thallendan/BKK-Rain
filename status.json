@@ -5,8 +5,8 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "9 mm/h",
-      "detail": "0 of 124 gauges wet",
+      "value": "0 mm/h",
+      "detail": "0 of 125 gauges wet",
       "level": "normal"
     },
     {
@@ -44,13 +44,11 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-02T07:20:23Z",
+  "generated_utc": "2026-12-02T07:25:20Z",
   "overall": {
     "level": "watch",
-    "headline": "Watch: elevated conditions (1 feed stale or unavailable)",
-    "not_current": [
-      "klongs"
-    ]
+    "headline": "Watch: elevated conditions",
+    "not_current": []
   },
   "sites": {
     "macro": {
@@ -92,20 +90,20 @@
     },
     "gauges": {
       "level": "normal",
-      "headline": "0 of 124 gauges wet · max 9 mm/h (Nong Chok)",
+      "headline": "0 of 125 gauges wet",
       "details": [
-        "124 of 128 gauges fresh",
-        "Heaviest 1 h: 9.0 mm; heaviest 24 h: 9.0 mm",
+        "125 of 128 gauges fresh",
+        "Heaviest 1 h: 0.0 mm; heaviest 24 h: 9.0 mm",
         "Outlying rain: 1 of 489 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-02T07:15:00Z",
+      "updated_utc": "2026-12-02T07:20:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 9.0,
+        "max_1h": 0.0,
         "wet": 0,
-        "fresh": 124
+        "fresh": 125
       },
       "level_since_utc": "2026-12-02T06:30:28Z"
     },
@@ -119,7 +117,7 @@
         "C.2 Nakhon Sawan 18.01 m MSL, flow 496 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-02T07:04:17Z",
+      "updated_utc": "2026-12-02T07:20:00Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
@@ -133,9 +131,9 @@
         "0 level sensors reporting offline (-99)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-02T06:20:00Z",
+      "updated_utc": "2026-12-02T07:20:00Z",
       "max_age_min": 45,
-      "stale": true,
+      "stale": false,
       "metrics": {
         "critical": 0,
         "warning": 0,
