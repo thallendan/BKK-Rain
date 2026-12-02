@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "0 mm/h",
-      "detail": "0 of 126 gauges wet",
+      "detail": "0 of 125 gauges wet",
       "level": "normal"
     },
     {
@@ -40,11 +40,11 @@
       "value": "0",
       "detail": "of 241 active sensors",
       "level": "normal",
-      "updated_utc": "2026-12-02T03:00:00Z",
+      "updated_utc": "2026-12-02T04:00:00Z",
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-02T04:05:16Z",
+  "generated_utc": "2026-12-02T04:10:20Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions (1 feed stale or unavailable)",
@@ -92,20 +92,20 @@
     },
     "gauges": {
       "level": "normal",
-      "headline": "0 of 126 gauges wet",
+      "headline": "0 of 125 gauges wet",
       "details": [
-        "126 of 129 gauges fresh",
+        "125 of 128 gauges fresh",
         "Heaviest 1 h: 0.0 mm; heaviest 24 h: 0.5 mm",
         "Outlying rain: 1 of 499 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-02T04:00:00Z",
+      "updated_utc": "2026-12-02T04:05:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
         "max_1h": 0.0,
         "wet": 0,
-        "fresh": 126
+        "fresh": 125
       },
       "level_since_utc": "2026-12-01T05:30:32Z"
     },
@@ -119,7 +119,7 @@
         "C.2 Nakhon Sawan 18.03 m MSL, flow 501 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-02T04:00:39Z",
+      "updated_utc": "2026-12-02T04:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
