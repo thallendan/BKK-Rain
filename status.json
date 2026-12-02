@@ -44,13 +44,11 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-02T02:20:20Z",
+  "generated_utc": "2026-12-02T02:25:21Z",
   "overall": {
     "level": "normal",
-    "headline": "All current feeds normal (1 feed stale or unavailable)",
-    "not_current": [
-      "klongs"
-    ]
+    "headline": "All current feeds normal",
+    "not_current": []
   },
   "sites": {
     "macro": {
@@ -119,7 +117,7 @@
         "C.2 Nakhon Sawan 18.04 m MSL, flow 504 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-02T02:04:17Z",
+      "updated_utc": "2026-12-02T02:20:00Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
@@ -133,9 +131,9 @@
         "0 level sensors reporting offline (-99)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-02T01:20:00Z",
+      "updated_utc": "2026-12-02T02:20:00Z",
       "max_age_min": 45,
-      "stale": true,
+      "stale": false,
       "metrics": {
         "critical": 0,
         "warning": 0,
