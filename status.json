@@ -44,7 +44,7 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-02T13:45:22Z",
+  "generated_utc": "2026-12-02T13:50:21Z",
   "overall": {
     "level": "warning",
     "headline": "Warning: significant conditions",
@@ -90,18 +90,18 @@
     },
     "gauges": {
       "level": "normal",
-      "headline": "0 of 127 gauges wet · max 0 mm/h (Prawet)",
+      "headline": "0 of 127 gauges wet",
       "details": [
         "127 of 130 gauges fresh",
-        "Heaviest 1 h: 0.5 mm; heaviest 24 h: 9.0 mm",
+        "Heaviest 1 h: 0.0 mm; heaviest 24 h: 9.0 mm",
         "Outlying rain: 1 of 504 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-02T13:40:00Z",
+      "updated_utc": "2026-12-02T13:45:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 0.5,
+        "max_1h": 0.0,
         "wet": 0,
         "fresh": 127
       },
