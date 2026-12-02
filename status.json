@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "0 mm/h",
-      "detail": "0 of 127 gauges wet",
+      "detail": "0 of 126 gauges wet",
       "level": "normal"
     },
     {
@@ -44,10 +44,10 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-02T10:25:16Z",
+  "generated_utc": "2026-12-02T10:30:27Z",
   "overall": {
-    "level": "watch",
-    "headline": "Watch: elevated conditions (1 feed stale or unavailable)",
+    "level": "normal",
+    "headline": "All current feeds normal (1 feed stale or unavailable)",
     "not_current": [
       "klongs"
     ]
@@ -91,23 +91,23 @@
       "level_since_utc": "2026-11-24T14:15:22Z"
     },
     "gauges": {
-      "level": "watch",
-      "headline": "0 of 127 gauges wet · rain approaching",
+      "level": "normal",
+      "headline": "0 of 126 gauges wet",
       "details": [
-        "127 of 130 gauges fresh",
+        "126 of 130 gauges fresh",
         "Heaviest 1 h: 0.0 mm; heaviest 24 h: 9.0 mm",
-        "Outlying rain: 2 of 498 stations wet, 0 heavy, rain approaching"
+        "Outlying rain data is stale"
       ],
       "ok": true,
-      "updated_utc": "2026-12-02T10:20:00Z",
+      "updated_utc": "2026-12-02T10:25:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
         "max_1h": 0.0,
         "wet": 0,
-        "fresh": 127
+        "fresh": 126
       },
-      "level_since_utc": "2026-12-02T09:45:30Z"
+      "level_since_utc": "2026-12-02T10:30:27Z"
     },
     "hydro": {
       "level": "normal",
