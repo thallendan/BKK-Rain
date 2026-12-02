@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "0 mm/h",
-      "detail": "1 of 126 gauges wet",
+      "detail": "0 of 127 gauges wet",
       "level": "normal"
     },
     {
@@ -44,11 +44,13 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-02T13:00:33Z",
+  "generated_utc": "2026-12-02T13:05:24Z",
   "overall": {
     "level": "warning",
-    "headline": "Warning: significant conditions",
-    "not_current": []
+    "headline": "Warning: significant conditions (1 feed stale or unavailable)",
+    "not_current": [
+      "klongs"
+    ]
   },
   "sites": {
     "macro": {
@@ -63,7 +65,7 @@
         "Pak Nam tide +0.410 m MSL, surge risk LOW"
       ],
       "ok": true,
-      "updated_utc": "2026-12-02T12:30:35Z",
+      "updated_utc": "2026-12-02T13:00:41Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -74,36 +76,36 @@
     },
     "monsoon": {
       "level": "normal",
-      "headline": "NE 8.7 m/s · 0 mm next 24 h · no cyclone",
+      "headline": "NE 9.1 m/s · 0 mm next 24 h · no cyclone",
       "details": [
-        "Regime NE, 850 hPa wind 8.7 m/s",
+        "Regime NE, 850 hPa wind 9.1 m/s",
         "Model rain for Bangkok, next 24 h: 0 mm"
       ],
       "ok": true,
-      "updated_utc": "2026-12-02T12:00:31Z",
+      "updated_utc": "2026-12-02T13:00:31Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "rain24": 0
+        "rain24": 0.2
       },
       "level_since_utc": "2026-11-24T14:15:22Z"
     },
     "gauges": {
       "level": "normal",
-      "headline": "1 of 126 gauges wet · max 0 mm/h (Prawet)",
+      "headline": "0 of 127 gauges wet · max 0 mm/h (Prawet)",
       "details": [
-        "126 of 130 gauges fresh",
+        "127 of 130 gauges fresh",
         "Heaviest 1 h: 0.5 mm; heaviest 24 h: 9.0 mm",
         "Outlying rain: 2 of 499 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-02T12:55:00Z",
+      "updated_utc": "2026-12-02T13:00:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
         "max_1h": 0.5,
-        "wet": 1,
-        "fresh": 126
+        "wet": 0,
+        "fresh": 127
       },
       "level_since_utc": "2026-12-02T10:30:27Z"
     },
@@ -118,7 +120,7 @@
         "C.2 Nakhon Sawan 17.95 m MSL, flow 482 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-02T12:30:35Z",
+      "updated_utc": "2026-12-02T13:00:41Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
@@ -134,7 +136,7 @@
       "ok": true,
       "updated_utc": "2026-12-02T12:20:00Z",
       "max_age_min": 45,
-      "stale": false,
+      "stale": true,
       "metrics": {
         "critical": 0,
         "warning": 0,
