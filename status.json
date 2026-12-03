@@ -44,13 +44,11 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-03T13:20:19Z",
+  "generated_utc": "2026-12-03T13:25:19Z",
   "overall": {
     "level": "warning",
-    "headline": "Warning: significant conditions (1 feed stale or unavailable)",
-    "not_current": [
-      "klongs"
-    ]
+    "headline": "Warning: significant conditions",
+    "not_current": []
   },
   "sites": {
     "macro": {
@@ -99,7 +97,7 @@
         "Outlying rain: 0 of 492 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-03T13:15:00Z",
+      "updated_utc": "2026-12-03T13:20:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -120,7 +118,7 @@
         "C.2 Nakhon Sawan 17.93 m MSL, flow 478 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-03T13:04:17Z",
+      "updated_utc": "2026-12-03T13:20:00Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
@@ -134,9 +132,9 @@
         "0 level sensors reporting offline (-99)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-03T12:20:00Z",
+      "updated_utc": "2026-12-03T13:20:00Z",
       "max_age_min": 45,
-      "stale": true,
+      "stale": false,
       "metrics": {
         "critical": 0,
         "warning": 0,
