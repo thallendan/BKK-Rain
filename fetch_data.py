@@ -405,7 +405,17 @@ def parse_pacific_heat_content(body_text):
 
 TIDE_STATION_CODE = "GLF001"      # Fort Phrachulachomklao, Chao Phraya estuary (HII telemetry code)
 TIDE_MAX_AGE_HOURS = 6            # an older reading is reported as unavailable, never as "live"
-RIVER_STATION_CODES = ("C.2", "C.13", "CPY011")   # Nakhon Sawan, Chao Phraya Dam, Ayutthaya (HydroView nodes)
+# River stations HydroView draws, along the rivers that flow from the dams (codes as in the Thaiwater API).
+RIVER_STATION_CODES = (
+    "C.2", "C.13", "CPY011",             # Chao Phraya: Nakhon Sawan, Chao Phraya Dam, Ayutthaya
+    "HDA006", "C.7A", "C.12",            # Chao Phraya: Sing Buri, Bang Kaeo, Samsen (Bangkok)
+    "P.2A", "P.7A", "P.17",              # Ping (below Bhumibol Dam)
+    "N.27A", "N.7A", "N.67",             # Nan (below Sirikit and Naresuan)
+    "S.26",                              # Pasak, tailwater of Rama VI Barrage
+    "T.15", "T.1",                       # Tha Chin
+    "K.58", "K.10", "K.37", "K.35A", "K.3A", "K.11A", "K.55A", "MKG006",   # Kwai Noi, Kwai Yai and Mae Klong
+    "Ny.1B", "Kgt.3", "Kgt.1", "BPK003", "BPK001",        # Bang Pakong basin
+)
 
 
 def parse_thaiwater_tide(body_text):
@@ -467,9 +477,18 @@ def parse_thaiwater_tide(body_text):
             flow = float(row.get("discharge"))
         except (TypeError, ValueError):
             flow = None
+        def _n(v):
+            try:
+                return round(float(v), 3)
+            except (TypeError, ValueError):
+                return None
         river[code] = {"name": (st.get("tele_station_name") or {}).get("en") or code,
                        "level_msl": rl, "flow_cms": flow, "obs": obs,
-                       "situation_level": row.get("situation_level")}
+                       "situation_level": row.get("situation_level"),
+                       # channel geometry published for the station (metres above mean sea level)
+                       "left_bank": _n(st.get("left_bank")), "right_bank": _n(st.get("right_bank")),
+                       "bed_msl": _n(st.get("ground_level")), "min_bank": _n(st.get("min_bank")),
+                       "critical_msl": _n(st.get("critical_level_msl"))}
 
     return {
         "thaiwater_river_stations": {
