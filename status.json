@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "0 mm/h",
-      "detail": "0 of 125 gauges wet",
+      "detail": "0 of 124 gauges wet",
       "level": "normal"
     },
     {
@@ -44,11 +44,13 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-03T16:35:32Z",
+  "generated_utc": "2026-12-03T16:40:28Z",
   "overall": {
     "level": "warning",
-    "headline": "Warning: significant conditions",
-    "not_current": []
+    "headline": "Warning: significant conditions (1 feed stale or unavailable)",
+    "not_current": [
+      "klongs"
+    ]
   },
   "sites": {
     "macro": {
@@ -91,20 +93,20 @@
     },
     "gauges": {
       "level": "normal",
-      "headline": "0 of 125 gauges wet · max 0 mm/h (Thawi Watthana)",
+      "headline": "0 of 124 gauges wet · max 0 mm/h (Thawi Watthana)",
       "details": [
-        "125 of 130 gauges fresh",
+        "124 of 130 gauges fresh",
         "Heaviest 1 h: 0.5 mm; heaviest 24 h: 2.5 mm",
         "Outlying rain data is stale"
       ],
       "ok": true,
-      "updated_utc": "2026-12-03T16:30:00Z",
+      "updated_utc": "2026-12-03T16:35:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
         "max_1h": 0.5,
         "wet": 0,
-        "fresh": 125
+        "fresh": 124
       },
       "level_since_utc": "2026-12-03T08:30:28Z"
     },
@@ -112,7 +114,7 @@
       "level": "warning",
       "headline": "0 critical · 1 warning (Khlong Bang Phrom, Thanon Kanchanaphisek) · Pak Nam +0.31 m",
       "details": [
-        "Warning: Khlong Bang Phrom, Thanon Kanchanaphisek at 0.61 m (warning 0.6, critical 0.7)",
+        "Warning: Khlong Bang Phrom, Thanon Kanchanaphisek at 0.62 m (warning 0.6, critical 0.7)",
         "15 of 15 klong nodes found, 0 offline",
         "Pak Nam +0.310 m MSL, surge risk LOW",
         "Dams near full (95%+): pasak, srinagarind",
@@ -133,9 +135,9 @@
         "0 level sensors reporting offline (-99)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-03T16:20:00Z",
+      "updated_utc": "2026-12-03T15:20:00Z",
       "max_age_min": 45,
-      "stale": false,
+      "stale": true,
       "metrics": {
         "critical": 0,
         "warning": 0,
