@@ -5,7 +5,7 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "2 mm/h",
+      "value": "1 mm/h",
       "detail": "0 of 127 gauges wet",
       "level": "normal"
     },
@@ -44,13 +44,11 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-04T10:15:23Z",
+  "generated_utc": "2026-12-04T10:25:18Z",
   "overall": {
     "level": "warning",
-    "headline": "Warning: significant conditions (1 feed stale or unavailable)",
-    "not_current": [
-      "klongs"
-    ]
+    "headline": "Warning: significant conditions",
+    "not_current": []
   },
   "sites": {
     "macro": {
@@ -93,18 +91,18 @@
     },
     "gauges": {
       "level": "watch",
-      "headline": "0 of 127 gauges wet · max 2 mm/h (Chom Thong) · rain at Bangkok edge",
+      "headline": "0 of 127 gauges wet · max 1 mm/h (Bang Khae) · rain at Bangkok edge",
       "details": [
         "127 of 130 gauges fresh",
-        "Heaviest 1 h: 1.5 mm; heaviest 24 h: 10.5 mm",
+        "Heaviest 1 h: 1.0 mm; heaviest 24 h: 10.5 mm",
         "Outlying rain: 3 of 497 stations wet, 0 heavy, rain arrived"
       ],
       "ok": true,
-      "updated_utc": "2026-12-04T10:10:00Z",
+      "updated_utc": "2026-12-04T10:20:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 1.5,
+        "max_1h": 1.0,
         "wet": 0,
         "fresh": 127
       },
@@ -121,7 +119,7 @@
         "C.2 Nakhon Sawan 17.93 m MSL, flow 478 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-04T10:04:17Z",
+      "updated_utc": "2026-12-04T10:20:00Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
@@ -135,9 +133,9 @@
         "0 level sensors reporting offline (-99)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-04T09:20:00Z",
+      "updated_utc": "2026-12-04T10:20:00Z",
       "max_age_min": 45,
-      "stale": true,
+      "stale": false,
       "metrics": {
         "critical": 0,
         "warning": 0,
