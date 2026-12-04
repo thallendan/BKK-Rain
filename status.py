@@ -48,6 +48,7 @@ MAX_AGE_MIN = {
     "gauges": 20,     # BMA gauges, written every 5 min (the page itself warns at 20)
     "hydro": 120,     # master water file + klong map
     "klongs": 45,     # klong map
+    "roads": 45,      # BMA roadside flood sensors (master file)
 }
 
 # Same box the klong page uses for the Bangna focus area.
@@ -376,6 +377,28 @@ def _classify(item):
             "wid": str(wid) if wid is not None else None}
 
 
+def build_roads(master):
+    """Road flooding for the hub: BMA roadside sensors from the master file. Levels are a first guess,
+    because BMA's depth units are not documented: any sensor with water = watch, 5 or more = warning."""
+    rf = ((master or {}).get("parsed_summary") or {}).get("bma_roadside_flood")
+    if not rf or not rf.get("sensor_count"):
+        return site(headline="Road sensor data unavailable", key="roads")
+    updated = parse_iso(rf.get("newest_obs"))
+    wet, act, total = rf.get("flooded_count") or 0, rf.get("active_count") or 0, rf["sensor_count"]
+    flooded = rf.get("flooded") or []
+    districts = sorted({f.get("district_en") for f in flooded if f.get("district_en")})
+    level = "warning" if wet >= 5 else "watch" if wet else "normal"
+    headline = (f"{wet} sensor{'s' if wet != 1 else ''} report water" if wet else "No flooding reported") + f" · {act} of {total} sensors active"
+    details = []
+    if wet and flooded:
+        top = flooded[0]
+        details.append(f"Deepest: {top.get('name_en')} ({top.get('district_en')}), {top.get('depth')}")
+        if districts:
+            details.append("Districts: " + ", ".join(districts[:4]) + (" and more" if len(districts) > 4 else ""))
+    details.append("Depth as reported by BMA (probably cm)")
+    return site(level, headline, details, updated, "roads", ok=True, metrics={"flooded": wet, "active": act})
+
+
 def build_klongs(klong):
     arr = _stations(klong)
     if not arr:
@@ -538,6 +561,7 @@ def main():
         "macro": build_macro(dj),
         "monsoon": build_monsoon(mj),
         "gauges": build_gauges(bma, outlying),
+        "roads": build_roads(master),
         "hydro": build_hydro(master, klong, dj),
         "klongs": build_klongs(klong),
     }
