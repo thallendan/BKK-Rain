@@ -1,6 +1,6 @@
 # Bangkok Weather & Water sites
 
-Five live pages plus a hub, on GitHub Pages (user `thallendan`). Data is collected by scheduled jobs in GitHub
+Six live pages plus a hub, on GitHub Pages (user `thallendan`). Data is collected by scheduled jobs in GitHub
 Actions and AWS, written to JSON files, and read by the pages in the browser. This file says what writes what.
 
 | Page | Repo | Reads |
@@ -70,6 +70,14 @@ The klongs, rain gauges and macro maps draw live OpenStreetMap tiles over the pr
 `bangkok_map.png`, `IOD_ENSO_map.png`). The image sits underneath, so any tile that fails leaves the static map showing. A
 "Live map" box on each map turns the tiles off. OSM's tile server is a donated, best-effort service (attribution is shown); if it
 ever becomes a problem, swap the tile URL for a self-hosted Protomaps file.
+
+## HydroView stations
+
+River nodes read `river_stations` in `data.json` (28 ThaiWater stations along the Chao Phraya, Ping, Nan, Pasak, Tha Chin, Kwai Noi,
+Kwai Yai, Mae Klong and Bang Pakong; the list is `RIVER_STATION_CODES` in `fetch_data.py`). Each record carries level, discharge when
+published, and the station's bank, bed and critical levels, which HydroView uses for the cross-section. The five regulating gates
+(ATG05, ATG13, ATG14, ATG15, ATG16) come from `parsed_summary.watergate_load.gates` in the master file (`KEY_GATES` in the Lambda).
+To add a station: add its code to one of those two lists, then add a node with a matching `riverCode` or `gateCode` in HydroView.
 
 ## Deploying changes
 
