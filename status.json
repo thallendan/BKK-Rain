@@ -13,7 +13,7 @@
       "id": "rain_24h",
       "site": "monsoon",
       "label": "Model rain, next 24 h",
-      "value": "3 mm",
+      "value": "5 mm",
       "detail": "Bangkok, weather model",
       "level": "normal"
     },
@@ -21,7 +21,7 @@
       "id": "tide",
       "site": "macro",
       "label": "Pak Nam tide",
-      "value": "+0.44 m",
+      "value": "+0.27 m",
       "detail": "surge risk low",
       "level": "normal"
     },
@@ -38,54 +38,56 @@
       "site": null,
       "label": "Flooded road sensors (BMA)",
       "value": "0",
-      "detail": "of 243 active sensors",
+      "detail": "of 244 active sensors",
       "level": "normal",
-      "updated_utc": "2026-12-04T09:00:00Z",
+      "updated_utc": "2026-12-04T10:00:00Z",
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-04T10:00:32Z",
+  "generated_utc": "2026-12-04T10:05:16Z",
   "overall": {
     "level": "warning",
-    "headline": "Warning: significant conditions",
-    "not_current": []
+    "headline": "Warning: significant conditions (1 feed stale or unavailable)",
+    "not_current": [
+      "klongs"
+    ]
   },
   "sites": {
     "macro": {
       "level": "normal",
-      "headline": "Monsoon -54% drier · 4-dam 75% · Pak Nam +0.44 m",
+      "headline": "Monsoon -54% drier · 4-dam 75% · Pak Nam +0.27 m",
       "details": [
         "Bangkok-zone net teleconnection anomaly -54.0%",
         "MJO phase 2 (amp 1.71)",
         "Nino 3.4 +3.20 C",
         "Chao Phraya 4-dam storage 74.6%",
         "Near full (95%+): pasak, srinagarind",
-        "Pak Nam tide +0.440 m MSL, surge risk LOW"
+        "Pak Nam tide +0.270 m MSL, surge risk LOW"
       ],
       "ok": true,
-      "updated_utc": "2026-12-04T09:30:44Z",
+      "updated_utc": "2026-12-04T10:00:58Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "tide_msl": 0.44,
+        "tide_msl": 0.27,
         "surge_risk": "LOW"
       },
       "level_since_utc": "2026-12-04T07:45:20Z"
     },
     "monsoon": {
       "level": "normal",
-      "headline": "NE 7.3 m/s · 3 mm next 24 h · BERTRAND-27 2563 km",
+      "headline": "NE 7.5 m/s · 5 mm next 24 h · BERTRAND-27 2563 km",
       "details": [
-        "Regime NE, 850 hPa wind 7.3 m/s",
-        "Model rain for Bangkok, next 24 h: 3 mm",
+        "Regime NE, 850 hPa wind 7.5 m/s",
+        "Model rain for Bangkok, next 24 h: 5 mm",
         "Nearest cyclone BERTRAND-27 2563 km, alert Green"
       ],
       "ok": true,
-      "updated_utc": "2026-12-04T09:00:27Z",
+      "updated_utc": "2026-12-04T10:00:29Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "rain24": 3.1
+        "rain24": 4.9
       },
       "level_since_utc": "2026-11-24T14:15:22Z"
     },
@@ -98,7 +100,7 @@
         "Outlying rain: 3 of 497 stations wet, 0 heavy, rain arrived"
       ],
       "ok": true,
-      "updated_utc": "2026-12-04T09:55:00Z",
+      "updated_utc": "2026-12-04T10:00:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -110,16 +112,16 @@
     },
     "hydro": {
       "level": "warning",
-      "headline": "0 critical · 1 warning (Khlong Bang Phrom, Thanon Kanchanaphisek) · Pak Nam +0.44 m",
+      "headline": "0 critical · 1 warning (Khlong Bang Phrom, Thanon Kanchanaphisek) · Pak Nam +0.27 m",
       "details": [
         "Warning: Khlong Bang Phrom, Thanon Kanchanaphisek at 0.64 m (warning 0.6, critical 0.7)",
         "15 of 15 klong nodes found, 0 offline",
-        "Pak Nam +0.440 m MSL, surge risk LOW",
+        "Pak Nam +0.270 m MSL, surge risk LOW",
         "Dams near full (95%+): pasak, srinagarind",
         "C.2 Nakhon Sawan 17.93 m MSL, flow 478 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-04T09:30:44Z",
+      "updated_utc": "2026-12-04T10:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
@@ -135,7 +137,7 @@
       "ok": true,
       "updated_utc": "2026-12-04T09:20:00Z",
       "max_age_min": 45,
-      "stale": false,
+      "stale": true,
       "metrics": {
         "critical": 0,
         "warning": 0,
