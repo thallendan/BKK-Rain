@@ -502,6 +502,7 @@ def parse_thaiwater_tide(body_text):
             "value": f"{level_val:+.3f}",
             "unit": "m MSL",
             "period": str(stamp),          # plain "YYYY-MM-DD HH:MM" (Bangkok time): HydroView parses this
+            "previous_msl": (lambda v: float(v) if v not in (None, "") else None)(match.get("waterlevel_msl_previous")),
             "description": f"Live telemetry sea level at the Chao Phraya River mouth (HII station {TIDE_STATION_CODE}, {name})"
         }
     }
@@ -936,6 +937,7 @@ def extract_paknam_gauge(summary_parameters):
                 "buffer_remaining_meters": buffer_rem,
                 "flood_wall_threshold_msl": threshold,
                 "period": param_rt.get("period"),
+                "previous_msl": param_rt.get("previous_msl"),
                 "status": "SUCCESS",
                 "message": "Pak Nam tide gauge telemetry active."
             }
