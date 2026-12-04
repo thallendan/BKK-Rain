@@ -40,15 +40,17 @@
       "value": "0",
       "detail": "of 244 active sensors",
       "level": "normal",
-      "updated_utc": "2026-12-04T02:00:00Z",
+      "updated_utc": "2026-12-04T03:00:00Z",
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-04T03:04:02Z",
+  "generated_utc": "2026-12-04T03:05:25Z",
   "overall": {
     "level": "normal",
-    "headline": "All current feeds normal",
-    "not_current": []
+    "headline": "All current feeds normal (1 feed stale or unavailable)",
+    "not_current": [
+      "klongs"
+    ]
   },
   "sites": {
     "macro": {
@@ -118,7 +120,7 @@
         "C.2 Nakhon Sawan 17.97 m MSL, flow 487 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-04T03:00:52Z",
+      "updated_utc": "2026-12-04T03:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
@@ -134,7 +136,7 @@
       "ok": true,
       "updated_utc": "2026-12-04T02:20:00Z",
       "max_age_min": 45,
-      "stale": false,
+      "stale": true,
       "metrics": {
         "critical": 0,
         "warning": 0,
