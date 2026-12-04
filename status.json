@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "10 mm/h",
-      "detail": "2 of 126 gauges wet",
+      "detail": "1 of 126 gauges wet",
       "level": "watch"
     },
     {
@@ -44,7 +44,7 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-04T08:25:18Z",
+  "generated_utc": "2026-12-04T08:30:26Z",
   "overall": {
     "level": "warning",
     "headline": "Warning: significant conditions",
@@ -91,19 +91,19 @@
     },
     "gauges": {
       "level": "watch",
-      "headline": "2 of 126 gauges wet · max 10 mm/h (Bang Khun Thian)",
+      "headline": "1 of 126 gauges wet · max 10 mm/h (Bang Khun Thian)",
       "details": [
         "126 of 129 gauges fresh",
         "Heaviest 1 h: 10.5 mm; heaviest 24 h: 10.5 mm",
-        "Outlying rain: 0 of 503 stations wet, 0 heavy"
+        "Outlying rain data is stale"
       ],
       "ok": true,
-      "updated_utc": "2026-12-04T08:15:00Z",
+      "updated_utc": "2026-12-04T08:25:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
         "max_1h": 10.5,
-        "wet": 2,
+        "wet": 1,
         "fresh": 126
       },
       "level_since_utc": "2026-12-04T08:15:22Z"
