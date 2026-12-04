@@ -5,8 +5,8 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "4 mm/h",
-      "detail": "1 of 127 gauges wet",
+      "value": "6 mm/h",
+      "detail": "2 of 127 gauges wet",
       "level": "normal"
     },
     {
@@ -21,7 +21,7 @@
       "id": "tide",
       "site": "macro",
       "label": "Pak Nam tide",
-      "value": "+0.95 m",
+      "value": "+0.91 m",
       "detail": "surge risk low",
       "level": "normal"
     },
@@ -40,86 +40,88 @@
       "value": "0",
       "detail": "of 243 active sensors",
       "level": "normal",
-      "updated_utc": "2026-12-04T07:00:00Z",
+      "updated_utc": "2026-12-04T08:00:00Z",
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-04T08:00:31Z",
+  "generated_utc": "2026-12-04T08:05:17Z",
   "overall": {
     "level": "warning",
-    "headline": "Warning: significant conditions",
-    "not_current": []
+    "headline": "Warning: significant conditions (1 feed stale or unavailable)",
+    "not_current": [
+      "klongs"
+    ]
   },
   "sites": {
     "macro": {
       "level": "normal",
-      "headline": "Monsoon -54% drier · 4-dam 75% · Pak Nam +0.95 m",
+      "headline": "Monsoon -54% drier · 4-dam 75% · Pak Nam +0.91 m",
       "details": [
         "Bangkok-zone net teleconnection anomaly -54.0%",
         "MJO phase 2 (amp 1.71)",
         "Nino 3.4 +3.20 C",
         "Chao Phraya 4-dam storage 74.6%",
         "Near full (95%+): pasak, srinagarind",
-        "Pak Nam tide +0.950 m MSL, surge risk LOW"
+        "Pak Nam tide +0.910 m MSL, surge risk LOW"
       ],
       "ok": true,
-      "updated_utc": "2026-12-04T07:44:55Z",
+      "updated_utc": "2026-12-04T08:00:40Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "tide_msl": 0.95,
+        "tide_msl": 0.91,
         "surge_risk": "LOW"
       },
       "level_since_utc": "2026-12-04T07:45:20Z"
     },
     "monsoon": {
       "level": "normal",
-      "headline": "NE 7.6 m/s · 2 mm next 24 h · XAVIER-26 8549 km",
+      "headline": "NE 7.5 m/s · 2 mm next 24 h · XAVIER-26 8549 km",
       "details": [
-        "Regime NE, 850 hPa wind 7.6 m/s",
+        "Regime NE, 850 hPa wind 7.5 m/s",
         "Model rain for Bangkok, next 24 h: 2 mm",
         "Nearest cyclone XAVIER-26 8549 km, alert Green"
       ],
       "ok": true,
-      "updated_utc": "2026-12-04T07:00:28Z",
+      "updated_utc": "2026-12-04T08:00:28Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "rain24": 2.0
+        "rain24": 2.4
       },
       "level_since_utc": "2026-11-24T14:15:22Z"
     },
     "gauges": {
       "level": "normal",
-      "headline": "1 of 127 gauges wet · max 4 mm/h (Bang Khun Thian)",
+      "headline": "2 of 127 gauges wet · max 6 mm/h (Bang Khun Thian)",
       "details": [
         "127 of 130 gauges fresh",
-        "Heaviest 1 h: 4.5 mm; heaviest 24 h: 4.5 mm",
+        "Heaviest 1 h: 6.5 mm; heaviest 24 h: 6.5 mm",
         "Outlying rain: 0 of 505 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-04T07:55:00Z",
+      "updated_utc": "2026-12-04T08:00:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 4.5,
-        "wet": 1,
+        "max_1h": 6.5,
+        "wet": 2,
         "fresh": 127
       },
       "level_since_utc": "2026-12-04T06:30:26Z"
     },
     "hydro": {
       "level": "warning",
-      "headline": "0 critical · 1 warning (Khlong Bang Phrom, Thanon Kanchanaphisek) · Pak Nam +0.95 m",
+      "headline": "0 critical · 1 warning (Khlong Bang Phrom, Thanon Kanchanaphisek) · Pak Nam +0.91 m",
       "details": [
         "Warning: Khlong Bang Phrom, Thanon Kanchanaphisek at 0.63 m (warning 0.6, critical 0.7)",
         "15 of 15 klong nodes found, 0 offline",
-        "Pak Nam +0.950 m MSL, surge risk LOW",
+        "Pak Nam +0.910 m MSL, surge risk LOW",
         "Dams near full (95%+): pasak, srinagarind",
         "C.2 Nakhon Sawan 17.96 m MSL, flow 484 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-04T07:44:55Z",
+      "updated_utc": "2026-12-04T08:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
@@ -135,7 +137,7 @@
       "ok": true,
       "updated_utc": "2026-12-04T07:20:00Z",
       "max_age_min": 45,
-      "stale": false,
+      "stale": true,
       "metrics": {
         "critical": 0,
         "warning": 0,
