@@ -5,7 +5,7 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "2 mm/h",
+      "value": "3 mm/h",
       "detail": "1 of 125 gauges wet",
       "level": "normal"
     },
@@ -21,9 +21,9 @@
       "id": "tide",
       "site": "macro",
       "label": "Pak Nam tide",
-      "value": "+1.09 m",
-      "detail": "surge risk moderate",
-      "level": "watch"
+      "value": "+0.95 m",
+      "detail": "surge risk low",
+      "level": "normal"
     },
     {
       "id": "klongs",
@@ -44,7 +44,7 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-04T07:40:19Z",
+  "generated_utc": "2026-12-04T07:45:20Z",
   "overall": {
     "level": "warning",
     "headline": "Warning: significant conditions",
@@ -52,25 +52,25 @@
   },
   "sites": {
     "macro": {
-      "level": "watch",
-      "headline": "Monsoon -54% drier · 4-dam 75% · Pak Nam +1.09 m",
+      "level": "normal",
+      "headline": "Monsoon -54% drier · 4-dam 75% · Pak Nam +0.95 m",
       "details": [
         "Bangkok-zone net teleconnection anomaly -54.0%",
         "MJO phase 2 (amp 1.71)",
         "Nino 3.4 +3.20 C",
         "Chao Phraya 4-dam storage 74.6%",
         "Near full (95%+): pasak, srinagarind",
-        "Pak Nam tide +1.090 m MSL, surge risk MODERATE"
+        "Pak Nam tide +0.950 m MSL, surge risk LOW"
       ],
       "ok": true,
-      "updated_utc": "2026-12-04T07:30:42Z",
+      "updated_utc": "2026-12-04T07:44:55Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "tide_msl": 1.09,
-        "surge_risk": "MODERATE"
+        "tide_msl": 0.95,
+        "surge_risk": "LOW"
       },
-      "level_since_utc": "2026-12-04T03:35:16Z"
+      "level_since_utc": "2026-12-04T07:45:20Z"
     },
     "monsoon": {
       "level": "normal",
@@ -91,18 +91,18 @@
     },
     "gauges": {
       "level": "normal",
-      "headline": "1 of 125 gauges wet · max 2 mm/h (Bang Khun Thian)",
+      "headline": "1 of 125 gauges wet · max 3 mm/h (Bang Khun Thian)",
       "details": [
-        "125 of 129 gauges fresh",
-        "Heaviest 1 h: 1.5 mm; heaviest 24 h: 1.5 mm",
-        "Outlying rain data is stale"
+        "125 of 130 gauges fresh",
+        "Heaviest 1 h: 3.0 mm; heaviest 24 h: 3.0 mm",
+        "Outlying rain: 0 of 505 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-04T07:35:00Z",
+      "updated_utc": "2026-12-04T07:40:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 1.5,
+        "max_1h": 3.0,
         "wet": 1,
         "fresh": 125
       },
@@ -110,16 +110,16 @@
     },
     "hydro": {
       "level": "warning",
-      "headline": "0 critical · 1 warning (Khlong Bang Phrom, Thanon Kanchanaphisek) · Pak Nam +1.09 m",
+      "headline": "0 critical · 1 warning (Khlong Bang Phrom, Thanon Kanchanaphisek) · Pak Nam +0.95 m",
       "details": [
         "Warning: Khlong Bang Phrom, Thanon Kanchanaphisek at 0.63 m (warning 0.6, critical 0.7)",
         "15 of 15 klong nodes found, 0 offline",
-        "Pak Nam +1.090 m MSL, surge risk MODERATE",
+        "Pak Nam +0.950 m MSL, surge risk LOW",
         "Dams near full (95%+): pasak, srinagarind",
         "C.2 Nakhon Sawan 17.96 m MSL, flow 484 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-04T07:30:42Z",
+      "updated_utc": "2026-12-04T07:44:55Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
