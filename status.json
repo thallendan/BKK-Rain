@@ -44,7 +44,7 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-05T23:05:19Z",
+  "generated_utc": "2026-12-05T23:10:20Z",
   "overall": {
     "level": "normal",
     "headline": "All current feeds normal (1 feed stale or unavailable)",
@@ -76,14 +76,13 @@
     },
     "monsoon": {
       "level": "normal",
-      "headline": "NE 3.8 m/s · 0 mm next 24 h · BERTRAND-27 2650 km",
+      "headline": "NE 3.6 m/s · 0 mm next 24 h · no cyclone",
       "details": [
-        "Regime NE, 850 hPa wind 3.8 m/s",
-        "Model rain for Bangkok, next 24 h: 0 mm",
-        "Nearest cyclone BERTRAND-27 2650 km, alert Green"
+        "Regime NE, 850 hPa wind 3.6 m/s",
+        "Model rain for Bangkok, next 24 h: 0 mm"
       ],
       "ok": true,
-      "updated_utc": "2026-12-05T22:00:26Z",
+      "updated_utc": "2026-12-05T23:00:33Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -100,7 +99,7 @@
         "Outlying rain: 0 of 482 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-05T23:00:00Z",
+      "updated_utc": "2026-12-05T23:05:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
