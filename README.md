@@ -5,7 +5,7 @@ Actions and AWS, written to JSON files, and read by the pages in the browser. Th
 
 | Page | Repo | Reads |
 |---|---|---|
-| Hub `index.html` | BKK-Rain | `status.json` |
+| Hub `index.html` | BKK-Rain | `status.json`, `history.json` |
 | Macro climate `macro.html` | BKK-Rain | `data.json` |
 | Monsoon winds `BKKmonsoon.html` | BKK-Rain | `monsoon.json` |
 | Roads `roads.html` | BKK-Rain | `road-flood-latest.json` (CloudFront) |
@@ -22,6 +22,7 @@ Shared by all pages (BKK-Rain): `bkk-nav.js` (nav bar and light/dark button), `b
 |---|---|---|
 | `data.json` | `fetch_data.py`, workflow `update_data.yml` ("Sync Thailand Climate Teleconnections") | every 30 min (cron-job.org), backup GitHub cron every 6 h |
 | `monsoon.json` | `fetch_monsoon.py`, workflow `monsoon.yml` ("Update monsoon data") | hourly (cron-job.org), backup every 3 h |
+| `history.json` | `status.py` (same workflow): hourly levels and key numbers for the last 7 days, keeping each hour's peak (about 9 KB) | each hour, and when an hour's peak rises |
 | `status.json` | `status.py`, workflow `status.yml` ("Build status.json") | every 5 min (cron-job.org), backup GitHub cron |
 | `bma-rain-latest.json`, `bma-rain-history.json` | AWS Lambda for BMA rain gauges | EventBridge, every 5 min |
 | `road-flood-latest.json` | Same master Lambda: every BMA roadside flood sensor with coordinates and depth | every master run |

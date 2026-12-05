@@ -29,9 +29,11 @@ import re
 import ssl
 import sys
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 OUTPUT_FILE = "status.json"
+HISTORY_FILE = "history.json"
+HISTORY_POINTS = 168          # hourly points kept: 7 days
 DATA_JSON = "data.json"
 MONSOON_JSON = "monsoon.json"
 
@@ -548,6 +550,72 @@ def build_highlights(sites, master=None):
     return h
 
 
+LEVEL_NUM = {"unknown": 0, "normal": 1, "watch": 2, "warning": 3, "critical": 4}
+PEAK_KEYS_PREFIX = ("lvl.", "rain", "roads_", "klong_")      # series where the hour's PEAK is kept (tide keeps the first value)
+
+
+def history_update(sites, now, path=HISTORY_FILE):
+    """Keep a compact 7-day hourly history in history.json (columnar: one array per series, aligned to "times").
+    Within an hour the peak of each hazard series is kept; missing hours are filled with nulls."""
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            hist = json.load(f)
+        assert isinstance(hist.get("times"), list) and isinstance(hist.get("series"), dict)
+    except (OSError, ValueError, AssertionError, AttributeError):
+        hist = {"schema": 1, "step_min": 60, "times": [], "series": {}}
+
+    m = lambda k: (sites.get(k) or {}).get("metrics") or {}
+    vals = {f"lvl.{k}": (LEVEL_NUM.get(s["level"], 0) if (s["ok"] and not s["stale"]) else 0) for k, s in sites.items()}
+    tide = m("macro").get("tide_msl")
+    vals["tide_msl"] = round(tide, 3) if isinstance(tide, (int, float)) else None
+    vals["rain24"] = m("monsoon").get("rain24")
+    vals["rain_max_1h"] = m("gauges").get("max_1h")
+    vals["roads_flooded"] = m("roads").get("flooded")
+    kl = m("klongs")
+    vals["klong_alerts"] = (kl.get("critical", 0) + kl.get("warning", 0)) if kl else None
+
+    times, series = hist["times"], hist["series"]
+    bucket = now.astimezone(timezone.utc).replace(minute=0, second=0, microsecond=0)
+    stamp = iso(bucket)
+    changed = False
+    last = _parse_hist_time(times[-1]) if times else None
+    if last is None or bucket > last:
+        n_missing = 0 if last is None else min(int((bucket - last).total_seconds() // 3600) - 1, HISTORY_POINTS)
+        for k in range(n_missing, 0, -1):                              # hours with no run become null points
+            times.append(iso(bucket - timedelta(hours=k)))
+        times.append(stamp)
+        n = len(times)
+        for key in set(series) | set(vals):
+            arr = series.setdefault(key, [])
+            while len(arr) < n - 1:
+                arr.append(None)
+            arr.append(vals.get(key))
+        changed = True
+    elif bucket == last:
+        for key, v in vals.items():
+            if v is None:
+                continue
+            arr = series.setdefault(key, [None] * len(times))
+            cur = arr[-1]
+            if cur is None or (key.startswith(PEAK_KEYS_PREFIX) and v > cur):
+                arr[-1] = v
+                changed = True
+    if len(times) > HISTORY_POINTS:
+        cut = len(times) - HISTORY_POINTS
+        del times[:cut]
+        for arr in series.values():
+            del arr[:cut]
+        changed = True
+    if changed:
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(hist, f, separators=(",", ":"))
+    return changed
+
+
+def _parse_hist_time(s):
+    return parse_iso(s) if s else None
+
+
 def main():
     print("Building status.json ...")
     dj = load_local(DATA_JSON)
@@ -565,6 +633,8 @@ def main():
         "hydro": build_hydro(master, klong, dj),
         "klongs": build_klongs(klong),
     }
+
+    history_update(sites, now_utc())
 
     # Overall: worst level among sites whose data is current. Stale or unknown sites
     # never count as "normal", they are reported separately.

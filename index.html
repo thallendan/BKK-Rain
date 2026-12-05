@@ -30,6 +30,13 @@
   .tile .l{color:var(--mute);font-size:.75rem} .tile .v{font-size:1.5rem;font-weight:700;line-height:1.25} .tile .d{color:var(--dim);font-size:.75rem}
   .tile[data-stale=true]{opacity:.55}
   .since{color:var(--dim);font-size:.75rem;margin-top:-4px}
+  .hist{margin-top:2px}
+  .hspark{width:100%;height:34px;display:block}
+  .hspark path{fill:none;stroke:var(--accent);stroke-width:1.6;vector-effect:non-scaling-stroke}
+  .hband{width:100%;height:8px;display:block;margin-top:5px;border-radius:3px;overflow:hidden}
+  .hband .l0{fill:var(--unknown);opacity:.35} .hband .l1{fill:var(--normal)} .hband .l2{fill:var(--watch)}
+  .hband .l3{fill:var(--warning)} .hband .l4{fill:var(--critical)}
+  .hl{color:var(--dim);font-size:.72rem;margin-top:2px}
   .grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(310px,1fr))}
   .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:10px;
         border-top:4px solid var(--unknown)}
@@ -114,6 +121,52 @@
     return { level: stale ? 'unknown' : (s.level || 'unknown'), stale: stale, age: a };
   }
 
+  var HIST = null;                       // history.json: hourly series for the last 7 days
+  var METRIC = {                         // the number each card draws a 3-day trend of
+    macro:   { key: 'tide_msl',      label: 'Pak Nam tide', unit: ' m',    dp: 2 },
+    monsoon: { key: 'rain24',        label: 'Model rain, next 24 h', unit: ' mm', dp: 0 },
+    gauges:  { key: 'rain_max_1h',   label: 'Heaviest 1 h rain', unit: ' mm/h', dp: 0 },
+    roads:   { key: 'roads_flooded', label: 'Flooded road sensors', unit: '', dp: 0 },
+    klongs:  { key: 'klong_alerts',  label: 'Klong alerts', unit: '', dp: 0 }
+  };
+  function svgEl(tag, attrs) {
+    var e = document.createElementNS('http://www.w3.org/2000/svg', tag);
+    for (var k in attrs) e.setAttribute(k, attrs[k]);
+    return e;
+  }
+  function addHistory(card, id) {
+    if (!HIST || !HIST.series) return;
+    var wrap = el('div', 'hist');
+    var m = METRIC[id], arr = m && HIST.series[m.key];
+    if (arr) {
+      var vals = arr.slice(-72), nums = vals.filter(function (v) { return typeof v === 'number'; });
+      if (nums.length >= 3) {
+        var lo = Math.min.apply(null, nums), hi = Math.max.apply(null, nums), span = (hi - lo) || 1;
+        var W = 240, H = 34, step = W / Math.max(1, vals.length - 1), d = '', pen = false;
+        vals.forEach(function (v, i) {
+          if (typeof v !== 'number') { pen = false; return; }
+          d += (pen ? 'L' : 'M') + (i * step).toFixed(1) + ' ' + (H - 3 - ((v - lo) / span) * (H - 6)).toFixed(1) + ' ';
+          pen = true;
+        });
+        var sp = svgEl('svg', { viewBox: '0 0 ' + W + ' ' + H, preserveAspectRatio: 'none', 'class': 'hspark', role: 'img', 'aria-label': m.label + ', last 3 days' });
+        sp.appendChild(svgEl('path', { d: d }));
+        wrap.appendChild(sp);
+        wrap.appendChild(el('div', 'hl', m.label + ', last ' + Math.round(vals.length / 24 * 10) / 10 + ' days: ' + lo.toFixed(m.dp) + ' to ' + hi.toFixed(m.dp) + m.unit));
+      }
+    }
+    var lv = HIST.series['lvl.' + id];
+    if (lv && lv.length > 2) {
+      var n = lv.length, w = 240 / n;
+      var band = svgEl('svg', { viewBox: '0 0 240 8', preserveAspectRatio: 'none', 'class': 'hband', role: 'img', 'aria-label': 'Level history, last ' + Math.round(n / 24 * 10) / 10 + ' days' });
+      lv.forEach(function (v, i) {
+        band.appendChild(svgEl('rect', { x: (i * w).toFixed(2), y: 0, width: (w + 0.3).toFixed(2), height: 8, 'class': 'l' + (typeof v === 'number' ? v : 0), 'shape-rendering': 'crispEdges' }));
+      });
+      wrap.appendChild(band);
+      wrap.appendChild(el('div', 'hl', 'Level history, last ' + Math.round(n / 24 * 10) / 10 + ' days (green normal, yellow watch, orange warning, red critical, grey no data)'));
+    }
+    if (wrap.children.length) card.appendChild(wrap);
+  }
+
   function dur(m) { return m < 90 ? Math.round(m) + ' min' : m < 60 * 36 ? Math.round(m / 60) + ' h' : Math.round(m / 1440) + ' days'; }
 
   function renderStrip(status) {
@@ -163,6 +216,7 @@
       ((s && s.details) || []).slice(0, 3).forEach(function (d) { ul.appendChild(el('li', null, d)); });
       if (ul.children.length) card.appendChild(ul);
 
+      addHistory(card, site.id);
       var foot = el('div', 'foot');
       var age = el('span', 'age' + (e.stale ? ' old' : ''),
                    s && s.updated_utc ? (e.stale ? 'Data is old: ' : 'Data ') + ago(e.age) : 'No timestamp');
@@ -186,10 +240,14 @@
     $('overall-meta').textContent = g ? 'Status built ' + ago(ageMin(status.generated_utc)) : '';
   }
 
+  function getJson(u) {
+    return fetch(u + '?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); });
+  }
   function load() {
-    fetch('status.json?t=' + Date.now(), { cache: 'no-store' })
-      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
-      .then(render)
+    var hp = getJson('history.json').catch(function () { return null; });       // history is optional
+    getJson('status.json')
+      .then(function (s) { return hp.then(function (h) { HIST = h; render(s); }); })
       .catch(function (e) { console.warn('status.json failed:', e); render(null); });
   }
   load();
