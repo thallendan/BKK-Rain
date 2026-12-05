@@ -44,12 +44,13 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-05T00:00:37Z",
+  "generated_utc": "2026-12-05T00:05:16Z",
   "overall": {
     "level": "warning",
-    "headline": "Warning: significant conditions (1 feed stale or unavailable)",
+    "headline": "Warning: significant conditions (2 feeds stale or unavailable)",
     "not_current": [
-      "roads"
+      "roads",
+      "klongs"
     ]
   },
   "sites": {
@@ -65,7 +66,7 @@
         "Pak Nam tide +0.760 m MSL, surge risk LOW"
       ],
       "ok": true,
-      "updated_utc": "2026-12-04T23:30:47Z",
+      "updated_utc": "2026-12-05T00:00:47Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -76,14 +77,14 @@
     },
     "monsoon": {
       "level": "normal",
-      "headline": "E 5.1 m/s · 0 mm next 24 h · BERTRAND-27 2587 km",
+      "headline": "E 5.2 m/s · 0 mm next 24 h · BERTRAND-27 2587 km",
       "details": [
-        "Regime E, 850 hPa wind 5.1 m/s",
+        "Regime E, 850 hPa wind 5.2 m/s",
         "Model rain for Bangkok, next 24 h: 0 mm",
         "Nearest cyclone BERTRAND-27 2587 km, alert Green"
       ],
       "ok": true,
-      "updated_utc": "2026-12-04T23:00:31Z",
+      "updated_utc": "2026-12-05T00:00:33Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -100,7 +101,7 @@
         "Outlying rain: 0 of 496 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-04T23:50:00Z",
+      "updated_utc": "2026-12-05T00:00:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -134,10 +135,10 @@
         "15 of 15 klong nodes found, 0 offline",
         "Pak Nam +0.760 m MSL, surge risk LOW",
         "Dams near full (95%+): pasak, srinagarind",
-        "C.2 Nakhon Sawan 17.89 m MSL, flow 469 m3/s"
+        "C.2 Nakhon Sawan 17.85 m MSL, flow 461 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-04T23:30:47Z",
+      "updated_utc": "2026-12-05T00:00:47Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
@@ -153,7 +154,7 @@
       "ok": true,
       "updated_utc": "2026-12-04T23:20:00Z",
       "max_age_min": 45,
-      "stale": false,
+      "stale": true,
       "metrics": {
         "critical": 0,
         "warning": 0,
