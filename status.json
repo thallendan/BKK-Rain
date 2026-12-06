@@ -5,8 +5,8 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "34 mm/h",
-      "detail": "10 of 125 gauges wet",
+      "value": "32 mm/h",
+      "detail": "12 of 125 gauges wet",
       "level": "warning"
     },
     {
@@ -44,7 +44,7 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-06T10:35:17Z",
+  "generated_utc": "2026-12-06T10:40:20Z",
   "overall": {
     "level": "warning",
     "headline": "Warning: significant conditions (1 feed stale or unavailable)",
@@ -93,19 +93,19 @@
     },
     "gauges": {
       "level": "warning",
-      "headline": "10 of 125 gauges wet · max 34 mm/h (Prawet)",
+      "headline": "12 of 125 gauges wet · max 32 mm/h (Prawet)",
       "details": [
         "125 of 130 gauges fresh",
-        "Heaviest 1 h: 34.5 mm; heaviest 24 h: 48.0 mm",
+        "Heaviest 1 h: 32.0 mm; heaviest 24 h: 48.5 mm",
         "Outlying rain data is stale"
       ],
       "ok": true,
-      "updated_utc": "2026-12-06T10:30:00Z",
+      "updated_utc": "2026-12-06T10:35:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 34.5,
-        "wet": 10,
+        "max_1h": 32.0,
+        "wet": 12,
         "fresh": 125
       },
       "level_since_utc": "2026-12-06T10:10:29Z"
