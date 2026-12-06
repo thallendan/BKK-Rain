@@ -44,7 +44,7 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-06T06:55:15Z",
+  "generated_utc": "2026-12-06T07:00:28Z",
   "overall": {
     "level": "warning",
     "headline": "Warning: significant conditions (1 feed stale or unavailable)",
@@ -100,7 +100,7 @@
         "Outlying rain: 0 of 477 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-06T06:50:00Z",
+      "updated_utc": "2026-12-06T06:55:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
