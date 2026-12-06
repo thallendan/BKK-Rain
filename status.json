@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "0 mm/h",
-      "detail": "1 of 127 gauges wet",
+      "detail": "0 of 127 gauges wet",
       "level": "normal"
     },
     {
@@ -44,7 +44,7 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-06T14:15:21Z",
+  "generated_utc": "2026-12-06T14:20:20Z",
   "overall": {
     "level": "warning",
     "headline": "Warning: significant conditions (1 feed stale or unavailable)",
@@ -93,19 +93,19 @@
     },
     "gauges": {
       "level": "watch",
-      "headline": "1 of 127 gauges wet · max 0 mm/h (Lat Krabang) · rain at Bangkok edge",
+      "headline": "0 of 127 gauges wet · max 0 mm/h (Lat Krabang) · rain at Bangkok edge",
       "details": [
         "127 of 130 gauges fresh",
         "Heaviest 1 h: 0.5 mm; heaviest 24 h: 100.0 mm",
         "Outlying rain: 4 of 479 stations wet, 0 heavy, rain arrived"
       ],
       "ok": true,
-      "updated_utc": "2026-12-06T14:10:00Z",
+      "updated_utc": "2026-12-06T14:15:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
         "max_1h": 0.5,
-        "wet": 1,
+        "wet": 0,
         "fresh": 127
       },
       "level_since_utc": "2026-12-06T12:25:18Z"
