@@ -44,7 +44,7 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-06T13:10:22Z",
+  "generated_utc": "2026-12-06T13:15:21Z",
   "overall": {
     "level": "warning",
     "headline": "Warning: significant conditions (1 feed stale or unavailable)",
@@ -93,18 +93,18 @@
     },
     "gauges": {
       "level": "watch",
-      "headline": "0 of 127 gauges wet · max 2 mm/h (Prawet) · rain at Bangkok edge",
+      "headline": "0 of 127 gauges wet · max 2 mm/h (Saphan Sung) · rain at Bangkok edge",
       "details": [
         "127 of 130 gauges fresh",
-        "Heaviest 1 h: 2.5 mm; heaviest 24 h: 100.0 mm",
-        "Outlying rain: 5 of 477 stations wet, 2 heavy, rain arrived"
+        "Heaviest 1 h: 1.5 mm; heaviest 24 h: 100.0 mm",
+        "Outlying rain: 5 of 472 stations wet, 2 heavy, rain arrived"
       ],
       "ok": true,
-      "updated_utc": "2026-12-06T13:05:00Z",
+      "updated_utc": "2026-12-06T13:10:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 2.5,
+        "max_1h": 1.5,
         "wet": 0,
         "fresh": 127
       },
