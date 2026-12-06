@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "12 mm/h",
-      "detail": "4 of 127 gauges wet",
+      "detail": "5 of 127 gauges wet",
       "level": "watch"
     },
     {
@@ -44,7 +44,7 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-06T09:10:22Z",
+  "generated_utc": "2026-12-06T09:15:20Z",
   "overall": {
     "level": "warning",
     "headline": "Warning: significant conditions (1 feed stale or unavailable)",
@@ -93,19 +93,19 @@
     },
     "gauges": {
       "level": "watch",
-      "headline": "4 of 127 gauges wet · max 12 mm/h (Sathon)",
+      "headline": "5 of 127 gauges wet · max 12 mm/h (Saphan Sung)",
       "details": [
         "127 of 130 gauges fresh",
-        "Heaviest 1 h: 12.0 mm; heaviest 24 h: 12.0 mm",
-        "Outlying rain: 0 of 484 stations wet, 0 heavy"
+        "Heaviest 1 h: 11.5 mm; heaviest 24 h: 12.0 mm",
+        "Outlying rain: 0 of 456 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-06T09:05:00Z",
+      "updated_utc": "2026-12-06T09:10:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 12.0,
-        "wet": 4,
+        "max_1h": 11.5,
+        "wet": 5,
         "fresh": 127
       },
       "level_since_utc": "2026-12-06T08:40:27Z"
