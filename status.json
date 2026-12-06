@@ -44,7 +44,7 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-06T14:25:20Z",
+  "generated_utc": "2026-12-06T14:30:26Z",
   "overall": {
     "level": "warning",
     "headline": "Warning: significant conditions",
@@ -91,14 +91,14 @@
     },
     "gauges": {
       "level": "watch",
-      "headline": "0 of 127 gauges wet · max 0 mm/h (Lat Krabang) · rain at Bangkok edge",
+      "headline": "0 of 127 gauges wet · max 0 mm/h (Lat Krabang)",
       "details": [
         "127 of 130 gauges fresh",
         "Heaviest 1 h: 0.5 mm; heaviest 24 h: 100.0 mm",
-        "Outlying rain: 4 of 479 stations wet, 0 heavy, rain arrived"
+        "Outlying rain data is stale"
       ],
       "ok": true,
-      "updated_utc": "2026-12-06T14:20:00Z",
+      "updated_utc": "2026-12-06T14:25:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
