@@ -5,8 +5,8 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "40 mm/h",
-      "detail": "13 of 126 gauges wet",
+      "value": "42 mm/h",
+      "detail": "11 of 126 gauges wet",
       "level": "warning"
     },
     {
@@ -44,11 +44,14 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-06T11:40:20Z",
+  "generated_utc": "2026-12-06T11:45:25Z",
   "overall": {
     "level": "warning",
-    "headline": "Warning: significant conditions",
-    "not_current": []
+    "headline": "Warning: significant conditions (2 feeds stale or unavailable)",
+    "not_current": [
+      "roads",
+      "klongs"
+    ]
   },
   "sites": {
     "macro": {
@@ -91,19 +94,19 @@
     },
     "gauges": {
       "level": "warning",
-      "headline": "13 of 126 gauges wet · max 40 mm/h (Suan Luang)",
+      "headline": "11 of 126 gauges wet · max 42 mm/h (Suan Luang) · rain at Bangkok edge",
       "details": [
         "126 of 130 gauges fresh",
-        "Heaviest 1 h: 39.5 mm; heaviest 24 h: 81.0 mm",
-        "Outlying rain data is stale"
+        "Heaviest 1 h: 42.0 mm; heaviest 24 h: 84.0 mm",
+        "Outlying rain: 8 of 483 stations wet, 2 heavy, rain arrived"
       ],
       "ok": true,
-      "updated_utc": "2026-12-06T11:35:00Z",
+      "updated_utc": "2026-12-06T11:40:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 39.5,
-        "wet": 13,
+        "max_1h": 42.0,
+        "wet": 11,
         "fresh": 126
       },
       "level_since_utc": "2026-12-06T11:25:18Z"
@@ -119,7 +122,7 @@
       "ok": true,
       "updated_utc": "2026-12-06T11:00:00Z",
       "max_age_min": 45,
-      "stale": false,
+      "stale": true,
       "metrics": {
         "flooded": 1,
         "active": 244
@@ -151,9 +154,9 @@
         "0 level sensors reporting offline (-99)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-06T11:20:00Z",
+      "updated_utc": "2026-12-06T10:20:00Z",
       "max_age_min": 45,
-      "stale": false,
+      "stale": true,
       "metrics": {
         "critical": 0,
         "warning": 0,
