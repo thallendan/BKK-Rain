@@ -21,7 +21,7 @@
       "id": "tide",
       "site": "macro",
       "label": "Pak Nam tide",
-      "value": "-1.15 m",
+      "value": "-1.22 m",
       "detail": "surge risk low",
       "level": "normal"
     },
@@ -38,52 +38,52 @@
       "site": null,
       "label": "Flooded road sensors (BMA)",
       "value": "0",
-      "detail": "of 244 active sensors",
+      "detail": "of 243 active sensors",
       "level": "normal",
-      "updated_utc": "2026-12-06T14:00:00Z",
+      "updated_utc": "2026-12-06T15:00:00Z",
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-06T15:00:29Z",
+  "generated_utc": "2026-12-06T15:05:20Z",
   "overall": {
     "level": "warning",
     "headline": "Warning: significant conditions (1 feed stale or unavailable)",
     "not_current": [
-      "roads"
+      "klongs"
     ]
   },
   "sites": {
     "macro": {
       "level": "normal",
-      "headline": "Monsoon -54% drier · 4-dam 74% · Pak Nam -1.15 m",
+      "headline": "Monsoon -54% drier · 4-dam 74% · Pak Nam -1.22 m",
       "details": [
         "Bangkok-zone net teleconnection anomaly -54.1%",
         "MJO phase 2 (amp 1.72)",
         "Nino 3.4 +3.20 C",
         "Chao Phraya 4-dam storage 74.3%",
         "Near full (95%+): pasak, srinagarind",
-        "Pak Nam tide -1.150 m MSL, surge risk LOW"
+        "Pak Nam tide -1.220 m MSL, surge risk LOW"
       ],
       "ok": true,
-      "updated_utc": "2026-12-06T14:30:38Z",
+      "updated_utc": "2026-12-06T15:00:41Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "tide_msl": -1.15,
+        "tide_msl": -1.22,
         "surge_risk": "LOW"
       },
       "level_since_utc": "2026-12-05T23:05:19Z"
     },
     "monsoon": {
       "level": "normal",
-      "headline": "WEAK 1.9 m/s · 0 mm next 24 h · BERTRAND-27 2773 km",
+      "headline": "WEAK 2.2 m/s · 0 mm next 24 h · BERTRAND-27 2773 km",
       "details": [
-        "Regime WEAK, 850 hPa wind 1.9 m/s",
+        "Regime WEAK, 850 hPa wind 2.2 m/s",
         "Model rain for Bangkok, next 24 h: 0 mm",
         "Nearest cyclone BERTRAND-27 2773 km, alert Green"
       ],
       "ok": true,
-      "updated_utc": "2026-12-06T14:00:28Z",
+      "updated_utc": "2026-12-06T15:00:26Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -93,18 +93,18 @@
     },
     "gauges": {
       "level": "watch",
-      "headline": "0 of 127 gauges wet · max 0 mm/h (Lat Krabang)",
+      "headline": "0 of 127 gauges wet",
       "details": [
         "127 of 130 gauges fresh",
-        "Heaviest 1 h: 0.5 mm; heaviest 24 h: 100.0 mm",
+        "Heaviest 1 h: 0.0 mm; heaviest 24 h: 100.0 mm",
         "Outlying rain: 1 of 476 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-06T14:55:00Z",
+      "updated_utc": "2026-12-06T15:00:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 0.5,
+        "max_1h": 0.0,
         "wet": 0,
         "fresh": 127
       },
@@ -112,32 +112,32 @@
     },
     "roads": {
       "level": "normal",
-      "headline": "No flooding reported · 244 of 252 sensors active",
+      "headline": "No flooding reported · 243 of 252 sensors active",
       "details": [
         "Depth as reported by BMA (probably cm)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-06T14:00:00Z",
+      "updated_utc": "2026-12-06T15:00:00Z",
       "max_age_min": 45,
-      "stale": true,
+      "stale": false,
       "metrics": {
         "flooded": 0,
-        "active": 244
+        "active": 243
       },
       "level_since_utc": "2026-12-06T13:05:16Z"
     },
     "hydro": {
       "level": "warning",
-      "headline": "0 critical · 1 warning (Khlong Bang Phrom, Thanon Kanchanaphisek) · Pak Nam -1.15 m",
+      "headline": "0 critical · 1 warning (Khlong Bang Phrom, Thanon Kanchanaphisek) · Pak Nam -1.22 m",
       "details": [
         "Warning: Khlong Bang Phrom, Thanon Kanchanaphisek at 0.61 m (warning 0.6, critical 0.7)",
         "15 of 15 klong nodes found, 0 offline",
-        "Pak Nam -1.150 m MSL, surge risk LOW",
+        "Pak Nam -1.220 m MSL, surge risk LOW",
         "Dams near full (95%+): pasak, srinagarind",
         "C.2 Nakhon Sawan 17.66 m MSL"
       ],
       "ok": true,
-      "updated_utc": "2026-12-06T14:30:38Z",
+      "updated_utc": "2026-12-06T15:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
@@ -153,7 +153,7 @@
       "ok": true,
       "updated_utc": "2026-12-06T14:20:00Z",
       "max_age_min": 45,
-      "stale": false,
+      "stale": true,
       "metrics": {
         "critical": 0,
         "warning": 0,
