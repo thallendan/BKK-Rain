@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "24 mm/h",
-      "detail": "8 of 126 gauges wet",
+      "detail": "11 of 126 gauges wet",
       "level": "watch"
     },
     {
@@ -44,7 +44,7 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-06T11:10:20Z",
+  "generated_utc": "2026-12-06T11:15:27Z",
   "overall": {
     "level": "warning",
     "headline": "Warning: significant conditions (1 feed stale or unavailable)",
@@ -93,19 +93,19 @@
     },
     "gauges": {
       "level": "watch",
-      "headline": "8 of 126 gauges wet · max 24 mm/h (Suan Luang) · rain at Bangkok edge",
+      "headline": "11 of 126 gauges wet · max 24 mm/h (Suan Luang) · rain at Bangkok edge",
       "details": [
         "126 of 130 gauges fresh",
-        "Heaviest 1 h: 23.5 mm; heaviest 24 h: 60.5 mm",
-        "Outlying rain: 6 of 481 stations wet, 2 heavy, rain arrived"
+        "Heaviest 1 h: 24.5 mm; heaviest 24 h: 62.5 mm",
+        "Outlying rain: 6 of 477 stations wet, 2 heavy, rain arrived"
       ],
       "ok": true,
-      "updated_utc": "2026-12-06T11:00:00Z",
+      "updated_utc": "2026-12-06T11:10:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 23.5,
-        "wet": 8,
+        "max_1h": 24.5,
+        "wet": 11,
         "fresh": 126
       },
       "level_since_utc": "2026-12-06T10:50:20Z"
