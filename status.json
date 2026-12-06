@@ -44,7 +44,7 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-06T17:50:19Z",
+  "generated_utc": "2026-12-06T17:55:24Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions (1 feed stale or unavailable)",
@@ -83,7 +83,7 @@
         "Nearest cyclone BERTRAND-27 2773 km, alert Green"
       ],
       "ok": true,
-      "updated_utc": "2026-12-06T17:00:27Z",
+      "updated_utc": "2026-12-06T17:54:16Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -100,7 +100,7 @@
         "Outlying rain: 0 of 472 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-06T17:45:00Z",
+      "updated_utc": "2026-12-06T17:50:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
