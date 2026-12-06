@@ -38,18 +38,17 @@
       "site": null,
       "label": "Flooded road sensors (BMA)",
       "value": "0",
-      "detail": "of 244 active sensors",
+      "detail": "of 243 active sensors",
       "level": "normal",
-      "updated_utc": "2026-12-06T05:00:00Z",
+      "updated_utc": "2026-12-06T06:00:00Z",
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-06T06:05:17Z",
+  "generated_utc": "2026-12-06T06:10:20Z",
   "overall": {
     "level": "warning",
-    "headline": "Warning: significant conditions (2 feeds stale or unavailable)",
+    "headline": "Warning: significant conditions (1 feed stale or unavailable)",
     "not_current": [
-      "roads",
       "klongs"
     ]
   },
@@ -101,7 +100,7 @@
         "Outlying rain: 0 of 484 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-06T06:00:00Z",
+      "updated_utc": "2026-12-06T06:05:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -113,17 +112,17 @@
     },
     "roads": {
       "level": "normal",
-      "headline": "No flooding reported · 244 of 252 sensors active",
+      "headline": "No flooding reported · 243 of 252 sensors active",
       "details": [
         "Depth as reported by BMA (probably cm)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-06T05:00:00Z",
+      "updated_utc": "2026-12-06T06:00:00Z",
       "max_age_min": 45,
-      "stale": true,
+      "stale": false,
       "metrics": {
         "flooded": 0,
-        "active": 244
+        "active": 243
       },
       "level_since_utc": "2026-12-04T15:05:20Z"
     },
@@ -138,7 +137,7 @@
         "C.2 Nakhon Sawan 17.76 m MSL, flow 441 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-06T06:00:36Z",
+      "updated_utc": "2026-12-06T06:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
