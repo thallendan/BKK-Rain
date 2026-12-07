@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "0 mm/h",
-      "detail": "0 of 127 gauges wet",
+      "detail": "1 of 127 gauges wet",
       "level": "normal"
     },
     {
@@ -40,16 +40,15 @@
       "value": "0",
       "detail": "of 242 active sensors",
       "level": "normal",
-      "updated_utc": "2026-12-07T08:00:00Z",
+      "updated_utc": "2026-12-07T09:00:00Z",
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-07T09:05:17Z",
+  "generated_utc": "2026-12-07T09:10:21Z",
   "overall": {
     "level": "watch",
-    "headline": "Watch: elevated conditions (2 feeds stale or unavailable)",
+    "headline": "Watch: elevated conditions (1 feed stale or unavailable)",
     "not_current": [
-      "roads",
       "klongs"
     ]
   },
@@ -94,19 +93,19 @@
     },
     "gauges": {
       "level": "watch",
-      "headline": "0 of 127 gauges wet",
+      "headline": "1 of 127 gauges wet · max 0 mm/h (Lat Phrao)",
       "details": [
         "127 of 130 gauges fresh",
-        "Heaviest 1 h: 0.0 mm; heaviest 24 h: 94.5 mm",
+        "Heaviest 1 h: 0.5 mm; heaviest 24 h: 92.5 mm",
         "Outlying rain: 1 of 462 stations wet, 1 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-07T09:00:00Z",
+      "updated_utc": "2026-12-07T09:05:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 0.0,
-        "wet": 0,
+        "max_1h": 0.5,
+        "wet": 1,
         "fresh": 127
       },
       "level_since_utc": "2026-12-06T12:25:18Z"
@@ -118,9 +117,9 @@
         "Depth as reported by BMA (probably cm)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-07T08:00:00Z",
+      "updated_utc": "2026-12-07T09:00:00Z",
       "max_age_min": 45,
-      "stale": true,
+      "stale": false,
       "metrics": {
         "flooded": 0,
         "active": 242
@@ -137,7 +136,7 @@
         "C.2 Nakhon Sawan 17.58 m MSL, flow 402 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-07T09:00:42Z",
+      "updated_utc": "2026-12-07T09:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
