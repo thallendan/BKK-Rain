@@ -44,7 +44,7 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-07T05:25:20Z",
+  "generated_utc": "2026-12-07T05:30:30Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions",
@@ -91,11 +91,11 @@
     },
     "gauges": {
       "level": "watch",
-      "headline": "0 of 126 gauges wet · rain at Bangkok edge",
+      "headline": "0 of 126 gauges wet",
       "details": [
         "126 of 130 gauges fresh",
         "Heaviest 1 h: 0.0 mm; heaviest 24 h: 100.0 mm",
-        "Outlying rain: 1 of 440 stations wet, 0 heavy, rain arrived"
+        "Outlying rain data is stale"
       ],
       "ok": true,
       "updated_utc": "2026-12-07T05:20:00Z",
