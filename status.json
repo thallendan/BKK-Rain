@@ -5,7 +5,7 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "1 mm/h",
+      "value": "2 mm/h",
       "detail": "1 of 126 gauges wet",
       "level": "normal"
     },
@@ -44,11 +44,13 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-07T07:25:23Z",
+  "generated_utc": "2026-12-07T07:30:27Z",
   "overall": {
     "level": "watch",
-    "headline": "Watch: elevated conditions",
-    "not_current": []
+    "headline": "Watch: elevated conditions (1 feed stale or unavailable)",
+    "not_current": [
+      "klongs"
+    ]
   },
   "sites": {
     "macro": {
@@ -91,18 +93,18 @@
     },
     "gauges": {
       "level": "watch",
-      "headline": "1 of 126 gauges wet · max 1 mm/h (Suan Luang)",
+      "headline": "1 of 126 gauges wet · max 2 mm/h (Suan Luang)",
       "details": [
         "126 of 130 gauges fresh",
-        "Heaviest 1 h: 1.0 mm; heaviest 24 h: 100.0 mm",
-        "Outlying rain: 1 of 451 stations wet, 0 heavy"
+        "Heaviest 1 h: 1.5 mm; heaviest 24 h: 100.0 mm",
+        "Outlying rain data is stale"
       ],
       "ok": true,
-      "updated_utc": "2026-12-07T07:20:00Z",
+      "updated_utc": "2026-12-07T07:25:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 1.0,
+        "max_1h": 1.5,
         "wet": 1,
         "fresh": 126
       },
@@ -134,7 +136,7 @@
         "C.2 Nakhon Sawan 17.62 m MSL, flow 411 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-07T07:20:00Z",
+      "updated_utc": "2026-12-07T07:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
@@ -148,9 +150,9 @@
         "0 level sensors reporting offline (-99)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-07T07:20:00Z",
+      "updated_utc": "2026-12-07T06:20:00Z",
       "max_age_min": 45,
-      "stale": false,
+      "stale": true,
       "metrics": {
         "critical": 0,
         "warning": 0,
