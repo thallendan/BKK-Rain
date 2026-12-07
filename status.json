@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "2 mm/h",
-      "detail": "1 of 126 gauges wet",
+      "detail": "0 of 124 gauges wet",
       "level": "normal"
     },
     {
@@ -44,7 +44,7 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-07T10:05:18Z",
+  "generated_utc": "2026-12-07T10:10:20Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions (1 feed stale or unavailable)",
@@ -93,20 +93,20 @@
     },
     "gauges": {
       "level": "watch",
-      "headline": "1 of 126 gauges wet · max 2 mm/h (Lat Phrao)",
+      "headline": "0 of 124 gauges wet · max 2 mm/h (Wang Thonglang)",
       "details": [
-        "126 of 130 gauges fresh",
-        "Heaviest 1 h: 2.5 mm; heaviest 24 h: 65.0 mm",
+        "124 of 130 gauges fresh",
+        "Heaviest 1 h: 2.5 mm; heaviest 24 h: 63.0 mm",
         "Outlying rain: 0 of 454 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-07T10:00:00Z",
+      "updated_utc": "2026-12-07T10:05:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
         "max_1h": 2.5,
-        "wet": 1,
-        "fresh": 126
+        "wet": 0,
+        "fresh": 124
       },
       "level_since_utc": "2026-12-06T12:25:18Z"
     },
