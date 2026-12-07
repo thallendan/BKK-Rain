@@ -21,9 +21,9 @@
       "id": "tide",
       "site": "macro",
       "label": "Pak Nam tide",
-      "value": "+1.02 m",
-      "detail": "surge risk moderate",
-      "level": "watch"
+      "value": "+0.92 m",
+      "detail": "surge risk low",
+      "level": "normal"
     },
     {
       "id": "klongs",
@@ -38,52 +38,52 @@
       "site": null,
       "label": "Flooded road sensors (BMA)",
       "value": "0",
-      "detail": "of 243 active sensors",
+      "detail": "of 242 active sensors",
       "level": "normal",
-      "updated_utc": "2026-12-07T01:00:00Z",
+      "updated_utc": "2026-12-07T02:00:00Z",
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-07T02:00:28Z",
+  "generated_utc": "2026-12-07T02:05:18Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions (1 feed stale or unavailable)",
     "not_current": [
-      "roads"
+      "klongs"
     ]
   },
   "sites": {
     "macro": {
-      "level": "watch",
-      "headline": "Monsoon -54% drier · 4-dam 74% · Pak Nam +1.02 m",
+      "level": "normal",
+      "headline": "Monsoon -54% drier · 4-dam 74% · Pak Nam +0.92 m",
       "details": [
         "Bangkok-zone net teleconnection anomaly -54.5%",
         "MJO phase 2 (amp 1.79)",
         "Nino 3.4 +3.20 C",
         "Chao Phraya 4-dam storage 74.3%",
         "Near full (95%+): pasak, srinagarind",
-        "Pak Nam tide +1.020 m MSL, surge risk MODERATE"
+        "Pak Nam tide +0.920 m MSL, surge risk LOW"
       ],
       "ok": true,
-      "updated_utc": "2026-12-07T01:30:31Z",
+      "updated_utc": "2026-12-07T02:00:40Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "tide_msl": 1.02,
-        "surge_risk": "MODERATE"
+        "tide_msl": 0.92,
+        "surge_risk": "LOW"
       },
-      "level_since_utc": "2026-12-06T21:35:19Z"
+      "level_since_utc": "2026-12-07T02:05:18Z"
     },
     "monsoon": {
       "level": "normal",
-      "headline": "NE 3.1 m/s · 5 mm next 24 h · BERTRAND-27 2794 km",
+      "headline": "NE 3.2 m/s · 5 mm next 24 h · BERTRAND-27 2778 km",
       "details": [
-        "Regime NE, 850 hPa wind 3.1 m/s",
+        "Regime NE, 850 hPa wind 3.2 m/s",
         "Model rain for Bangkok, next 24 h: 5 mm",
-        "Nearest cyclone BERTRAND-27 2794 km, alert Green"
+        "Nearest cyclone BERTRAND-27 2778 km, alert Green"
       ],
       "ok": true,
-      "updated_utc": "2026-12-07T01:00:27Z",
+      "updated_utc": "2026-12-07T02:00:26Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -112,35 +112,35 @@
     },
     "roads": {
       "level": "normal",
-      "headline": "No flooding reported · 243 of 252 sensors active",
+      "headline": "No flooding reported · 242 of 252 sensors active",
       "details": [
         "Depth as reported by BMA (probably cm)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-07T01:00:00Z",
+      "updated_utc": "2026-12-07T02:00:00Z",
       "max_age_min": 45,
-      "stale": true,
+      "stale": false,
       "metrics": {
         "flooded": 0,
-        "active": 243
+        "active": 242
       },
       "level_since_utc": "2026-12-06T13:05:16Z"
     },
     "hydro": {
-      "level": "watch",
-      "headline": "klong nodes normal · Pak Nam +1.02 m",
+      "level": "normal",
+      "headline": "klong nodes normal · Pak Nam +0.92 m",
       "details": [
         "15 of 15 klong nodes found, 0 offline",
-        "Pak Nam +1.020 m MSL, surge risk MODERATE",
+        "Pak Nam +0.920 m MSL, surge risk LOW",
         "Dams near full (95%+): pasak, srinagarind",
         "C.2 Nakhon Sawan 17.63 m MSL, flow 413 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-07T01:30:31Z",
+      "updated_utc": "2026-12-07T02:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
-      "level_since_utc": "2026-12-06T21:35:19Z"
+      "level_since_utc": "2026-12-07T02:05:18Z"
     },
     "klongs": {
       "level": "normal",
@@ -152,7 +152,7 @@
       "ok": true,
       "updated_utc": "2026-12-07T01:20:00Z",
       "max_age_min": 45,
-      "stale": false,
+      "stale": true,
       "metrics": {
         "critical": 0,
         "warning": 0,
