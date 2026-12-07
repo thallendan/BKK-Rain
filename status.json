@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "2 mm/h",
-      "detail": "0 of 126 gauges wet",
+      "detail": "1 of 126 gauges wet",
       "level": "normal"
     },
     {
@@ -44,12 +44,12 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-07T09:40:19Z",
+  "generated_utc": "2026-12-07T09:45:20Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions (1 feed stale or unavailable)",
     "not_current": [
-      "klongs"
+      "roads"
     ]
   },
   "sites": {
@@ -93,19 +93,19 @@
     },
     "gauges": {
       "level": "watch",
-      "headline": "0 of 126 gauges wet · max 2 mm/h (Lat Phrao)",
+      "headline": "1 of 126 gauges wet · max 2 mm/h (Lat Phrao)",
       "details": [
         "126 of 130 gauges fresh",
-        "Heaviest 1 h: 2.5 mm; heaviest 24 h: 82.5 mm",
-        "Outlying rain data is stale"
+        "Heaviest 1 h: 2.5 mm; heaviest 24 h: 80.5 mm",
+        "Outlying rain: 0 of 454 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-07T09:35:00Z",
+      "updated_utc": "2026-12-07T09:40:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
         "max_1h": 2.5,
-        "wet": 0,
+        "wet": 1,
         "fresh": 126
       },
       "level_since_utc": "2026-12-06T12:25:18Z"
@@ -119,7 +119,7 @@
       "ok": true,
       "updated_utc": "2026-12-07T09:00:00Z",
       "max_age_min": 45,
-      "stale": false,
+      "stale": true,
       "metrics": {
         "flooded": 0,
         "active": 242
@@ -150,9 +150,9 @@
         "0 level sensors reporting offline (-99)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-07T08:20:00Z",
+      "updated_utc": "2026-12-07T09:20:00Z",
       "max_age_min": 45,
-      "stale": true,
+      "stale": false,
       "metrics": {
         "critical": 0,
         "warning": 0,
