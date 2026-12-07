@@ -44,12 +44,13 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-07T01:45:21Z",
+  "generated_utc": "2026-12-07T01:50:19Z",
   "overall": {
     "level": "watch",
-    "headline": "Watch: elevated conditions (1 feed stale or unavailable)",
+    "headline": "Watch: elevated conditions (2 feeds stale or unavailable)",
     "not_current": [
-      "roads"
+      "roads",
+      "klongs"
     ]
   },
   "sites": {
@@ -100,7 +101,7 @@
         "Outlying rain: 0 of 475 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-07T01:40:00Z",
+      "updated_utc": "2026-12-07T01:45:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -150,9 +151,9 @@
         "0 level sensors reporting offline (-99)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-07T01:20:00Z",
+      "updated_utc": "2026-12-07T00:20:00Z",
       "max_age_min": 45,
-      "stale": false,
+      "stale": true,
       "metrics": {
         "critical": 0,
         "warning": 0,
