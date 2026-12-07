@@ -44,12 +44,12 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-07T13:40:21Z",
+  "generated_utc": "2026-12-07T13:45:24Z",
   "overall": {
     "level": "normal",
     "headline": "All current feeds normal (1 feed stale or unavailable)",
     "not_current": [
-      "klongs"
+      "roads"
     ]
   },
   "sites": {
@@ -97,10 +97,10 @@
       "details": [
         "127 of 130 gauges fresh",
         "Heaviest 1 h: 0.0 mm; heaviest 24 h: 2.5 mm",
-        "Outlying rain data is stale"
+        "Outlying rain: 0 of 465 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-07T13:35:00Z",
+      "updated_utc": "2026-12-07T13:40:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -119,7 +119,7 @@
       "ok": true,
       "updated_utc": "2026-12-07T13:00:00Z",
       "max_age_min": 45,
-      "stale": false,
+      "stale": true,
       "metrics": {
         "flooded": 0,
         "active": 242
@@ -150,9 +150,9 @@
         "0 level sensors reporting offline (-99)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-07T12:20:00Z",
+      "updated_utc": "2026-12-07T13:20:00Z",
       "max_age_min": 45,
-      "stale": true,
+      "stale": false,
       "metrics": {
         "critical": 0,
         "warning": 0,
