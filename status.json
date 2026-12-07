@@ -44,12 +44,13 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-07T08:04:02Z",
+  "generated_utc": "2026-12-07T08:05:17Z",
   "overall": {
     "level": "watch",
-    "headline": "Watch: elevated conditions (1 feed stale or unavailable)",
+    "headline": "Watch: elevated conditions (2 feeds stale or unavailable)",
     "not_current": [
-      "roads"
+      "roads",
+      "klongs"
     ]
   },
   "sites": {
@@ -152,7 +153,7 @@
       "ok": true,
       "updated_utc": "2026-12-07T07:20:00Z",
       "max_age_min": 45,
-      "stale": false,
+      "stale": true,
       "metrics": {
         "critical": 0,
         "warning": 0,
