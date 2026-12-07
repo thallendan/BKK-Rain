@@ -44,7 +44,7 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-07T09:20:23Z",
+  "generated_utc": "2026-12-07T09:25:20Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions (1 feed stale or unavailable)",
@@ -96,11 +96,11 @@
       "headline": "1 of 126 gauges wet · max 2 mm/h (Lat Phrao)",
       "details": [
         "126 of 130 gauges fresh",
-        "Heaviest 1 h: 2.5 mm; heaviest 24 h: 90.5 mm",
+        "Heaviest 1 h: 2.5 mm; heaviest 24 h: 89.0 mm",
         "Outlying rain: 1 of 435 stations wet, 1 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-07T09:15:00Z",
+      "updated_utc": "2026-12-07T09:20:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
