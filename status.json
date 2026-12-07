@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "2 mm/h",
-      "detail": "0 of 125 gauges wet",
+      "detail": "0 of 126 gauges wet",
       "level": "normal"
     },
     {
@@ -44,7 +44,7 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-07T10:25:18Z",
+  "generated_utc": "2026-12-07T10:30:32Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions (1 feed stale or unavailable)",
@@ -93,20 +93,20 @@
     },
     "gauges": {
       "level": "watch",
-      "headline": "0 of 125 gauges wet · max 2 mm/h (Wang Thonglang)",
+      "headline": "0 of 126 gauges wet · max 2 mm/h (Wang Thonglang)",
       "details": [
-        "125 of 130 gauges fresh",
-        "Heaviest 1 h: 2.5 mm; heaviest 24 h: 61.0 mm",
-        "Outlying rain: 0 of 454 stations wet, 0 heavy"
+        "126 of 130 gauges fresh",
+        "Heaviest 1 h: 2.5 mm; heaviest 24 h: 60.5 mm",
+        "Outlying rain data is stale"
       ],
       "ok": true,
-      "updated_utc": "2026-12-07T10:20:00Z",
+      "updated_utc": "2026-12-07T10:25:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
         "max_1h": 2.5,
         "wet": 0,
-        "fresh": 125
+        "fresh": 126
       },
       "level_since_utc": "2026-12-06T12:25:18Z"
     },
