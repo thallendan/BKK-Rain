@@ -13,7 +13,7 @@
       "id": "rain_24h",
       "site": "monsoon",
       "label": "Model rain, next 24 h",
-      "value": "4 mm",
+      "value": "0 mm",
       "detail": "Bangkok, weather model",
       "level": "normal"
     },
@@ -44,7 +44,7 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-07T08:00:30Z",
+  "generated_utc": "2026-12-07T08:04:02Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions (1 feed stale or unavailable)",
@@ -65,7 +65,7 @@
         "Pak Nam tide +0.830 m MSL, surge risk LOW"
       ],
       "ok": true,
-      "updated_utc": "2026-12-07T07:48:00Z",
+      "updated_utc": "2026-12-07T08:00:40Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -76,18 +76,18 @@
     },
     "monsoon": {
       "level": "normal",
-      "headline": "E 2.8 m/s · 4 mm next 24 h · BERTRAND-27 2778 km",
+      "headline": "E 2.8 m/s · 0 mm next 24 h · BERTRAND-27 2786 km",
       "details": [
         "Regime E, 850 hPa wind 2.8 m/s",
-        "Model rain for Bangkok, next 24 h: 4 mm",
-        "Nearest cyclone BERTRAND-27 2778 km, alert Green"
+        "Model rain for Bangkok, next 24 h: 0 mm",
+        "Nearest cyclone BERTRAND-27 2786 km, alert Green"
       ],
       "ok": true,
-      "updated_utc": "2026-12-07T07:00:35Z",
+      "updated_utc": "2026-12-07T08:00:28Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "rain24": 4.1
+        "rain24": 0.1
       },
       "level_since_utc": "2026-11-24T14:15:22Z"
     },
@@ -100,7 +100,7 @@
         "Outlying rain: 0 of 463 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-07T07:55:00Z",
+      "updated_utc": "2026-12-07T08:00:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -136,7 +136,7 @@
         "C.2 Nakhon Sawan 17.62 m MSL, flow 411 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-07T07:48:00Z",
+      "updated_utc": "2026-12-07T08:00:40Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
