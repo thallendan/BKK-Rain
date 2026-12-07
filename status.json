@@ -5,7 +5,7 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "2 mm/h",
+      "value": "0 mm/h",
       "detail": "0 of 127 gauges wet",
       "level": "normal"
     },
@@ -44,11 +44,13 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-07T19:40:23Z",
+  "generated_utc": "2026-12-07T19:45:21Z",
   "overall": {
     "level": "normal",
-    "headline": "All current feeds normal",
-    "not_current": []
+    "headline": "All current feeds normal (1 feed stale or unavailable)",
+    "not_current": [
+      "roads"
+    ]
   },
   "sites": {
     "macro": {
@@ -91,18 +93,18 @@
     },
     "gauges": {
       "level": "normal",
-      "headline": "0 of 127 gauges wet · max 2 mm/h (Bangkok Yai)",
+      "headline": "0 of 127 gauges wet",
       "details": [
         "127 of 130 gauges fresh",
-        "Heaviest 1 h: 1.5 mm; heaviest 24 h: 2.5 mm",
-        "Outlying rain data is stale"
+        "Heaviest 1 h: 0.0 mm; heaviest 24 h: 2.5 mm",
+        "Outlying rain: 0 of 460 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-07T19:35:00Z",
+      "updated_utc": "2026-12-07T19:40:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 1.5,
+        "max_1h": 0.0,
         "wet": 0,
         "fresh": 127
       },
@@ -117,7 +119,7 @@
       "ok": true,
       "updated_utc": "2026-12-07T19:00:00Z",
       "max_age_min": 45,
-      "stale": false,
+      "stale": true,
       "metrics": {
         "flooded": 0,
         "active": 242
