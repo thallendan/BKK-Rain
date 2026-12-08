@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "6 mm/h",
-      "detail": "0 of 120 gauges wet",
+      "detail": "1 of 120 gauges wet",
       "level": "normal"
     },
     {
@@ -38,18 +38,17 @@
       "site": null,
       "label": "Flooded road sensors (BMA)",
       "value": "0",
-      "detail": "of 242 active sensors",
+      "detail": "of 243 active sensors",
       "level": "normal",
-      "updated_utc": "2026-12-08T06:00:00Z",
+      "updated_utc": "2026-12-08T07:00:00Z",
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-08T07:05:16Z",
+  "generated_utc": "2026-12-08T07:10:21Z",
   "overall": {
     "level": "normal",
-    "headline": "All current feeds normal (2 feeds stale or unavailable)",
+    "headline": "All current feeds normal (1 feed stale or unavailable)",
     "not_current": [
-      "roads",
       "klongs"
     ]
   },
@@ -94,36 +93,36 @@
     },
     "gauges": {
       "level": "normal",
-      "headline": "0 of 120 gauges wet · max 6 mm/h (Watthana)",
+      "headline": "1 of 120 gauges wet · max 6 mm/h (Watthana)",
       "details": [
         "120 of 126 gauges fresh",
         "Heaviest 1 h: 5.5 mm; heaviest 24 h: 5.5 mm",
         "Outlying rain: 1 of 457 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-08T07:00:00Z",
+      "updated_utc": "2026-12-08T07:05:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
         "max_1h": 5.5,
-        "wet": 0,
+        "wet": 1,
         "fresh": 120
       },
       "level_since_utc": "2026-12-07T10:35:18Z"
     },
     "roads": {
       "level": "normal",
-      "headline": "No flooding reported · 242 of 252 sensors active",
+      "headline": "No flooding reported · 243 of 252 sensors active",
       "details": [
         "Depth as reported by BMA (probably cm)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-08T06:00:00Z",
+      "updated_utc": "2026-12-08T07:00:00Z",
       "max_age_min": 45,
-      "stale": true,
+      "stale": false,
       "metrics": {
         "flooded": 0,
-        "active": 242
+        "active": 243
       },
       "level_since_utc": "2026-12-06T13:05:16Z"
     },
@@ -137,7 +136,7 @@
         "C.2 Nakhon Sawan 17.46 m MSL, flow 376 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-08T07:00:52Z",
+      "updated_utc": "2026-12-08T07:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
