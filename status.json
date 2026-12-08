@@ -44,7 +44,7 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-08T10:55:17Z",
+  "generated_utc": "2026-12-08T11:00:36Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions (1 feed stale or unavailable)",
@@ -83,7 +83,7 @@
         "Nearest cyclone SIX-26 2439 km, alert Green"
       ],
       "ok": true,
-      "updated_utc": "2026-12-08T10:00:26Z",
+      "updated_utc": "2026-12-08T10:57:25Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -100,7 +100,7 @@
         "Outlying rain: 4 of 469 stations wet, 1 heavy, rain approaching"
       ],
       "ok": true,
-      "updated_utc": "2026-12-08T10:50:00Z",
+      "updated_utc": "2026-12-08T10:55:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
