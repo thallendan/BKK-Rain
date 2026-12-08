@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "1 mm/h",
-      "detail": "1 of 125 gauges wet",
+      "detail": "1 of 126 gauges wet",
       "level": "normal"
     },
     {
@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-08T23:35:25Z",
+  "generated_utc": "2026-12-08T23:40:20Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions",
@@ -74,14 +74,14 @@
     },
     "monsoon": {
       "level": "normal",
-      "headline": "NE 3.0 m/s · 8 mm next 24 h · SIX-26 2572 km",
+      "headline": "NE 3.1 m/s · 8 mm next 24 h · SIX-26 2572 km",
       "details": [
-        "Regime NE, 850 hPa wind 3.0 m/s",
+        "Regime NE, 850 hPa wind 3.1 m/s",
         "Model rain for Bangkok, next 24 h: 8 mm",
         "Nearest cyclone SIX-26 2572 km, alert Green"
       ],
       "ok": true,
-      "updated_utc": "2026-12-08T23:00:29Z",
+      "updated_utc": "2026-12-08T23:35:10Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -91,20 +91,20 @@
     },
     "gauges": {
       "level": "normal",
-      "headline": "1 of 125 gauges wet · max 1 mm/h (Bangkok Noi)",
+      "headline": "1 of 126 gauges wet · max 1 mm/h (Bangkok Noi)",
       "details": [
-        "125 of 130 gauges fresh",
+        "126 of 130 gauges fresh",
         "Heaviest 1 h: 1.0 mm; heaviest 24 h: 5.5 mm",
         "Outlying rain data is stale"
       ],
       "ok": true,
-      "updated_utc": "2026-12-08T23:30:00Z",
+      "updated_utc": "2026-12-08T23:35:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
         "max_1h": 1.0,
         "wet": 1,
-        "fresh": 125
+        "fresh": 126
       },
       "level_since_utc": "2026-12-08T16:30:25Z"
     },
