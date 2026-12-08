@@ -5,8 +5,8 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "2 mm/h",
-      "detail": "4 of 120 gauges wet",
+      "value": "4 mm/h",
+      "detail": "6 of 123 gauges wet",
       "level": "normal"
     },
     {
@@ -44,7 +44,7 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-08T08:15:30Z",
+  "generated_utc": "2026-12-08T08:20:20Z",
   "overall": {
     "level": "normal",
     "headline": "All current feeds normal (1 feed stale or unavailable)",
@@ -93,20 +93,20 @@
     },
     "gauges": {
       "level": "normal",
-      "headline": "4 of 120 gauges wet · max 2 mm/h (Bang Na)",
+      "headline": "6 of 123 gauges wet · max 4 mm/h (Phra Khanong)",
       "details": [
-        "120 of 129 gauges fresh",
-        "Heaviest 1 h: 2.5 mm; heaviest 24 h: 5.5 mm",
+        "123 of 128 gauges fresh",
+        "Heaviest 1 h: 4.5 mm; heaviest 24 h: 5.5 mm",
         "Outlying rain: 0 of 466 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-08T08:05:00Z",
+      "updated_utc": "2026-12-08T08:15:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 2.5,
-        "wet": 4,
-        "fresh": 120
+        "max_1h": 4.5,
+        "wet": 6,
+        "fresh": 123
       },
       "level_since_utc": "2026-12-07T10:35:18Z"
     },
