@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "4 mm/h",
-      "detail": "6 of 123 gauges wet",
+      "detail": "4 of 123 gauges wet",
       "level": "normal"
     },
     {
@@ -44,13 +44,11 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-08T08:20:20Z",
+  "generated_utc": "2026-12-08T08:25:18Z",
   "overall": {
     "level": "normal",
-    "headline": "All current feeds normal (1 feed stale or unavailable)",
-    "not_current": [
-      "klongs"
-    ]
+    "headline": "All current feeds normal",
+    "not_current": []
   },
   "sites": {
     "macro": {
@@ -93,19 +91,19 @@
     },
     "gauges": {
       "level": "normal",
-      "headline": "6 of 123 gauges wet · max 4 mm/h (Phra Khanong)",
+      "headline": "4 of 123 gauges wet · max 4 mm/h (Phra Khanong)",
       "details": [
         "123 of 128 gauges fresh",
         "Heaviest 1 h: 4.5 mm; heaviest 24 h: 5.5 mm",
         "Outlying rain: 0 of 466 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-08T08:15:00Z",
+      "updated_utc": "2026-12-08T08:20:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
         "max_1h": 4.5,
-        "wet": 6,
+        "wet": 4,
         "fresh": 123
       },
       "level_since_utc": "2026-12-07T10:35:18Z"
@@ -136,7 +134,7 @@
         "C.2 Nakhon Sawan 17.46 m MSL, flow 376 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-08T08:04:17Z",
+      "updated_utc": "2026-12-08T08:20:00Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
@@ -150,9 +148,9 @@
         "0 level sensors reporting offline (-99)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-08T07:20:00Z",
+      "updated_utc": "2026-12-08T08:20:00Z",
       "max_age_min": 45,
-      "stale": true,
+      "stale": false,
       "metrics": {
         "critical": 0,
         "warning": 0,
