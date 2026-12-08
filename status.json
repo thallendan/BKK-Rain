@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "6 mm/h",
-      "detail": "2 of 121 gauges wet",
+      "detail": "1 of 118 gauges wet",
       "level": "normal"
     },
     {
@@ -44,13 +44,11 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-08T07:25:17Z",
+  "generated_utc": "2026-12-08T07:30:27Z",
   "overall": {
     "level": "normal",
-    "headline": "All current feeds normal (1 feed stale or unavailable)",
-    "not_current": [
-      "klongs"
-    ]
+    "headline": "All current feeds normal",
+    "not_current": []
   },
   "sites": {
     "macro": {
@@ -93,20 +91,20 @@
     },
     "gauges": {
       "level": "normal",
-      "headline": "2 of 121 gauges wet · max 6 mm/h (Watthana)",
+      "headline": "1 of 118 gauges wet · max 6 mm/h (Huai Khwang)",
       "details": [
-        "121 of 126 gauges fresh",
+        "118 of 126 gauges fresh",
         "Heaviest 1 h: 5.5 mm; heaviest 24 h: 5.5 mm",
-        "Outlying rain: 1 of 456 stations wet, 0 heavy"
+        "Outlying rain data is stale"
       ],
       "ok": true,
-      "updated_utc": "2026-12-08T07:20:00Z",
+      "updated_utc": "2026-12-08T07:25:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
         "max_1h": 5.5,
-        "wet": 2,
-        "fresh": 121
+        "wet": 1,
+        "fresh": 118
       },
       "level_since_utc": "2026-12-07T10:35:18Z"
     },
@@ -136,7 +134,7 @@
         "C.2 Nakhon Sawan 17.46 m MSL, flow 376 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-08T07:04:17Z",
+      "updated_utc": "2026-12-08T07:20:00Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
@@ -150,9 +148,9 @@
         "0 level sensors reporting offline (-99)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-08T06:20:00Z",
+      "updated_utc": "2026-12-08T07:20:00Z",
       "max_age_min": 45,
-      "stale": true,
+      "stale": false,
       "metrics": {
         "critical": 0,
         "warning": 0,
