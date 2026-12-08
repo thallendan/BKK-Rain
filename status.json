@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "6 mm/h",
-      "detail": "1 of 118 gauges wet",
+      "detail": "0 of 123 gauges wet",
       "level": "normal"
     },
     {
@@ -44,7 +44,7 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-08T07:35:18Z",
+  "generated_utc": "2026-12-08T07:40:20Z",
   "overall": {
     "level": "normal",
     "headline": "All current feeds normal",
@@ -91,20 +91,20 @@
     },
     "gauges": {
       "level": "normal",
-      "headline": "1 of 118 gauges wet · max 6 mm/h (Huai Khwang)",
+      "headline": "0 of 123 gauges wet · max 6 mm/h (Huai Khwang)",
       "details": [
-        "118 of 126 gauges fresh",
+        "123 of 129 gauges fresh",
         "Heaviest 1 h: 5.5 mm; heaviest 24 h: 5.5 mm",
         "Outlying rain data is stale"
       ],
       "ok": true,
-      "updated_utc": "2026-12-08T07:25:00Z",
+      "updated_utc": "2026-12-08T07:35:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
         "max_1h": 5.5,
-        "wet": 1,
-        "fresh": 118
+        "wet": 0,
+        "fresh": 123
       },
       "level_since_utc": "2026-12-07T10:35:18Z"
     },
