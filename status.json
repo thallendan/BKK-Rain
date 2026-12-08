@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "5 mm/h",
-      "detail": "3 of 115 gauges wet",
+      "detail": "0 of 92 gauges wet",
       "level": "normal"
     },
     {
@@ -44,7 +44,7 @@
       "max_age_min": 45
     }
   ],
-  "generated_utc": "2026-12-08T08:45:21Z",
+  "generated_utc": "2026-12-08T08:50:24Z",
   "overall": {
     "level": "normal",
     "headline": "All current feeds normal (1 feed stale or unavailable)",
@@ -93,20 +93,20 @@
     },
     "gauges": {
       "level": "normal",
-      "headline": "3 of 115 gauges wet · max 5 mm/h (Phra Khanong)",
+      "headline": "0 of 92 gauges wet · max 5 mm/h (Phra Khanong)",
       "details": [
-        "115 of 130 gauges fresh",
+        "92 of 130 gauges fresh",
         "Heaviest 1 h: 5.0 mm; heaviest 24 h: 5.5 mm",
         "Outlying rain: 2 of 468 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-08T08:40:00Z",
+      "updated_utc": "2026-12-08T08:45:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
         "max_1h": 5.0,
-        "wet": 3,
-        "fresh": 115
+        "wet": 0,
+        "fresh": 92
       },
       "level_since_utc": "2026-12-07T10:35:18Z"
     },
