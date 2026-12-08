@@ -50,7 +50,7 @@ MAX_AGE_MIN = {
     "gauges": 20,     # BMA gauges, written every 5 min (the page itself warns at 20)
     "hydro": 120,     # master water file + klong map
     "klongs": 45,     # klong map
-    "roads": 45,      # BMA roadside flood sensors (master file)
+    "roads": 100,     # BMA roadside sensors report once an hour (stamped on the hour) plus publishing delay
 }
 
 # Same box the klong page uses for the Bangna focus area.
@@ -546,7 +546,7 @@ def build_highlights(sites, master=None):
                   "detail": (f"worst: {top.get('name_en')}, {top.get('depth')}" if wet and top else f"of {act} active sensors"),
                   "level": "warning" if wet >= 5 else "watch" if wet else "normal",
                   "updated_utc": iso(parse_iso(rf.get("newest_obs"))) if parse_iso(rf.get("newest_obs")) else None,
-                  "max_age_min": 45})
+                  "max_age_min": 100})
     return h
 
 

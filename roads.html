@@ -39,7 +39,7 @@ th{color:var(--mu);font-weight:600} .n{text-align:right}
 </main>
 <script>
 (function () {
-  var URL_ROADS = 'https://d2jyi6rznjny0r.cloudfront.net/road-flood-latest.json', MAX_AGE_MIN = 45;
+  var URL_ROADS = 'https://d2jyi6rznjny0r.cloudfront.net/road-flood-latest.json', MAX_AGE_MIN = 100;   // sensors report hourly, so 'old' means more than one missed cycle
   var $ = function (id) { return document.getElementById(id); };
   var data = null, map, layer, fitted = '';
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
