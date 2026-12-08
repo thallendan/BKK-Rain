@@ -5,7 +5,7 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "1 mm/h",
+      "value": "2 mm/h",
       "detail": "1 of 126 gauges wet",
       "level": "normal"
     },
@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-08T23:40:20Z",
+  "generated_utc": "2026-12-08T23:45:21Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions",
@@ -91,18 +91,18 @@
     },
     "gauges": {
       "level": "normal",
-      "headline": "1 of 126 gauges wet · max 1 mm/h (Bangkok Noi)",
+      "headline": "1 of 126 gauges wet · max 2 mm/h (Bangkok Noi)",
       "details": [
         "126 of 130 gauges fresh",
-        "Heaviest 1 h: 1.0 mm; heaviest 24 h: 5.5 mm",
-        "Outlying rain data is stale"
+        "Heaviest 1 h: 1.5 mm; heaviest 24 h: 5.5 mm",
+        "Outlying rain: 0 of 458 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-08T23:35:00Z",
+      "updated_utc": "2026-12-08T23:40:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 1.0,
+        "max_1h": 1.5,
         "wet": 1,
         "fresh": 126
       },
