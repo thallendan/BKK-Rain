@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "64 mm/h",
-      "detail": "85 of 124 gauges wet",
+      "detail": "87 of 124 gauges wet",
       "level": "critical"
     },
     {
@@ -44,11 +44,13 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-09T22:15:21Z",
+  "generated_utc": "2026-12-09T22:20:22Z",
   "overall": {
     "level": "critical",
-    "headline": "Critical: act on local alerts",
-    "not_current": []
+    "headline": "Critical: act on local alerts (1 feed stale or unavailable)",
+    "not_current": [
+      "klongs"
+    ]
   },
   "sites": {
     "macro": {
@@ -91,19 +93,19 @@
     },
     "gauges": {
       "level": "critical",
-      "headline": "85 of 124 gauges wet · max 64 mm/h (Min Buri) · rain at Bangkok edge",
+      "headline": "87 of 124 gauges wet · max 64 mm/h (Min Buri) · rain at Bangkok edge",
       "details": [
         "124 of 130 gauges fresh",
-        "Heaviest 1 h: 64.5 mm; heaviest 24 h: 94.5 mm",
+        "Heaviest 1 h: 64.5 mm; heaviest 24 h: 95.0 mm",
         "Outlying rain: 49 of 449 stations wet, 24 heavy, rain arrived"
       ],
       "ok": true,
-      "updated_utc": "2026-12-09T22:10:00Z",
+      "updated_utc": "2026-12-09T22:15:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
         "max_1h": 64.5,
-        "wet": 85,
+        "wet": 87,
         "fresh": 124
       },
       "level_since_utc": "2026-12-09T22:05:28Z"
@@ -152,7 +154,7 @@
       "ok": true,
       "updated_utc": "2026-12-09T21:35:00Z",
       "max_age_min": 45,
-      "stale": false,
+      "stale": true,
       "metrics": {
         "critical": 0,
         "warning": 0,
