@@ -5,8 +5,8 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "0 mm/h",
-      "detail": "0 of 123 gauges wet",
+      "value": "1 mm/h",
+      "detail": "2 of 123 gauges wet",
       "level": "normal"
     },
     {
@@ -21,7 +21,7 @@
       "id": "tide",
       "site": "macro",
       "label": "Pak Nam tide",
-      "value": "-1.51 m",
+      "value": "-1.53 m",
       "detail": "surge risk low",
       "level": "normal"
     },
@@ -40,11 +40,11 @@
       "value": "0",
       "detail": "of 243 active sensors",
       "level": "normal",
-      "updated_utc": "2026-12-09T17:00:00Z",
+      "updated_utc": "2026-12-09T18:00:00Z",
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-09T18:00:36Z",
+  "generated_utc": "2026-12-09T18:04:46Z",
   "overall": {
     "level": "normal",
     "headline": "All current feeds normal",
@@ -53,35 +53,35 @@
   "sites": {
     "macro": {
       "level": "normal",
-      "headline": "Monsoon -28% drier · 4-dam 74% · Pak Nam -1.51 m",
+      "headline": "Monsoon -28% drier · 4-dam 74% · Pak Nam -1.53 m",
       "details": [
         "Bangkok-zone net teleconnection anomaly -27.7%",
         "MJO phase 3 (amp 1.60)",
         "Nino 3.4 +3.20 C",
         "Chao Phraya 4-dam storage 73.7%",
         "Near full (95%+): pasak, srinagarind",
-        "Pak Nam tide -1.510 m MSL, surge risk LOW"
+        "Pak Nam tide -1.530 m MSL, surge risk LOW"
       ],
       "ok": true,
-      "updated_utc": "2026-12-09T17:30:36Z",
+      "updated_utc": "2026-12-09T18:00:42Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "tide_msl": -1.51,
+        "tide_msl": -1.53,
         "surge_risk": "LOW"
       },
       "level_since_utc": "2026-12-09T10:35:17Z"
     },
     "monsoon": {
       "level": "normal",
-      "headline": "E 6.6 m/s · 8 mm next 24 h · KAANI-26 2744 km",
+      "headline": "E 6.4 m/s · 8 mm next 24 h · KAANI-26 2744 km",
       "details": [
-        "Regime E, 850 hPa wind 6.6 m/s",
+        "Regime E, 850 hPa wind 6.4 m/s",
         "Model rain for Bangkok, next 24 h: 8 mm",
         "Nearest cyclone KAANI-26 2744 km, alert Green"
       ],
       "ok": true,
-      "updated_utc": "2026-12-09T17:00:30Z",
+      "updated_utc": "2026-12-09T18:00:26Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -91,19 +91,19 @@
     },
     "gauges": {
       "level": "normal",
-      "headline": "0 of 123 gauges wet · max 0 mm/h (Ratchathewi)",
+      "headline": "2 of 123 gauges wet · max 1 mm/h (Bang Khun Thian)",
       "details": [
         "123 of 130 gauges fresh",
-        "Heaviest 1 h: 0.5 mm; heaviest 24 h: 24.0 mm",
+        "Heaviest 1 h: 1.0 mm; heaviest 24 h: 24.0 mm",
         "Outlying rain: 2 of 462 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-09T17:55:00Z",
+      "updated_utc": "2026-12-09T18:00:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 0.5,
-        "wet": 0,
+        "max_1h": 1.0,
+        "wet": 2,
         "fresh": 123
       },
       "level_since_utc": "2026-12-09T11:30:24Z"
@@ -115,7 +115,7 @@
         "Depth as reported by BMA (probably cm)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-09T17:00:00Z",
+      "updated_utc": "2026-12-09T18:00:00Z",
       "max_age_min": 100,
       "stale": false,
       "metrics": {
@@ -126,15 +126,15 @@
     },
     "hydro": {
       "level": "normal",
-      "headline": "klong nodes normal · Pak Nam -1.51 m",
+      "headline": "klong nodes normal · Pak Nam -1.53 m",
       "details": [
         "15 of 15 klong nodes found, 0 offline",
-        "Pak Nam -1.510 m MSL, surge risk LOW",
+        "Pak Nam -1.530 m MSL, surge risk LOW",
         "Dams near full (95%+): pasak, srinagarind",
         "C.2 Nakhon Sawan 17.34 m MSL, flow 350 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-09T17:30:36Z",
+      "updated_utc": "2026-12-09T18:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
