@@ -5,9 +5,9 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "25 mm/h",
-      "detail": "7 of 125 gauges wet",
-      "level": "watch"
+      "value": "40 mm/h",
+      "detail": "8 of 125 gauges wet",
+      "level": "warning"
     },
     {
       "id": "rain_24h",
@@ -44,13 +44,11 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-09T20:25:26Z",
+  "generated_utc": "2026-12-09T20:30:27Z",
   "overall": {
-    "level": "watch",
-    "headline": "Watch: elevated conditions (1 feed stale or unavailable)",
-    "not_current": [
-      "klongs"
-    ]
+    "level": "warning",
+    "headline": "Warning: significant conditions",
+    "not_current": []
   },
   "sites": {
     "macro": {
@@ -92,23 +90,23 @@
       "level_since_utc": "2026-11-24T14:15:22Z"
     },
     "gauges": {
-      "level": "watch",
-      "headline": "7 of 125 gauges wet · max 25 mm/h (Nong Chok) · rain at Bangkok edge",
+      "level": "warning",
+      "headline": "8 of 125 gauges wet · max 40 mm/h (Nong Chok)",
       "details": [
         "125 of 130 gauges fresh",
-        "Heaviest 1 h: 25.0 mm; heaviest 24 h: 25.0 mm",
-        "Outlying rain: 8 of 456 stations wet, 5 heavy, rain arrived"
+        "Heaviest 1 h: 40.0 mm; heaviest 24 h: 40.0 mm",
+        "Outlying rain data is stale"
       ],
       "ok": true,
-      "updated_utc": "2026-12-09T20:20:00Z",
+      "updated_utc": "2026-12-09T20:25:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 25.0,
-        "wet": 7,
+        "max_1h": 40.0,
+        "wet": 8,
         "fresh": 125
       },
-      "level_since_utc": "2026-12-09T19:45:21Z"
+      "level_since_utc": "2026-12-09T20:30:27Z"
     },
     "roads": {
       "level": "watch",
@@ -138,7 +136,7 @@
         "C.2 Nakhon Sawan 17.34 m MSL, flow 350 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-09T20:04:17Z",
+      "updated_utc": "2026-12-09T20:30:00Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
@@ -152,9 +150,9 @@
         "0 level sensors reporting offline (-99)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-09T19:20:00Z",
+      "updated_utc": "2026-12-09T20:35:00Z",
       "max_age_min": 45,
-      "stale": true,
+      "stale": false,
       "metrics": {
         "critical": 0,
         "warning": 0,
