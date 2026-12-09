@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "62 mm/h",
-      "detail": "72 of 125 gauges wet",
+      "detail": "78 of 124 gauges wet",
       "level": "critical"
     },
     {
@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-09T22:05:28Z",
+  "generated_utc": "2026-12-09T22:10:28Z",
   "overall": {
     "level": "critical",
     "headline": "Critical: act on local alerts",
@@ -91,20 +91,20 @@
     },
     "gauges": {
       "level": "critical",
-      "headline": "72 of 125 gauges wet · max 62 mm/h (Min Buri) · rain at Bangkok edge",
+      "headline": "78 of 124 gauges wet · max 62 mm/h (Min Buri) · rain at Bangkok edge",
       "details": [
-        "125 of 130 gauges fresh",
+        "124 of 130 gauges fresh",
         "Heaviest 1 h: 61.5 mm; heaviest 24 h: 94.0 mm",
         "Outlying rain: 45 of 449 stations wet, 22 heavy, rain arrived"
       ],
       "ok": true,
-      "updated_utc": "2026-12-09T22:00:00Z",
+      "updated_utc": "2026-12-09T22:05:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
         "max_1h": 61.5,
-        "wet": 72,
-        "fresh": 125
+        "wet": 78,
+        "fresh": 124
       },
       "level_since_utc": "2026-12-09T22:05:28Z"
     },
