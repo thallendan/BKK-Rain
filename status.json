@@ -5,9 +5,9 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "63 mm/h",
-      "detail": "17 of 125 gauges wet",
-      "level": "critical"
+      "value": "56 mm/h",
+      "detail": "18 of 125 gauges wet",
+      "level": "warning"
     },
     {
       "id": "rain_24h",
@@ -44,10 +44,10 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-09T21:20:21Z",
+  "generated_utc": "2026-12-09T21:25:18Z",
   "overall": {
-    "level": "critical",
-    "headline": "Critical: act on local alerts (1 feed stale or unavailable)",
+    "level": "warning",
+    "headline": "Warning: significant conditions (1 feed stale or unavailable)",
     "not_current": [
       "klongs"
     ]
@@ -92,23 +92,23 @@
       "level_since_utc": "2026-11-24T14:15:22Z"
     },
     "gauges": {
-      "level": "critical",
-      "headline": "17 of 125 gauges wet · max 63 mm/h (Nong Chok)",
+      "level": "warning",
+      "headline": "18 of 125 gauges wet · max 56 mm/h (Nong Chok)",
       "details": [
         "125 of 130 gauges fresh",
-        "Heaviest 1 h: 63.0 mm; heaviest 24 h: 86.0 mm",
+        "Heaviest 1 h: 56.0 mm; heaviest 24 h: 87.5 mm",
         "Outlying rain: 34 of 433 stations wet, 11 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-09T21:15:00Z",
+      "updated_utc": "2026-12-09T21:20:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 63.0,
-        "wet": 17,
+        "max_1h": 56.0,
+        "wet": 18,
         "fresh": 125
       },
-      "level_since_utc": "2026-12-09T20:45:27Z"
+      "level_since_utc": "2026-12-09T21:25:18Z"
     },
     "roads": {
       "level": "watch",
