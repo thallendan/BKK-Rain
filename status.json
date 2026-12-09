@@ -44,10 +44,10 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-09T18:40:23Z",
+  "generated_utc": "2026-12-09T18:45:22Z",
   "overall": {
-    "level": "normal",
-    "headline": "All current feeds normal",
+    "level": "watch",
+    "headline": "Watch: elevated conditions",
     "not_current": []
   },
   "sites": {
@@ -90,12 +90,12 @@
       "level_since_utc": "2026-11-24T14:15:22Z"
     },
     "gauges": {
-      "level": "normal",
-      "headline": "4 of 124 gauges wet · max 3 mm/h (Bang Khun Thian)",
+      "level": "watch",
+      "headline": "4 of 124 gauges wet · max 3 mm/h (Bang Khun Thian) · rain at Bangkok edge",
       "details": [
         "124 of 130 gauges fresh",
         "Heaviest 1 h: 3.0 mm; heaviest 24 h: 24.0 mm",
-        "Outlying rain data is stale"
+        "Outlying rain: 7 of 455 stations wet, 0 heavy, rain arrived"
       ],
       "ok": true,
       "updated_utc": "2026-12-09T18:35:00Z",
@@ -106,7 +106,7 @@
         "wet": 4,
         "fresh": 124
       },
-      "level_since_utc": "2026-12-09T11:30:24Z"
+      "level_since_utc": "2026-12-09T18:45:22Z"
     },
     "roads": {
       "level": "normal",
