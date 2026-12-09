@@ -21,7 +21,7 @@
       "id": "tide",
       "site": "macro",
       "label": "Pak Nam tide",
-      "value": "-1.53 m",
+      "value": "-1.38 m",
       "detail": "surge risk low",
       "level": "normal"
     },
@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-09T18:30:26Z",
+  "generated_utc": "2026-12-09T18:35:16Z",
   "overall": {
     "level": "normal",
     "headline": "All current feeds normal (1 feed stale or unavailable)",
@@ -55,21 +55,21 @@
   "sites": {
     "macro": {
       "level": "normal",
-      "headline": "Monsoon -28% drier · 4-dam 74% · Pak Nam -1.53 m",
+      "headline": "Monsoon -28% drier · 4-dam 74% · Pak Nam -1.38 m",
       "details": [
         "Bangkok-zone net teleconnection anomaly -27.7%",
         "MJO phase 3 (amp 1.60)",
         "Nino 3.4 +3.20 C",
         "Chao Phraya 4-dam storage 73.7%",
         "Near full (95%+): pasak, srinagarind",
-        "Pak Nam tide -1.530 m MSL, surge risk LOW"
+        "Pak Nam tide -1.380 m MSL, surge risk LOW"
       ],
       "ok": true,
-      "updated_utc": "2026-12-09T18:00:42Z",
+      "updated_utc": "2026-12-09T18:30:37Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "tide_msl": -1.53,
+        "tide_msl": -1.38,
         "surge_risk": "LOW"
       },
       "level_since_utc": "2026-12-09T10:35:17Z"
@@ -100,7 +100,7 @@
         "Outlying rain data is stale"
       ],
       "ok": true,
-      "updated_utc": "2026-12-09T18:25:00Z",
+      "updated_utc": "2026-12-09T18:30:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -128,15 +128,15 @@
     },
     "hydro": {
       "level": "normal",
-      "headline": "klong nodes normal · Pak Nam -1.53 m",
+      "headline": "klong nodes normal · Pak Nam -1.38 m",
       "details": [
         "15 of 15 klong nodes found, 0 offline",
-        "Pak Nam -1.530 m MSL, surge risk LOW",
+        "Pak Nam -1.380 m MSL, surge risk LOW",
         "Dams near full (95%+): pasak, srinagarind",
         "C.2 Nakhon Sawan 17.34 m MSL, flow 350 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-09T18:04:17Z",
+      "updated_utc": "2026-12-09T18:30:37Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
