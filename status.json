@@ -5,8 +5,8 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "42 mm/h",
-      "detail": "84 of 125 gauges wet",
+      "value": "40 mm/h",
+      "detail": "72 of 125 gauges wet",
       "level": "warning"
     },
     {
@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-09T23:35:16Z",
+  "generated_utc": "2026-12-09T23:40:22Z",
   "overall": {
     "level": "critical",
     "headline": "Critical: act on local alerts",
@@ -91,19 +91,19 @@
     },
     "gauges": {
       "level": "warning",
-      "headline": "84 of 125 gauges wet · max 42 mm/h (Phasi Charoen)",
+      "headline": "72 of 125 gauges wet · max 40 mm/h (Phasi Charoen)",
       "details": [
         "125 of 130 gauges fresh",
-        "Heaviest 1 h: 42.0 mm; heaviest 24 h: 95.0 mm",
+        "Heaviest 1 h: 40.0 mm; heaviest 24 h: 95.0 mm",
         "Outlying rain data is stale"
       ],
       "ok": true,
-      "updated_utc": "2026-12-09T23:30:00Z",
+      "updated_utc": "2026-12-09T23:35:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 42.0,
-        "wet": 84,
+        "max_1h": 40.0,
+        "wet": 72,
         "fresh": 125
       },
       "level_since_utc": "2026-12-09T22:30:26Z"
