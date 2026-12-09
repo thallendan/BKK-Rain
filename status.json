@@ -5,8 +5,8 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "49 mm/h",
-      "detail": "87 of 124 gauges wet",
+      "value": "50 mm/h",
+      "detail": "91 of 124 gauges wet",
       "level": "warning"
     },
     {
@@ -29,9 +29,9 @@
       "id": "klongs",
       "site": "klongs",
       "label": "Klong alerts (Bangna)",
-      "value": "1",
-      "detail": "0 critical, 1 warning",
-      "level": "warning"
+      "value": "0",
+      "detail": "0 critical, 0 warning",
+      "level": "normal"
     },
     {
       "id": "roads",
@@ -44,11 +44,13 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-09T22:35:17Z",
+  "generated_utc": "2026-12-09T22:40:21Z",
   "overall": {
     "level": "warning",
-    "headline": "Warning: significant conditions",
-    "not_current": []
+    "headline": "Warning: significant conditions (1 feed stale or unavailable)",
+    "not_current": [
+      "klongs"
+    ]
   },
   "sites": {
     "macro": {
@@ -91,19 +93,19 @@
     },
     "gauges": {
       "level": "warning",
-      "headline": "87 of 124 gauges wet · max 49 mm/h (Phra Khanong)",
+      "headline": "91 of 124 gauges wet · max 50 mm/h (Phra Khanong)",
       "details": [
         "124 of 130 gauges fresh",
-        "Heaviest 1 h: 49.0 mm; heaviest 24 h: 95.0 mm",
+        "Heaviest 1 h: 49.5 mm; heaviest 24 h: 95.0 mm",
         "Outlying rain data is stale"
       ],
       "ok": true,
-      "updated_utc": "2026-12-09T22:30:00Z",
+      "updated_utc": "2026-12-09T22:35:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 49.0,
-        "wet": 87,
+        "max_1h": 49.5,
+        "wet": 91,
         "fresh": 124
       },
       "level_since_utc": "2026-12-09T22:30:26Z"
@@ -143,23 +145,22 @@
       "level_since_utc": "2026-12-09T22:35:17Z"
     },
     "klongs": {
-      "level": "warning",
-      "headline": "42 stations · 0 critical · 1 warning",
+      "level": "normal",
+      "headline": "42 stations · 0 critical · 0 warning",
       "details": [
-        "Warning: Khlong Chek, Thanon Sukhumvit 60/1 at -0.17 m (warning -0.2, critical 0.0)",
         "23 level sensors, 2 gates, 17 pump stations",
         "0 level sensors reporting offline (-99)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-09T22:35:00Z",
+      "updated_utc": "2026-12-09T21:35:00Z",
       "max_age_min": 45,
-      "stale": false,
+      "stale": true,
       "metrics": {
         "critical": 0,
-        "warning": 1,
+        "warning": 0,
         "stations": 42
       },
-      "level_since_utc": "2026-12-09T22:35:17Z"
+      "level_since_utc": "2026-12-09T22:40:21Z"
     }
   }
 }
