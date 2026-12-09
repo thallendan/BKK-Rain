@@ -5,7 +5,7 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "21 mm/h",
+      "value": "22 mm/h",
       "detail": "14 of 127 gauges wet",
       "level": "watch"
     },
@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-09T09:20:22Z",
+  "generated_utc": "2026-12-09T09:25:18Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions (1 feed stale or unavailable)",
@@ -93,18 +93,18 @@
     },
     "gauges": {
       "level": "watch",
-      "headline": "14 of 127 gauges wet · max 21 mm/h (Sathon)",
+      "headline": "14 of 127 gauges wet · max 22 mm/h (Sathon)",
       "details": [
         "127 of 130 gauges fresh",
-        "Heaviest 1 h: 21.0 mm; heaviest 24 h: 21.0 mm",
+        "Heaviest 1 h: 22.5 mm; heaviest 24 h: 22.5 mm",
         "Outlying rain: 1 of 443 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-09T09:11:00Z",
+      "updated_utc": "2026-12-09T09:20:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 21.0,
+        "max_1h": 22.5,
         "wet": 14,
         "fresh": 127
       },
