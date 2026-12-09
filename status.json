@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "48 mm/h",
-      "detail": "88 of 125 gauges wet",
+      "detail": "84 of 125 gauges wet",
       "level": "warning"
     },
     {
@@ -37,14 +37,14 @@
       "id": "roads",
       "site": null,
       "label": "Flooded road sensors (BMA)",
-      "value": "7",
-      "detail": "worst: Thanon Luang Phaeng, Lotus s Lat Krabang *, 20.0",
+      "value": "10",
+      "detail": "worst: Thanon Chok Chai 4, Soi 40 *, 20.0",
       "level": "warning",
-      "updated_utc": "2026-12-09T22:00:00Z",
+      "updated_utc": "2026-12-09T23:00:00Z",
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-09T23:05:19Z",
+  "generated_utc": "2026-12-09T23:10:20Z",
   "overall": {
     "level": "warning",
     "headline": "Warning: significant conditions",
@@ -91,38 +91,38 @@
     },
     "gauges": {
       "level": "warning",
-      "headline": "88 of 125 gauges wet · max 48 mm/h (Sathon) · rain at Bangkok edge",
+      "headline": "84 of 125 gauges wet · max 48 mm/h (Sathon) · rain at Bangkok edge",
       "details": [
         "125 of 130 gauges fresh",
-        "Heaviest 1 h: 48.0 mm; heaviest 24 h: 95.0 mm",
+        "Heaviest 1 h: 47.5 mm; heaviest 24 h: 95.0 mm",
         "Outlying rain: 57 of 458 stations wet, 22 heavy, rain arrived"
       ],
       "ok": true,
-      "updated_utc": "2026-12-09T23:00:00Z",
+      "updated_utc": "2026-12-09T23:05:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 48.0,
-        "wet": 88,
+        "max_1h": 47.5,
+        "wet": 84,
         "fresh": 125
       },
       "level_since_utc": "2026-12-09T22:30:26Z"
     },
     "roads": {
       "level": "warning",
-      "headline": "7 sensors report water · 243 of 252 sensors active",
+      "headline": "10 sensors report water · 241 of 252 sensors active",
       "details": [
-        "Deepest: Thanon Luang Phaeng, Lotus s Lat Krabang * (Lat Krabang), 20.0",
-        "Districts: Bang Khen, Lat Krabang",
+        "Deepest: Thanon Chok Chai 4, Soi 40 * (Lat Phrao), 20.0",
+        "Districts: Bang Bon, Bang Khen, Khlong Toei, Lat Krabang and more",
         "Depth as reported by BMA (probably cm)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-09T22:00:00Z",
+      "updated_utc": "2026-12-09T23:00:00Z",
       "max_age_min": 100,
       "stale": false,
       "metrics": {
-        "flooded": 7,
-        "active": 243
+        "flooded": 10,
+        "active": 241
       },
       "level_since_utc": "2026-12-09T22:05:28Z"
     },
@@ -136,7 +136,7 @@
         "C.2 Nakhon Sawan 17.34 m MSL, flow 350 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-09T23:00:41Z",
+      "updated_utc": "2026-12-09T23:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
