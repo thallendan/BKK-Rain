@@ -5,7 +5,7 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "3 mm/h",
+      "value": "2 mm/h",
       "detail": "0 of 126 gauges wet",
       "level": "normal"
     },
@@ -44,10 +44,10 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-09T11:25:24Z",
+  "generated_utc": "2026-12-09T11:30:24Z",
   "overall": {
-    "level": "watch",
-    "headline": "Watch: elevated conditions",
+    "level": "normal",
+    "headline": "All current feeds normal",
     "not_current": []
   },
   "sites": {
@@ -81,7 +81,7 @@
         "Nearest cyclone KAANI-26 2744 km, alert Green"
       ],
       "ok": true,
-      "updated_utc": "2026-12-09T11:00:31Z",
+      "updated_utc": "2026-12-09T11:27:37Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -90,23 +90,23 @@
       "level_since_utc": "2026-11-24T14:15:22Z"
     },
     "gauges": {
-      "level": "watch",
-      "headline": "0 of 126 gauges wet · max 3 mm/h (Din Daeng) · rain approaching",
+      "level": "normal",
+      "headline": "0 of 126 gauges wet · max 2 mm/h (Phaya Thai)",
       "details": [
         "126 of 130 gauges fresh",
-        "Heaviest 1 h: 3.0 mm; heaviest 24 h: 24.0 mm",
-        "Outlying rain: 9 of 468 stations wet, 0 heavy, rain approaching"
+        "Heaviest 1 h: 2.0 mm; heaviest 24 h: 24.0 mm",
+        "Outlying rain data is stale"
       ],
       "ok": true,
-      "updated_utc": "2026-12-09T11:20:00Z",
+      "updated_utc": "2026-12-09T11:25:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 3.0,
+        "max_1h": 2.0,
         "wet": 0,
         "fresh": 126
       },
-      "level_since_utc": "2026-12-09T10:15:23Z"
+      "level_since_utc": "2026-12-09T11:30:24Z"
     },
     "roads": {
       "level": "normal",
