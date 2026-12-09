@@ -5,8 +5,8 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "17 mm/h",
-      "detail": "4 of 126 gauges wet",
+      "value": "20 mm/h",
+      "detail": "3 of 126 gauges wet",
       "level": "watch"
     },
     {
@@ -44,13 +44,11 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-09T10:25:18Z",
+  "generated_utc": "2026-12-09T10:30:27Z",
   "overall": {
     "level": "watch",
-    "headline": "Watch: elevated conditions (1 feed stale or unavailable)",
-    "not_current": [
-      "klongs"
-    ]
+    "headline": "Watch: elevated conditions",
+    "not_current": []
   },
   "sites": {
     "macro": {
@@ -93,19 +91,19 @@
     },
     "gauges": {
       "level": "watch",
-      "headline": "4 of 126 gauges wet · max 17 mm/h (Din Daeng)",
+      "headline": "3 of 126 gauges wet · max 20 mm/h (Din Daeng)",
       "details": [
         "126 of 130 gauges fresh",
-        "Heaviest 1 h: 17.0 mm; heaviest 24 h: 24.0 mm",
-        "Outlying rain: 2 of 442 stations wet, 1 heavy"
+        "Heaviest 1 h: 19.5 mm; heaviest 24 h: 24.0 mm",
+        "Outlying rain data is stale"
       ],
       "ok": true,
-      "updated_utc": "2026-12-09T10:20:00Z",
+      "updated_utc": "2026-12-09T10:25:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 17.0,
-        "wet": 4,
+        "max_1h": 19.5,
+        "wet": 3,
         "fresh": 126
       },
       "level_since_utc": "2026-12-09T10:15:23Z"
@@ -136,7 +134,7 @@
         "C.2 Nakhon Sawan 17.37 m MSL, flow 357 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-09T10:04:17Z",
+      "updated_utc": "2026-12-09T10:20:00Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
@@ -150,9 +148,9 @@
         "0 level sensors reporting offline (-99)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-09T09:20:00Z",
+      "updated_utc": "2026-12-09T10:20:00Z",
       "max_age_min": 45,
-      "stale": true,
+      "stale": false,
       "metrics": {
         "critical": 0,
         "warning": 0,
