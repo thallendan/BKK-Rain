@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-09T22:55:18Z",
+  "generated_utc": "2026-12-09T23:00:34Z",
   "overall": {
     "level": "warning",
     "headline": "Warning: significant conditions",
@@ -91,18 +91,18 @@
     },
     "gauges": {
       "level": "warning",
-      "headline": "91 of 125 gauges wet · max 48 mm/h (Phra Khanong) · rain at Bangkok edge",
+      "headline": "91 of 125 gauges wet · max 48 mm/h (Sathon) · rain at Bangkok edge",
       "details": [
         "125 of 130 gauges fresh",
-        "Heaviest 1 h: 48.0 mm; heaviest 24 h: 95.0 mm",
+        "Heaviest 1 h: 47.5 mm; heaviest 24 h: 95.0 mm",
         "Outlying rain: 57 of 458 stations wet, 22 heavy, rain arrived"
       ],
       "ok": true,
-      "updated_utc": "2026-12-09T22:50:00Z",
+      "updated_utc": "2026-12-09T22:55:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 48.0,
+        "max_1h": 47.5,
         "wet": 91,
         "fresh": 125
       },
