@@ -5,8 +5,8 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "52 mm/h",
-      "detail": "86 of 124 gauges wet",
+      "value": "49 mm/h",
+      "detail": "87 of 124 gauges wet",
       "level": "warning"
     },
     {
@@ -21,17 +21,17 @@
       "id": "tide",
       "site": "macro",
       "label": "Pak Nam tide",
-      "value": "+0.79 m",
-      "detail": "surge risk low",
-      "level": "normal"
+      "value": "+1.02 m",
+      "detail": "surge risk moderate",
+      "level": "watch"
     },
     {
       "id": "klongs",
       "site": "klongs",
       "label": "Klong alerts (Bangna)",
-      "value": "0",
-      "detail": "0 critical, 0 warning",
-      "level": "normal"
+      "value": "1",
+      "detail": "0 critical, 1 warning",
+      "level": "warning"
     },
     {
       "id": "roads",
@@ -44,35 +44,33 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-09T22:30:26Z",
+  "generated_utc": "2026-12-09T22:35:17Z",
   "overall": {
     "level": "warning",
-    "headline": "Warning: significant conditions (1 feed stale or unavailable)",
-    "not_current": [
-      "klongs"
-    ]
+    "headline": "Warning: significant conditions",
+    "not_current": []
   },
   "sites": {
     "macro": {
-      "level": "normal",
-      "headline": "Monsoon -28% drier · 4-dam 74% · Pak Nam +0.79 m",
+      "level": "watch",
+      "headline": "Monsoon -28% drier · 4-dam 74% · Pak Nam +1.02 m",
       "details": [
         "Bangkok-zone net teleconnection anomaly -27.7%",
         "MJO phase 3 (amp 1.60)",
         "Nino 3.4 +3.20 C",
         "Chao Phraya 4-dam storage 73.7%",
         "Near full (95%+): pasak, srinagarind",
-        "Pak Nam tide +0.790 m MSL, surge risk LOW"
+        "Pak Nam tide +1.020 m MSL, surge risk MODERATE"
       ],
       "ok": true,
-      "updated_utc": "2026-12-09T22:00:46Z",
+      "updated_utc": "2026-12-09T22:30:36Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "tide_msl": 0.79,
-        "surge_risk": "LOW"
+        "tide_msl": 1.02,
+        "surge_risk": "MODERATE"
       },
-      "level_since_utc": "2026-12-09T10:35:17Z"
+      "level_since_utc": "2026-12-09T22:35:17Z"
     },
     "monsoon": {
       "level": "normal",
@@ -93,19 +91,19 @@
     },
     "gauges": {
       "level": "warning",
-      "headline": "86 of 124 gauges wet · max 52 mm/h (Min Buri)",
+      "headline": "87 of 124 gauges wet · max 49 mm/h (Phra Khanong)",
       "details": [
         "124 of 130 gauges fresh",
-        "Heaviest 1 h: 52.0 mm; heaviest 24 h: 95.0 mm",
+        "Heaviest 1 h: 49.0 mm; heaviest 24 h: 95.0 mm",
         "Outlying rain data is stale"
       ],
       "ok": true,
-      "updated_utc": "2026-12-09T22:25:00Z",
+      "updated_utc": "2026-12-09T22:30:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 52.0,
-        "wet": 86,
+        "max_1h": 49.0,
+        "wet": 87,
         "fresh": 124
       },
       "level_since_utc": "2026-12-09T22:30:26Z"
@@ -129,38 +127,39 @@
       "level_since_utc": "2026-12-09T22:05:28Z"
     },
     "hydro": {
-      "level": "normal",
-      "headline": "klong nodes normal · Pak Nam +0.79 m",
+      "level": "watch",
+      "headline": "klong nodes normal · Pak Nam +1.02 m",
       "details": [
         "15 of 15 klong nodes found, 0 offline",
-        "Pak Nam +0.790 m MSL, surge risk LOW",
+        "Pak Nam +1.020 m MSL, surge risk MODERATE",
         "Dams near full (95%+): pasak, srinagarind",
         "C.2 Nakhon Sawan 17.34 m MSL, flow 350 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-09T22:04:17Z",
+      "updated_utc": "2026-12-09T22:30:36Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
-      "level_since_utc": "2026-12-09T10:35:17Z"
+      "level_since_utc": "2026-12-09T22:35:17Z"
     },
     "klongs": {
-      "level": "normal",
-      "headline": "42 stations · 0 critical · 0 warning",
+      "level": "warning",
+      "headline": "42 stations · 0 critical · 1 warning",
       "details": [
+        "Warning: Khlong Chek, Thanon Sukhumvit 60/1 at -0.17 m (warning -0.2, critical 0.0)",
         "23 level sensors, 2 gates, 17 pump stations",
         "0 level sensors reporting offline (-99)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-09T21:35:00Z",
+      "updated_utc": "2026-12-09T22:35:00Z",
       "max_age_min": 45,
-      "stale": true,
+      "stale": false,
       "metrics": {
         "critical": 0,
-        "warning": 0,
+        "warning": 1,
         "stations": 42
       },
-      "level_since_utc": "2026-12-09T22:30:26Z"
+      "level_since_utc": "2026-12-09T22:35:17Z"
     }
   }
 }
