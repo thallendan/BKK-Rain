@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "78 mm/h",
-      "detail": "11 of 125 gauges wet",
+      "detail": "13 of 125 gauges wet",
       "level": "critical"
     },
     {
@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-09T21:05:18Z",
+  "generated_utc": "2026-12-09T21:10:23Z",
   "overall": {
     "level": "critical",
     "headline": "Critical: act on local alerts",
@@ -91,19 +91,19 @@
     },
     "gauges": {
       "level": "critical",
-      "headline": "11 of 125 gauges wet · max 78 mm/h (Nong Chok)",
+      "headline": "13 of 125 gauges wet · max 78 mm/h (Nong Chok)",
       "details": [
         "125 of 130 gauges fresh",
-        "Heaviest 1 h: 78.0 mm; heaviest 24 h: 78.5 mm",
+        "Heaviest 1 h: 78.5 mm; heaviest 24 h: 85.0 mm",
         "Outlying rain: 30 of 459 stations wet, 11 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-09T21:00:00Z",
+      "updated_utc": "2026-12-09T21:05:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 78.0,
-        "wet": 11,
+        "max_1h": 78.5,
+        "wet": 13,
         "fresh": 125
       },
       "level_since_utc": "2026-12-09T20:45:27Z"
