@@ -13,7 +13,7 @@
       "id": "rain_24h",
       "site": "monsoon",
       "label": "Model rain, next 24 h",
-      "value": "2 mm",
+      "value": "5 mm",
       "detail": "Bangkok, weather model",
       "level": "normal"
     },
@@ -38,13 +38,13 @@
       "site": null,
       "label": "Flooded road sensors (BMA)",
       "value": "0",
-      "detail": "of 241 active sensors",
+      "detail": "of 242 active sensors",
       "level": "normal",
-      "updated_utc": "2026-12-10T08:00:00Z",
+      "updated_utc": "2026-12-10T09:00:00Z",
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-10T08:55:16Z",
+  "generated_utc": "2026-12-10T09:05:19Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions",
@@ -63,7 +63,7 @@
         "Pak Nam tide +0.730 m MSL, surge risk LOW"
       ],
       "ok": true,
-      "updated_utc": "2026-12-10T08:30:37Z",
+      "updated_utc": "2026-12-10T09:00:55Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -74,18 +74,18 @@
     },
     "monsoon": {
       "level": "normal",
-      "headline": "NE 3.8 m/s · 2 mm next 24 h · KAANI-26 2744 km",
+      "headline": "NE 3.7 m/s · 5 mm next 24 h · KAANI-26 2744 km",
       "details": [
-        "Regime NE, 850 hPa wind 3.8 m/s",
-        "Model rain for Bangkok, next 24 h: 2 mm",
+        "Regime NE, 850 hPa wind 3.7 m/s",
+        "Model rain for Bangkok, next 24 h: 5 mm",
         "Nearest cyclone KAANI-26 2744 km, alert Green"
       ],
       "ok": true,
-      "updated_utc": "2026-12-10T08:00:26Z",
+      "updated_utc": "2026-12-10T09:00:28Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "rain24": 2.4
+        "rain24": 4.6
       },
       "level_since_utc": "2026-11-24T14:15:22Z"
     },
@@ -98,7 +98,7 @@
         "Outlying rain: 4 of 464 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-10T08:50:00Z",
+      "updated_utc": "2026-12-10T08:55:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -110,17 +110,17 @@
     },
     "roads": {
       "level": "normal",
-      "headline": "No flooding reported · 241 of 252 sensors active",
+      "headline": "No flooding reported · 242 of 252 sensors active",
       "details": [
         "Depth as reported by BMA (probably cm)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-10T08:00:00Z",
+      "updated_utc": "2026-12-10T09:00:00Z",
       "max_age_min": 100,
       "stale": false,
       "metrics": {
         "flooded": 0,
-        "active": 241
+        "active": 242
       },
       "level_since_utc": "2026-12-10T01:05:17Z"
     },
@@ -134,7 +134,7 @@
         "C.2 Nakhon Sawan 17.51 m MSL, flow 387 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-10T08:30:37Z",
+      "updated_utc": "2026-12-10T09:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
