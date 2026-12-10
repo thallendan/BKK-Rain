@@ -5,8 +5,8 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "25 mm/h",
-      "detail": "39 of 124 gauges wet",
+      "value": "24 mm/h",
+      "detail": "26 of 109 gauges wet",
       "level": "watch"
     },
     {
@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-10T00:10:24Z",
+  "generated_utc": "2026-12-10T00:15:21Z",
   "overall": {
     "level": "critical",
     "headline": "Critical: act on local alerts",
@@ -91,20 +91,20 @@
     },
     "gauges": {
       "level": "watch",
-      "headline": "39 of 124 gauges wet · max 25 mm/h (Thawi Watthana) · rain at Bangkok edge",
+      "headline": "26 of 109 gauges wet · max 24 mm/h (Nong Khaem) · rain at Bangkok edge",
       "details": [
-        "124 of 130 gauges fresh",
-        "Heaviest 1 h: 25.0 mm; heaviest 24 h: 95.0 mm",
-        "Outlying rain: 36 of 458 stations wet, 3 heavy, rain arrived"
+        "109 of 130 gauges fresh",
+        "Heaviest 1 h: 23.5 mm; heaviest 24 h: 95.0 mm",
+        "Outlying rain: 37 of 435 stations wet, 3 heavy, rain arrived"
       ],
       "ok": true,
-      "updated_utc": "2026-12-10T00:05:00Z",
+      "updated_utc": "2026-12-10T00:10:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 25.0,
-        "wet": 39,
-        "fresh": 124
+        "max_1h": 23.5,
+        "wet": 26,
+        "fresh": 109
       },
       "level_since_utc": "2026-12-10T00:05:19Z"
     },
