@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-10T11:20:23Z",
+  "generated_utc": "2026-12-10T11:25:18Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions",
@@ -98,7 +98,7 @@
         "Outlying rain: 1 of 461 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-10T11:15:00Z",
+      "updated_utc": "2026-12-10T11:20:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -134,7 +134,7 @@
         "C.2 Nakhon Sawan 17.49 m MSL, flow 383 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-10T11:04:17Z",
+      "updated_utc": "2026-12-10T11:35:00Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
@@ -148,7 +148,7 @@
         "0 level sensors reporting offline (-99)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-10T10:40:00Z",
+      "updated_utc": "2026-12-10T11:40:00Z",
       "max_age_min": 45,
       "stale": false,
       "metrics": {
