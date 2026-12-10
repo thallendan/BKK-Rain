@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-10T18:15:21Z",
+  "generated_utc": "2026-12-10T18:20:22Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions",
@@ -81,7 +81,7 @@
         "Nearest cyclone KAANI-26 2744 km, alert Green"
       ],
       "ok": true,
-      "updated_utc": "2026-12-10T18:00:29Z",
+      "updated_utc": "2026-12-10T18:16:39Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -98,7 +98,7 @@
         "Outlying rain: 0 of 415 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-10T18:10:00Z",
+      "updated_utc": "2026-12-10T18:15:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
