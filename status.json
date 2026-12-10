@@ -5,8 +5,8 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "19 mm/h",
-      "detail": "23 of 124 gauges wet",
+      "value": "18 mm/h",
+      "detail": "19 of 124 gauges wet",
       "level": "watch"
     },
     {
@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-10T00:40:19Z",
+  "generated_utc": "2026-12-10T00:45:19Z",
   "overall": {
     "level": "warning",
     "headline": "Warning: significant conditions",
@@ -91,19 +91,19 @@
     },
     "gauges": {
       "level": "watch",
-      "headline": "23 of 124 gauges wet · max 19 mm/h (Nong Khaem)",
+      "headline": "19 of 124 gauges wet · max 18 mm/h (Nong Khaem) · rain at Bangkok edge",
       "details": [
         "124 of 130 gauges fresh",
-        "Heaviest 1 h: 19.0 mm; heaviest 24 h: 95.0 mm",
-        "Outlying rain data is stale"
+        "Heaviest 1 h: 18.5 mm; heaviest 24 h: 95.0 mm",
+        "Outlying rain: 26 of 447 stations wet, 3 heavy, rain arrived"
       ],
       "ok": true,
-      "updated_utc": "2026-12-10T00:35:00Z",
+      "updated_utc": "2026-12-10T00:40:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 19.0,
-        "wet": 23,
+        "max_1h": 18.5,
+        "wet": 19,
         "fresh": 124
       },
       "level_since_utc": "2026-12-10T00:05:19Z"
