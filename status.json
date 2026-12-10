@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "0 mm/h",
-      "detail": "1 of 125 gauges wet",
+      "detail": "0 of 125 gauges wet",
       "level": "normal"
     },
     {
@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-10T03:05:18Z",
+  "generated_utc": "2026-12-10T03:10:27Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions",
@@ -81,7 +81,7 @@
         "Nearest cyclone KAANI-26 2744 km, alert Green"
       ],
       "ok": true,
-      "updated_utc": "2026-12-10T03:00:28Z",
+      "updated_utc": "2026-12-10T03:06:06Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -91,19 +91,19 @@
     },
     "gauges": {
       "level": "watch",
-      "headline": "1 of 125 gauges wet · max 0 mm/h (Khlong Toei) · rain at Bangkok edge",
+      "headline": "0 of 125 gauges wet · max 0 mm/h (Thon Buri) · rain at Bangkok edge",
       "details": [
         "125 of 130 gauges fresh",
         "Heaviest 1 h: 0.5 mm; heaviest 24 h: 95.0 mm",
         "Outlying rain: 30 of 464 stations wet, 4 heavy, rain arrived"
       ],
       "ok": true,
-      "updated_utc": "2026-12-10T03:00:00Z",
+      "updated_utc": "2026-12-10T03:05:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
         "max_1h": 0.5,
-        "wet": 1,
+        "wet": 0,
         "fresh": 125
       },
       "level_since_utc": "2026-12-10T00:05:19Z"
