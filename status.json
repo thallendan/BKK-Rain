@@ -36,11 +36,13 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-10T22:35:18Z",
+  "generated_utc": "2026-12-10T22:40:21Z",
   "overall": {
     "level": "normal",
-    "headline": "All current feeds normal",
-    "not_current": []
+    "headline": "All current feeds normal (1 feed stale or unavailable)",
+    "not_current": [
+      "klongs"
+    ]
   },
   "sites": {
     "macro": {
@@ -87,11 +89,11 @@
       "headline": "0 of 126 gauges wet",
       "details": [
         "126 of 130 gauges fresh",
-        "Heaviest 1 h: 0.0 mm; heaviest 24 h: 49.5 mm",
+        "Heaviest 1 h: 0.0 mm; heaviest 24 h: 42.5 mm",
         "Outlying rain data is stale"
       ],
       "ok": true,
-      "updated_utc": "2026-12-10T22:30:00Z",
+      "updated_utc": "2026-12-10T22:35:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -125,7 +127,7 @@
         "Dams near full (95%+): pasak, srinagarind"
       ],
       "ok": true,
-      "updated_utc": "2026-12-10T22:35:00Z",
+      "updated_utc": "2026-12-10T22:04:18Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
@@ -139,9 +141,9 @@
         "0 level sensors reporting offline (-99)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-10T22:40:00Z",
+      "updated_utc": "2026-12-10T21:40:00Z",
       "max_age_min": 45,
-      "stale": false,
+      "stale": true,
       "metrics": {
         "critical": 0,
         "warning": 0,
