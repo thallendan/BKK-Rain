@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-10T03:25:18Z",
+  "generated_utc": "2026-12-10T03:30:24Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions",
@@ -91,11 +91,11 @@
     },
     "gauges": {
       "level": "watch",
-      "headline": "1 of 124 gauges wet · max 0 mm/h (Thung Khru) · rain at Bangkok edge",
+      "headline": "1 of 124 gauges wet · max 0 mm/h (Thung Khru)",
       "details": [
         "124 of 130 gauges fresh",
         "Heaviest 1 h: 0.5 mm; heaviest 24 h: 95.0 mm",
-        "Outlying rain: 30 of 438 stations wet, 4 heavy, rain arrived"
+        "Outlying rain data is stale"
       ],
       "ok": true,
       "updated_utc": "2026-12-10T03:20:00Z",
