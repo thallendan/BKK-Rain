@@ -44,11 +44,13 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-10T01:15:21Z",
+  "generated_utc": "2026-12-10T01:20:20Z",
   "overall": {
     "level": "warning",
-    "headline": "Warning: significant conditions",
-    "not_current": []
+    "headline": "Warning: significant conditions (1 feed stale or unavailable)",
+    "not_current": [
+      "klongs"
+    ]
   },
   "sites": {
     "macro": {
@@ -91,14 +93,14 @@
     },
     "gauges": {
       "level": "watch",
-      "headline": "10 of 125 gauges wet · max 2 mm/h (Bang Khae) · rain at Bangkok edge",
+      "headline": "10 of 125 gauges wet · max 2 mm/h (Phasi Charoen) · rain at Bangkok edge",
       "details": [
         "125 of 130 gauges fresh",
         "Heaviest 1 h: 2.5 mm; heaviest 24 h: 95.0 mm",
         "Outlying rain: 26 of 446 stations wet, 3 heavy, rain arrived"
       ],
       "ok": true,
-      "updated_utc": "2026-12-10T01:10:00Z",
+      "updated_utc": "2026-12-10T01:15:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -151,7 +153,7 @@
       "ok": true,
       "updated_utc": "2026-12-10T00:35:00Z",
       "max_age_min": 45,
-      "stale": false,
+      "stale": true,
       "metrics": {
         "critical": 0,
         "warning": 1,
