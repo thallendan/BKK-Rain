@@ -5,15 +5,15 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "3 mm/h",
-      "detail": "2 of 123 gauges wet",
+      "value": "2 mm/h",
+      "detail": "3 of 125 gauges wet",
       "level": "normal"
     },
     {
       "id": "rain_24h",
       "site": "monsoon",
       "label": "Model rain, next 24 h",
-      "value": "3 mm",
+      "value": "2 mm",
       "detail": "Bangkok, weather model",
       "level": "normal"
     },
@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-11T07:05:18Z",
+  "generated_utc": "2026-12-11T07:10:21Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions",
@@ -74,37 +74,37 @@
     },
     "monsoon": {
       "level": "normal",
-      "headline": "E 4.9 m/s · 3 mm next 24 h · KAANI-26 3227 km",
+      "headline": "E 4.3 m/s · 2 mm next 24 h · KAANI-26 3227 km",
       "details": [
-        "Regime E, 850 hPa wind 4.9 m/s",
-        "Model rain for Bangkok, next 24 h: 3 mm",
+        "Regime E, 850 hPa wind 4.3 m/s",
+        "Model rain for Bangkok, next 24 h: 2 mm",
         "Nearest cyclone KAANI-26 3227 km, alert Green"
       ],
       "ok": true,
-      "updated_utc": "2026-12-11T06:00:28Z",
+      "updated_utc": "2026-12-11T07:00:26Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "rain24": 2.8
+        "rain24": 1.7
       },
       "level_since_utc": "2026-11-24T14:15:22Z"
     },
     "gauges": {
       "level": "watch",
-      "headline": "2 of 123 gauges wet · max 3 mm/h (Nong Khaem) · rain approaching",
+      "headline": "3 of 125 gauges wet · max 2 mm/h (Pom Prap Sattru Phai) · rain approaching",
       "details": [
-        "123 of 129 gauges fresh",
-        "Heaviest 1 h: 3.0 mm; heaviest 24 h: 3.0 mm",
+        "125 of 128 gauges fresh",
+        "Heaviest 1 h: 2.0 mm; heaviest 24 h: 3.0 mm",
         "Outlying rain: 10 of 443 stations wet, 0 heavy, rain approaching"
       ],
       "ok": true,
-      "updated_utc": "2026-12-11T07:00:00Z",
+      "updated_utc": "2026-12-11T07:05:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 3.0,
-        "wet": 2,
-        "fresh": 123
+        "max_1h": 2.0,
+        "wet": 3,
+        "fresh": 125
       },
       "level_since_utc": "2026-12-11T06:45:20Z"
     },
