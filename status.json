@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "2 mm/h",
-      "detail": "0 of 125 gauges wet",
+      "detail": "0 of 126 gauges wet",
       "level": "normal"
     },
     {
@@ -44,11 +44,13 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-11T09:15:21Z",
+  "generated_utc": "2026-12-11T09:20:21Z",
   "overall": {
     "level": "normal",
-    "headline": "All current feeds normal",
-    "not_current": []
+    "headline": "All current feeds normal (1 feed stale or unavailable)",
+    "not_current": [
+      "klongs"
+    ]
   },
   "sites": {
     "macro": {
@@ -81,7 +83,7 @@
         "Nearest cyclone KAANI-26 3299 km, alert Green"
       ],
       "ok": true,
-      "updated_utc": "2026-12-11T09:00:26Z",
+      "updated_utc": "2026-12-11T09:18:06Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -91,20 +93,20 @@
     },
     "gauges": {
       "level": "normal",
-      "headline": "0 of 125 gauges wet · max 2 mm/h (Lak Si)",
+      "headline": "0 of 126 gauges wet · max 2 mm/h (Lak Si)",
       "details": [
-        "125 of 130 gauges fresh",
+        "126 of 130 gauges fresh",
         "Heaviest 1 h: 1.5 mm; heaviest 24 h: 7.5 mm",
         "Outlying rain: 12 of 442 stations wet, 1 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-11T09:10:00Z",
+      "updated_utc": "2026-12-11T09:15:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
         "max_1h": 1.5,
         "wet": 0,
-        "fresh": 125
+        "fresh": 126
       },
       "level_since_utc": "2026-12-11T08:30:24Z"
     },
@@ -150,7 +152,7 @@
       "ok": true,
       "updated_utc": "2026-12-11T08:35:00Z",
       "max_age_min": 45,
-      "stale": false,
+      "stale": true,
       "metrics": {
         "critical": 0,
         "warning": 0,
