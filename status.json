@@ -5,8 +5,8 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "8 mm/h",
-      "detail": "1 of 124 gauges wet",
+      "value": "7 mm/h",
+      "detail": "1 of 125 gauges wet",
       "level": "normal"
     },
     {
@@ -44,13 +44,11 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-11T08:40:20Z",
+  "generated_utc": "2026-12-11T08:45:22Z",
   "overall": {
     "level": "normal",
-    "headline": "All current feeds normal (1 feed stale or unavailable)",
-    "not_current": [
-      "klongs"
-    ]
+    "headline": "All current feeds normal",
+    "not_current": []
   },
   "sites": {
     "macro": {
@@ -93,20 +91,20 @@
     },
     "gauges": {
       "level": "normal",
-      "headline": "1 of 124 gauges wet · max 8 mm/h (Phasi Charoen)",
+      "headline": "1 of 125 gauges wet · max 7 mm/h (Phasi Charoen)",
       "details": [
-        "124 of 129 gauges fresh",
-        "Heaviest 1 h: 7.5 mm; heaviest 24 h: 7.5 mm",
-        "Outlying rain data is stale"
+        "125 of 129 gauges fresh",
+        "Heaviest 1 h: 7.0 mm; heaviest 24 h: 7.5 mm",
+        "Outlying rain: 9 of 470 stations wet, 1 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-11T08:35:00Z",
+      "updated_utc": "2026-12-11T08:40:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 7.5,
+        "max_1h": 7.0,
         "wet": 1,
-        "fresh": 124
+        "fresh": 125
       },
       "level_since_utc": "2026-12-11T08:30:24Z"
     },
@@ -150,9 +148,9 @@
         "0 level sensors reporting offline (-99)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-11T07:35:00Z",
+      "updated_utc": "2026-12-11T08:35:00Z",
       "max_age_min": 45,
-      "stale": true,
+      "stale": false,
       "metrics": {
         "critical": 0,
         "warning": 0,
