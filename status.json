@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "3 mm/h",
-      "detail": "0 of 121 gauges wet",
+      "detail": "0 of 122 gauges wet",
       "level": "normal"
     },
     {
@@ -44,13 +44,11 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-11T06:40:21Z",
+  "generated_utc": "2026-12-11T06:45:20Z",
   "overall": {
-    "level": "normal",
-    "headline": "All current feeds normal (1 feed stale or unavailable)",
-    "not_current": [
-      "klongs"
-    ]
+    "level": "watch",
+    "headline": "Watch: elevated conditions",
+    "not_current": []
   },
   "sites": {
     "macro": {
@@ -92,23 +90,23 @@
       "level_since_utc": "2026-11-24T14:15:22Z"
     },
     "gauges": {
-      "level": "normal",
-      "headline": "0 of 121 gauges wet · max 3 mm/h (Nong Khaem)",
+      "level": "watch",
+      "headline": "0 of 122 gauges wet · max 3 mm/h (Nong Khaem) · rain approaching",
       "details": [
-        "121 of 126 gauges fresh",
+        "122 of 126 gauges fresh",
         "Heaviest 1 h: 3.0 mm; heaviest 24 h: 3.0 mm",
-        "Outlying rain data is stale"
+        "Outlying rain: 10 of 443 stations wet, 0 heavy, rain approaching"
       ],
       "ok": true,
-      "updated_utc": "2026-12-11T06:35:00Z",
+      "updated_utc": "2026-12-11T06:40:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
         "max_1h": 3.0,
         "wet": 0,
-        "fresh": 121
+        "fresh": 122
       },
-      "level_since_utc": "2026-12-11T06:30:24Z"
+      "level_since_utc": "2026-12-11T06:45:20Z"
     },
     "roads": {
       "level": "normal",
@@ -150,9 +148,9 @@
         "0 level sensors reporting offline (-99)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-11T05:35:00Z",
+      "updated_utc": "2026-12-11T06:35:00Z",
       "max_age_min": 45,
-      "stale": true,
+      "stale": false,
       "metrics": {
         "critical": 0,
         "warning": 0,
