@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "6 mm/h",
-      "detail": "15 of 127 gauges wet",
+      "detail": "11 of 126 gauges wet",
       "level": "normal"
     },
     {
@@ -44,13 +44,11 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-11T07:50:20Z",
+  "generated_utc": "2026-12-11T07:55:18Z",
   "overall": {
     "level": "watch",
-    "headline": "Watch: elevated conditions (1 feed stale or unavailable)",
-    "not_current": [
-      "klongs"
-    ]
+    "headline": "Watch: elevated conditions",
+    "not_current": []
   },
   "sites": {
     "macro": {
@@ -93,20 +91,20 @@
     },
     "gauges": {
       "level": "watch",
-      "headline": "15 of 127 gauges wet · max 6 mm/h (Pom Prap Sattru Phai) · rain at Bangkok edge",
+      "headline": "11 of 126 gauges wet · max 6 mm/h (Chom Thong) · rain at Bangkok edge",
       "details": [
-        "127 of 130 gauges fresh",
-        "Heaviest 1 h: 6.0 mm; heaviest 24 h: 6.0 mm",
+        "126 of 129 gauges fresh",
+        "Heaviest 1 h: 6.5 mm; heaviest 24 h: 6.5 mm",
         "Outlying rain: 5 of 468 stations wet, 1 heavy, rain arrived"
       ],
       "ok": true,
-      "updated_utc": "2026-12-11T07:40:00Z",
+      "updated_utc": "2026-12-11T07:45:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 6.0,
-        "wet": 15,
-        "fresh": 127
+        "max_1h": 6.5,
+        "wet": 11,
+        "fresh": 126
       },
       "level_since_utc": "2026-12-11T07:45:26Z"
     },
@@ -150,9 +148,9 @@
         "0 level sensors reporting offline (-99)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-11T06:35:00Z",
+      "updated_utc": "2026-12-11T07:35:00Z",
       "max_age_min": 45,
-      "stale": true,
+      "stale": false,
       "metrics": {
         "critical": 0,
         "warning": 0,
