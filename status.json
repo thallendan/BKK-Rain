@@ -44,13 +44,11 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-11T13:40:20Z",
+  "generated_utc": "2026-12-11T13:45:20Z",
   "overall": {
-    "level": "normal",
-    "headline": "All current feeds normal (1 feed stale or unavailable)",
-    "not_current": [
-      "klongs"
-    ]
+    "level": "watch",
+    "headline": "Watch: elevated conditions",
+    "not_current": []
   },
   "sites": {
     "macro": {
@@ -92,15 +90,15 @@
       "level_since_utc": "2026-11-24T14:15:22Z"
     },
     "gauges": {
-      "level": "normal",
-      "headline": "0 of 127 gauges wet · max 0 mm/h (Bangkok Yai)",
+      "level": "watch",
+      "headline": "0 of 127 gauges wet · max 0 mm/h (Bangkok Yai) · rain approaching",
       "details": [
         "127 of 130 gauges fresh",
         "Heaviest 1 h: 0.5 mm; heaviest 24 h: 7.5 mm",
-        "Outlying rain data is stale"
+        "Outlying rain: 8 of 462 stations wet, 2 heavy, rain approaching"
       ],
       "ok": true,
-      "updated_utc": "2026-12-11T13:35:00Z",
+      "updated_utc": "2026-12-11T13:40:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -108,7 +106,7 @@
         "wet": 0,
         "fresh": 127
       },
-      "level_since_utc": "2026-12-11T08:30:24Z"
+      "level_since_utc": "2026-12-11T13:45:20Z"
     },
     "roads": {
       "level": "normal",
@@ -150,9 +148,9 @@
         "0 level sensors reporting offline (-99)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-11T12:35:00Z",
+      "updated_utc": "2026-12-11T13:35:00Z",
       "max_age_min": 45,
-      "stale": true,
+      "stale": false,
       "metrics": {
         "critical": 0,
         "warning": 0,
