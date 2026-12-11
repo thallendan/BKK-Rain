@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "0 mm/h",
-      "detail": "0 of 127 gauges wet",
+      "detail": "0 of 126 gauges wet",
       "level": "normal"
     },
     {
@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-11T13:55:18Z",
+  "generated_utc": "2026-12-11T14:00:31Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions",
@@ -91,20 +91,20 @@
     },
     "gauges": {
       "level": "watch",
-      "headline": "0 of 127 gauges wet · max 0 mm/h (Bangkok Yai) · rain approaching",
+      "headline": "0 of 126 gauges wet · max 0 mm/h (Bangkok Yai) · rain approaching",
       "details": [
-        "127 of 130 gauges fresh",
+        "126 of 130 gauges fresh",
         "Heaviest 1 h: 0.5 mm; heaviest 24 h: 7.5 mm",
         "Outlying rain: 8 of 462 stations wet, 2 heavy, rain approaching"
       ],
       "ok": true,
-      "updated_utc": "2026-12-11T13:45:00Z",
+      "updated_utc": "2026-12-11T13:50:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
         "max_1h": 0.5,
         "wet": 0,
-        "fresh": 127
+        "fresh": 126
       },
       "level_since_utc": "2026-12-11T13:45:20Z"
     },
