@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-11T00:05:27Z",
+  "generated_utc": "2026-12-11T00:10:22Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions",
@@ -94,11 +94,11 @@
       "headline": "0 of 126 gauges wet",
       "details": [
         "126 of 130 gauges fresh",
-        "Heaviest 1 h: 0.0 mm; heaviest 24 h: 11.5 mm",
+        "Heaviest 1 h: 0.0 mm; heaviest 24 h: 3.5 mm",
         "Outlying rain: 0 of 418 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-10T23:55:00Z",
+      "updated_utc": "2026-12-11T00:05:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
