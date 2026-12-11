@@ -44,11 +44,13 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-11T08:25:20Z",
+  "generated_utc": "2026-12-11T08:30:24Z",
   "overall": {
-    "level": "watch",
-    "headline": "Watch: elevated conditions",
-    "not_current": []
+    "level": "normal",
+    "headline": "All current feeds normal (1 feed stale or unavailable)",
+    "not_current": [
+      "klongs"
+    ]
   },
   "sites": {
     "macro": {
@@ -90,12 +92,12 @@
       "level_since_utc": "2026-11-24T14:15:22Z"
     },
     "gauges": {
-      "level": "watch",
-      "headline": "1 of 126 gauges wet · max 8 mm/h (Phasi Charoen) · rain at Bangkok edge",
+      "level": "normal",
+      "headline": "1 of 126 gauges wet · max 8 mm/h (Phasi Charoen)",
       "details": [
         "126 of 129 gauges fresh",
         "Heaviest 1 h: 7.5 mm; heaviest 24 h: 7.5 mm",
-        "Outlying rain: 6 of 468 stations wet, 1 heavy, rain arrived"
+        "Outlying rain data is stale"
       ],
       "ok": true,
       "updated_utc": "2026-12-11T08:20:00Z",
@@ -106,7 +108,7 @@
         "wet": 1,
         "fresh": 126
       },
-      "level_since_utc": "2026-12-11T07:45:26Z"
+      "level_since_utc": "2026-12-11T08:30:24Z"
     },
     "roads": {
       "level": "normal",
@@ -134,7 +136,7 @@
         "C.2 Nakhon Sawan 17.68 m MSL, flow 424 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-11T08:30:00Z",
+      "updated_utc": "2026-12-11T08:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
@@ -148,9 +150,9 @@
         "0 level sensors reporting offline (-99)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-11T08:35:00Z",
+      "updated_utc": "2026-12-11T07:35:00Z",
       "max_age_min": 45,
-      "stale": false,
+      "stale": true,
       "metrics": {
         "critical": 0,
         "warning": 0,
