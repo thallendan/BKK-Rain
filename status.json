@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "6 mm/h",
-      "detail": "11 of 126 gauges wet",
+      "detail": "9 of 126 gauges wet",
       "level": "normal"
     },
     {
@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-11T07:55:18Z",
+  "generated_utc": "2026-12-11T08:00:35Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions",
@@ -91,19 +91,19 @@
     },
     "gauges": {
       "level": "watch",
-      "headline": "11 of 126 gauges wet · max 6 mm/h (Chom Thong) · rain at Bangkok edge",
+      "headline": "9 of 126 gauges wet · max 6 mm/h (Chom Thong) · rain at Bangkok edge",
       "details": [
         "126 of 129 gauges fresh",
         "Heaviest 1 h: 6.5 mm; heaviest 24 h: 6.5 mm",
         "Outlying rain: 5 of 468 stations wet, 1 heavy, rain arrived"
       ],
       "ok": true,
-      "updated_utc": "2026-12-11T07:45:00Z",
+      "updated_utc": "2026-12-11T07:55:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
         "max_1h": 6.5,
-        "wet": 11,
+        "wet": 9,
         "fresh": 126
       },
       "level_since_utc": "2026-12-11T07:45:26Z"
