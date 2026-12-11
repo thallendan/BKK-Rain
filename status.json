@@ -5,8 +5,8 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "4 mm/h",
-      "detail": "5 of 125 gauges wet",
+      "value": "5 mm/h",
+      "detail": "8 of 125 gauges wet",
       "level": "normal"
     },
     {
@@ -44,10 +44,10 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-11T07:25:16Z",
+  "generated_utc": "2026-12-11T07:30:25Z",
   "overall": {
-    "level": "watch",
-    "headline": "Watch: elevated conditions (1 feed stale or unavailable)",
+    "level": "normal",
+    "headline": "All current feeds normal (1 feed stale or unavailable)",
     "not_current": [
       "klongs"
     ]
@@ -92,23 +92,23 @@
       "level_since_utc": "2026-11-24T14:15:22Z"
     },
     "gauges": {
-      "level": "watch",
-      "headline": "5 of 125 gauges wet · max 4 mm/h (Pom Prap Sattru Phai) · rain approaching",
+      "level": "normal",
+      "headline": "8 of 125 gauges wet · max 5 mm/h (Pom Prap Sattru Phai)",
       "details": [
         "125 of 128 gauges fresh",
-        "Heaviest 1 h: 3.5 mm; heaviest 24 h: 3.5 mm",
-        "Outlying rain: 17 of 442 stations wet, 0 heavy, rain approaching"
+        "Heaviest 1 h: 5.0 mm; heaviest 24 h: 5.0 mm",
+        "Outlying rain data is stale"
       ],
       "ok": true,
-      "updated_utc": "2026-12-11T07:20:00Z",
+      "updated_utc": "2026-12-11T07:25:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 3.5,
-        "wet": 5,
+        "max_1h": 5.0,
+        "wet": 8,
         "fresh": 125
       },
-      "level_since_utc": "2026-12-11T06:45:20Z"
+      "level_since_utc": "2026-12-11T07:30:25Z"
     },
     "roads": {
       "level": "normal",
