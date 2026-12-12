@@ -21,9 +21,9 @@
       "id": "tide",
       "site": "macro",
       "label": "Pak Nam tide",
-      "value": "+1.55 m",
-      "detail": "surge risk high",
-      "level": "warning"
+      "value": "+1.42 m",
+      "detail": "surge risk moderate",
+      "level": "watch"
     },
     {
       "id": "klongs",
@@ -38,50 +38,50 @@
       "site": null,
       "label": "Flooded road sensors (BMA)",
       "value": "0",
-      "detail": "of 242 active sensors",
+      "detail": "of 243 active sensors",
       "level": "normal",
-      "updated_utc": "2026-12-12T03:00:00Z",
+      "updated_utc": "2026-12-12T04:00:00Z",
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-12T04:00:35Z",
+  "generated_utc": "2026-12-12T04:05:17Z",
   "overall": {
-    "level": "warning",
-    "headline": "Warning: significant conditions",
+    "level": "watch",
+    "headline": "Watch: elevated conditions",
     "not_current": []
   },
   "sites": {
     "macro": {
-      "level": "warning",
-      "headline": "Monsoon -22% drier · 4-dam 73% · Pak Nam +1.55 m",
+      "level": "watch",
+      "headline": "Monsoon -22% drier · 4-dam 73% · Pak Nam +1.42 m",
       "details": [
         "Bangkok-zone net teleconnection anomaly -22.2%",
         "MJO phase 3 (amp 2.19)",
         "Nino 3.4 +3.20 C",
         "Chao Phraya 4-dam storage 73.0%",
         "Near full (95%+): pasak, srinagarind",
-        "Pak Nam tide +1.550 m MSL, surge risk HIGH"
+        "Pak Nam tide +1.420 m MSL, surge risk MODERATE"
       ],
       "ok": true,
-      "updated_utc": "2026-12-12T03:30:40Z",
+      "updated_utc": "2026-12-12T04:00:45Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "tide_msl": 1.55,
-        "surge_risk": "HIGH"
+        "tide_msl": 1.42,
+        "surge_risk": "MODERATE"
       },
-      "level_since_utc": "2026-12-12T01:05:16Z"
+      "level_since_utc": "2026-12-12T04:05:17Z"
     },
     "monsoon": {
       "level": "normal",
-      "headline": "NE 6.5 m/s · 1 mm next 24 h · KAANI-26 3299 km",
+      "headline": "NE 6.6 m/s · 1 mm next 24 h · KAANI-26 3299 km",
       "details": [
-        "Regime NE, 850 hPa wind 6.5 m/s",
+        "Regime NE, 850 hPa wind 6.6 m/s",
         "Model rain for Bangkok, next 24 h: 1 mm",
         "Nearest cyclone KAANI-26 3299 km, alert Green"
       ],
       "ok": true,
-      "updated_utc": "2026-12-12T03:00:29Z",
+      "updated_utc": "2026-12-12T04:00:24Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -98,7 +98,7 @@
         "Outlying rain: 1 of 453 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-12T03:55:00Z",
+      "updated_utc": "2026-12-12T04:00:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -110,35 +110,35 @@
     },
     "roads": {
       "level": "normal",
-      "headline": "No flooding reported · 242 of 252 sensors active",
+      "headline": "No flooding reported · 243 of 252 sensors active",
       "details": [
         "Depth as reported by BMA (probably cm)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-12T03:00:00Z",
+      "updated_utc": "2026-12-12T04:00:00Z",
       "max_age_min": 100,
       "stale": false,
       "metrics": {
         "flooded": 0,
-        "active": 242
+        "active": 243
       },
       "level_since_utc": "2026-12-10T01:05:17Z"
     },
     "hydro": {
-      "level": "warning",
-      "headline": "klong nodes normal · Pak Nam +1.55 m",
+      "level": "watch",
+      "headline": "klong nodes normal · Pak Nam +1.42 m",
       "details": [
         "15 of 15 klong nodes found, 0 offline",
-        "Pak Nam +1.550 m MSL, surge risk HIGH",
+        "Pak Nam +1.420 m MSL, surge risk MODERATE",
         "Dams near full (95%+): pasak, srinagarind",
         "C.2 Nakhon Sawan 17.73 m MSL, flow 435 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-12T03:30:40Z",
+      "updated_utc": "2026-12-12T04:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
-      "level_since_utc": "2026-12-12T01:05:16Z"
+      "level_since_utc": "2026-12-12T04:05:17Z"
     },
     "klongs": {
       "level": "normal",
