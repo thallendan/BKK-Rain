@@ -5,7 +5,7 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "2 mm/h",
+      "value": "1 mm/h",
       "detail": "0 of 127 gauges wet",
       "level": "normal"
     },
@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-12T06:50:23Z",
+  "generated_utc": "2026-12-12T07:00:27Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions",
@@ -91,18 +91,18 @@
     },
     "gauges": {
       "level": "watch",
-      "headline": "0 of 127 gauges wet · max 2 mm/h (Bang Bon) · rain approaching",
+      "headline": "0 of 127 gauges wet · max 1 mm/h (Bang Bon) · rain approaching",
       "details": [
         "127 of 130 gauges fresh",
-        "Heaviest 1 h: 2.0 mm; heaviest 24 h: 7.5 mm",
+        "Heaviest 1 h: 1.0 mm; heaviest 24 h: 7.5 mm",
         "Outlying rain: 4 of 440 stations wet, 0 heavy, rain approaching"
       ],
       "ok": true,
-      "updated_utc": "2026-12-12T06:45:00Z",
+      "updated_utc": "2026-12-12T06:55:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 2.0,
+        "max_1h": 1.0,
         "wet": 0,
         "fresh": 127
       },
