@@ -40,11 +40,11 @@
       "value": "0",
       "detail": "of 242 active sensors",
       "level": "normal",
-      "updated_utc": "2026-12-13T07:00:00Z",
+      "updated_utc": "2026-12-13T08:00:00Z",
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-13T08:00:33Z",
+  "generated_utc": "2026-12-13T08:05:16Z",
   "overall": {
     "level": "normal",
     "headline": "All current feeds normal",
@@ -63,7 +63,7 @@
         "Pak Nam tide +0.680 m MSL, surge risk LOW"
       ],
       "ok": true,
-      "updated_utc": "2026-12-13T07:30:33Z",
+      "updated_utc": "2026-12-13T08:00:43Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -74,14 +74,14 @@
     },
     "monsoon": {
       "level": "normal",
-      "headline": "E 5.4 m/s · 1 mm next 24 h · KAANI-26 3299 km",
+      "headline": "E 5.3 m/s · 1 mm next 24 h · KAANI-26 3299 km",
       "details": [
-        "Regime E, 850 hPa wind 5.4 m/s",
+        "Regime E, 850 hPa wind 5.3 m/s",
         "Model rain for Bangkok, next 24 h: 1 mm",
         "Nearest cyclone KAANI-26 3299 km, alert Green"
       ],
       "ok": true,
-      "updated_utc": "2026-12-13T07:00:32Z",
+      "updated_utc": "2026-12-13T08:00:24Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -98,7 +98,7 @@
         "Outlying rain: 1 of 466 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-13T07:55:00Z",
+      "updated_utc": "2026-12-13T08:00:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -115,7 +115,7 @@
         "Depth as reported by BMA (probably cm)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-13T07:00:00Z",
+      "updated_utc": "2026-12-13T08:00:00Z",
       "max_age_min": 100,
       "stale": false,
       "metrics": {
@@ -134,7 +134,7 @@
         "C.2 Nakhon Sawan 17.82 m MSL, flow 454 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-13T07:30:33Z",
+      "updated_utc": "2026-12-13T08:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
