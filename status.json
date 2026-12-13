@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "0 mm/h",
-      "detail": "0 of 127 gauges wet",
+      "detail": "1 of 127 gauges wet",
       "level": "normal"
     },
     {
@@ -40,11 +40,11 @@
       "value": "0",
       "detail": "of 243 active sensors",
       "level": "normal",
-      "updated_utc": "2026-12-13T02:00:00Z",
+      "updated_utc": "2026-12-13T03:00:00Z",
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-13T03:00:30Z",
+  "generated_utc": "2026-12-13T03:05:16Z",
   "overall": {
     "level": "warning",
     "headline": "Warning: significant conditions",
@@ -63,7 +63,7 @@
         "Pak Nam tide +1.630 m MSL, surge risk HIGH"
       ],
       "ok": true,
-      "updated_utc": "2026-12-13T02:30:42Z",
+      "updated_utc": "2026-12-13T03:00:40Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -74,14 +74,14 @@
     },
     "monsoon": {
       "level": "normal",
-      "headline": "E 6.9 m/s · 1 mm next 24 h · KAANI-26 3299 km",
+      "headline": "E 7.0 m/s · 1 mm next 24 h · KAANI-26 3299 km",
       "details": [
-        "Regime E, 850 hPa wind 6.9 m/s",
+        "Regime E, 850 hPa wind 7.0 m/s",
         "Model rain for Bangkok, next 24 h: 1 mm",
         "Nearest cyclone KAANI-26 3299 km, alert Green"
       ],
       "ok": true,
-      "updated_utc": "2026-12-13T02:00:23Z",
+      "updated_utc": "2026-12-13T03:00:26Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -91,19 +91,19 @@
     },
     "gauges": {
       "level": "watch",
-      "headline": "0 of 127 gauges wet · rain at Bangkok edge",
+      "headline": "1 of 127 gauges wet · max 0 mm/h (Bang Khae) · rain at Bangkok edge",
       "details": [
         "127 of 130 gauges fresh",
-        "Heaviest 1 h: 0.0 mm; heaviest 24 h: 4.5 mm",
+        "Heaviest 1 h: 0.5 mm; heaviest 24 h: 4.5 mm",
         "Outlying rain: 1 of 436 stations wet, 0 heavy, rain arrived"
       ],
       "ok": true,
-      "updated_utc": "2026-12-13T02:55:00Z",
+      "updated_utc": "2026-12-13T03:00:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 0.0,
-        "wet": 0,
+        "max_1h": 0.5,
+        "wet": 1,
         "fresh": 127
       },
       "level_since_utc": "2026-12-13T02:45:36Z"
@@ -115,7 +115,7 @@
         "Depth as reported by BMA (probably cm)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-13T02:00:00Z",
+      "updated_utc": "2026-12-13T03:00:00Z",
       "max_age_min": 100,
       "stale": false,
       "metrics": {
@@ -131,10 +131,10 @@
         "15 of 15 klong nodes found, 0 offline",
         "Pak Nam +1.630 m MSL, surge risk HIGH",
         "Dams near full (95%+): pasak, srinagarind",
-        "C.2 Nakhon Sawan 17.77 m MSL"
+        "C.2 Nakhon Sawan 17.81 m MSL, flow 452 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-13T02:30:42Z",
+      "updated_utc": "2026-12-13T03:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
