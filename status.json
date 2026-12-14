@@ -44,13 +44,11 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-14T02:45:21Z",
+  "generated_utc": "2026-12-14T02:50:20Z",
   "overall": {
     "level": "watch",
-    "headline": "Watch: elevated conditions (1 feed stale or unavailable)",
-    "not_current": [
-      "klongs"
-    ]
+    "headline": "Watch: elevated conditions",
+    "not_current": []
   },
   "sites": {
     "macro": {
@@ -100,7 +98,7 @@
         "Outlying rain: 1 of 440 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-14T02:40:00Z",
+      "updated_utc": "2026-12-14T02:45:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -130,7 +128,7 @@
       "level": "watch",
       "headline": "klong nodes normal · Pak Nam +1.40 m",
       "details": [
-        "15 of 15 klong nodes found, 0 offline",
+        "15 of 15 klong nodes found, 1 offline",
         "Pak Nam +1.400 m MSL, surge risk MODERATE",
         "Dams near full (95%+): pasak, srinagarind",
         "C.2 Nakhon Sawan 17.80 m MSL, flow 450 m3/s"
@@ -150,9 +148,9 @@
         "0 level sensors reporting offline (-99)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-14T01:35:00Z",
+      "updated_utc": "2026-12-14T02:35:00Z",
       "max_age_min": 45,
-      "stale": true,
+      "stale": false,
       "metrics": {
         "critical": 0,
         "warning": 0,
