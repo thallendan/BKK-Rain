@@ -34,7 +34,7 @@
       "level": "normal"
     }
   ],
-  "generated_utc": "2026-12-14T07:25:17Z",
+  "generated_utc": "2026-12-14T07:30:23Z",
   "overall": {
     "level": "normal",
     "headline": "All current feeds normal (3 feeds stale or unavailable)",
@@ -89,7 +89,7 @@
       "details": [
         "125 of 130 gauges fresh",
         "Heaviest 1 h: 0.0 mm; heaviest 24 h: 0.0 mm",
-        "Outlying rain: 1 of 441 stations wet, 0 heavy"
+        "Outlying rain data is stale"
       ],
       "ok": true,
       "updated_utc": "2026-12-14T06:45:00Z",
