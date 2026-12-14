@@ -2,6 +2,14 @@
   "schema": 2,
   "highlights": [
     {
+      "id": "rain_now",
+      "site": "gauges",
+      "label": "Rain now (heaviest, 1 h)",
+      "value": "0 mm/h",
+      "detail": "0 of 124 gauges wet",
+      "level": "normal"
+    },
+    {
       "id": "rain_24h",
       "site": "monsoon",
       "label": "Model rain, next 24 h",
@@ -16,17 +24,31 @@
       "value": "-1.10 m",
       "detail": "surge risk low",
       "level": "normal"
+    },
+    {
+      "id": "klongs",
+      "site": "klongs",
+      "label": "Klong alerts (Bangna)",
+      "value": "0",
+      "detail": "0 critical, 0 warning",
+      "level": "normal"
+    },
+    {
+      "id": "roads",
+      "site": null,
+      "label": "Flooded road sensors (BMA)",
+      "value": "0",
+      "detail": "of 242 active sensors",
+      "level": "normal",
+      "updated_utc": "2026-12-14T20:00:00Z",
+      "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-14T20:15:19Z",
+  "generated_utc": "2026-12-14T20:20:19Z",
   "overall": {
     "level": "normal",
-    "headline": "All current feeds normal (3 feeds stale or unavailable)",
-    "not_current": [
-      "gauges",
-      "roads",
-      "klongs"
-    ]
+    "headline": "All current feeds normal",
+    "not_current": []
   },
   "sites": {
     "macro": {
@@ -68,52 +90,73 @@
       "level_since_utc": "2026-11-24T14:15:22Z"
     },
     "gauges": {
-      "level": "unknown",
-      "headline": "Gauge feed unavailable",
-      "details": [],
-      "ok": false,
-      "updated_utc": null,
+      "level": "normal",
+      "headline": "0 of 124 gauges wet",
+      "details": [
+        "124 of 130 gauges fresh",
+        "Heaviest 1 h: 0.0 mm; heaviest 24 h: 0.0 mm",
+        "Outlying rain: 0 of 463 stations wet, 0 heavy"
+      ],
+      "ok": true,
+      "updated_utc": "2026-12-14T20:15:00Z",
       "max_age_min": 20,
-      "stale": true,
-      "metrics": {},
-      "level_since_utc": "2026-12-14T20:15:19Z"
+      "stale": false,
+      "metrics": {
+        "max_1h": 0.0,
+        "wet": 0,
+        "fresh": 124
+      },
+      "level_since_utc": "2026-12-14T20:20:19Z"
     },
     "roads": {
-      "level": "unknown",
-      "headline": "Road sensor data unavailable",
-      "details": [],
-      "ok": false,
-      "updated_utc": null,
+      "level": "normal",
+      "headline": "No flooding reported · 242 of 252 sensors active",
+      "details": [
+        "Depth as reported by BMA (probably cm)"
+      ],
+      "ok": true,
+      "updated_utc": "2026-12-14T20:00:00Z",
       "max_age_min": 100,
-      "stale": true,
-      "metrics": {},
-      "level_since_utc": "2026-12-14T20:15:19Z"
+      "stale": false,
+      "metrics": {
+        "flooded": 0,
+        "active": 242
+      },
+      "level_since_utc": "2026-12-14T20:20:19Z"
     },
     "hydro": {
       "level": "normal",
-      "headline": "Pak Nam -1.10 m",
+      "headline": "klong nodes normal · Pak Nam -1.10 m",
       "details": [
+        "15 of 15 klong nodes found, 1 offline",
         "Pak Nam -1.100 m MSL, surge risk LOW",
         "Dams near full (95%+): srinagarind",
         "C.2 Nakhon Sawan 17.86 m MSL, flow 463 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-14T20:00:43Z",
+      "updated_utc": "2026-12-14T20:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
       "level_since_utc": "2026-12-14T06:35:17Z"
     },
     "klongs": {
-      "level": "unknown",
-      "headline": "Klong feed unavailable",
-      "details": [],
-      "ok": false,
-      "updated_utc": null,
+      "level": "normal",
+      "headline": "42 stations · 0 critical · 0 warning",
+      "details": [
+        "23 level sensors, 2 gates, 17 pump stations",
+        "0 level sensors reporting offline (-99)"
+      ],
+      "ok": true,
+      "updated_utc": "2026-12-14T19:40:00Z",
       "max_age_min": 45,
-      "stale": true,
-      "metrics": {},
-      "level_since_utc": "2026-12-14T20:15:19Z"
+      "stale": false,
+      "metrics": {
+        "critical": 0,
+        "warning": 0,
+        "stations": 42
+      },
+      "level_since_utc": "2026-12-14T20:20:19Z"
     }
   }
 }
