@@ -21,7 +21,7 @@
       "id": "tide",
       "site": "macro",
       "label": "Pak Nam tide",
-      "value": "+0.93 m",
+      "value": "+0.85 m",
       "detail": "surge risk low",
       "level": "normal"
     },
@@ -32,60 +32,53 @@
       "value": "0",
       "detail": "0 critical, 0 warning",
       "level": "normal"
-    },
-    {
-      "id": "roads",
-      "site": null,
-      "label": "Flooded road sensors (BMA)",
-      "value": "1",
-      "detail": "worst: Thanon Ratchawithi, in front of Suan Dusit University, 2.6",
-      "level": "watch",
-      "updated_utc": "2026-12-14T06:00:00Z",
-      "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-14T06:50:19Z",
+  "generated_utc": "2026-12-14T07:05:18Z",
   "overall": {
-    "level": "watch",
-    "headline": "Watch: elevated conditions",
-    "not_current": []
+    "level": "normal",
+    "headline": "All current feeds normal (2 feeds stale or unavailable)",
+    "not_current": [
+      "gauges",
+      "roads"
+    ]
   },
   "sites": {
     "macro": {
       "level": "normal",
-      "headline": "Monsoon -16% drier · 4-dam 72% · Pak Nam +0.93 m",
+      "headline": "Monsoon -16% drier · 4-dam 72% · Pak Nam +0.85 m",
       "details": [
         "Bangkok-zone net teleconnection anomaly -16.1%",
         "MJO phase 3 (amp 2.85)",
         "Nino 3.4 +3.20 C",
         "Chao Phraya 4-dam storage 72.5%",
         "Near full (95%+): srinagarind",
-        "Pak Nam tide +0.930 m MSL, surge risk LOW"
+        "Pak Nam tide +0.850 m MSL, surge risk LOW"
       ],
       "ok": true,
-      "updated_utc": "2026-12-14T06:30:40Z",
+      "updated_utc": "2026-12-14T07:00:43Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "tide_msl": 0.93,
+        "tide_msl": 0.85,
         "surge_risk": "LOW"
       },
       "level_since_utc": "2026-12-14T06:35:17Z"
     },
     "monsoon": {
       "level": "normal",
-      "headline": "NE 7.1 m/s · 1 mm next 24 h · KAANI-26 3299 km",
+      "headline": "NE 6.9 m/s · 1 mm next 24 h · KAANI-26 3299 km",
       "details": [
-        "Regime NE, 850 hPa wind 7.1 m/s",
+        "Regime NE, 850 hPa wind 6.9 m/s",
         "Model rain for Bangkok, next 24 h: 1 mm",
         "Nearest cyclone KAANI-26 3299 km, alert Green"
       ],
       "ok": true,
-      "updated_utc": "2026-12-14T06:00:33Z",
+      "updated_utc": "2026-12-14T07:00:26Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "rain24": 1.1
+        "rain24": 1.2
       },
       "level_since_utc": "2026-11-24T14:15:22Z"
     },
@@ -100,7 +93,7 @@
       "ok": true,
       "updated_utc": "2026-12-14T06:45:00Z",
       "max_age_min": 20,
-      "stale": false,
+      "stale": true,
       "metrics": {
         "max_1h": 0.0,
         "wet": 0,
@@ -109,34 +102,27 @@
       "level_since_utc": "2026-12-14T04:30:25Z"
     },
     "roads": {
-      "level": "watch",
-      "headline": "1 sensor report water · 242 of 252 sensors active",
-      "details": [
-        "Deepest: Thanon Ratchawithi, in front of Suan Dusit University (Dusit), 2.6",
-        "Districts: Dusit",
-        "Depth as reported by BMA (probably cm)"
-      ],
-      "ok": true,
-      "updated_utc": "2026-12-14T06:00:00Z",
+      "level": "unknown",
+      "headline": "Road sensor data unavailable",
+      "details": [],
+      "ok": false,
+      "updated_utc": null,
       "max_age_min": 100,
-      "stale": false,
-      "metrics": {
-        "flooded": 1,
-        "active": 242
-      },
-      "level_since_utc": "2026-12-14T06:10:25Z"
+      "stale": true,
+      "metrics": {},
+      "level_since_utc": "2026-12-14T07:05:18Z"
     },
     "hydro": {
       "level": "normal",
-      "headline": "klong nodes normal · Pak Nam +0.93 m",
+      "headline": "klong nodes normal · Pak Nam +0.85 m",
       "details": [
         "15 of 15 klong nodes found, 1 offline",
-        "Pak Nam +0.930 m MSL, surge risk LOW",
+        "Pak Nam +0.850 m MSL, surge risk LOW",
         "Dams near full (95%+): srinagarind",
         "C.2 Nakhon Sawan 17.88 m MSL, flow 467 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-14T06:35:00Z",
+      "updated_utc": "2026-12-14T07:04:18Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
