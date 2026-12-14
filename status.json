@@ -37,14 +37,14 @@
       "id": "roads",
       "site": null,
       "label": "Flooded road sensors (BMA)",
-      "value": "1",
-      "detail": "worst: Thanon Lat Phrao, Thanon Pradit Manutham, 1.9",
-      "level": "watch",
-      "updated_utc": "2026-12-14T10:00:00Z",
+      "value": "0",
+      "detail": "of 241 active sensors",
+      "level": "normal",
+      "updated_utc": "2026-12-14T11:00:00Z",
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-14T11:05:16Z",
+  "generated_utc": "2026-12-14T11:10:20Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions",
@@ -109,22 +109,20 @@
       "level_since_utc": "2026-12-14T10:45:26Z"
     },
     "roads": {
-      "level": "watch",
-      "headline": "1 sensor report water · 242 of 252 sensors active",
+      "level": "normal",
+      "headline": "No flooding reported · 241 of 252 sensors active",
       "details": [
-        "Deepest: Thanon Lat Phrao, Thanon Pradit Manutham (Wang Thonglang), 1.9",
-        "Districts: Wang Thonglang",
         "Depth as reported by BMA (probably cm)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-14T10:00:00Z",
+      "updated_utc": "2026-12-14T11:00:00Z",
       "max_age_min": 100,
       "stale": false,
       "metrics": {
-        "flooded": 1,
-        "active": 242
+        "flooded": 0,
+        "active": 241
       },
-      "level_since_utc": "2026-12-14T10:05:27Z"
+      "level_since_utc": "2026-12-14T11:10:20Z"
     },
     "hydro": {
       "level": "normal",
@@ -136,7 +134,7 @@
         "C.2 Nakhon Sawan 17.88 m MSL, flow 467 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-14T11:00:41Z",
+      "updated_utc": "2026-12-14T11:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
