@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "0 mm/h",
-      "detail": "0 of 125 gauges wet",
+      "detail": "0 of 126 gauges wet",
       "level": "normal"
     },
     {
@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-14T10:40:27Z",
+  "generated_utc": "2026-12-14T10:45:26Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions",
@@ -90,23 +90,23 @@
       "level_since_utc": "2026-11-24T14:15:22Z"
     },
     "gauges": {
-      "level": "normal",
-      "headline": "0 of 125 gauges wet",
+      "level": "watch",
+      "headline": "0 of 126 gauges wet · rain approaching",
       "details": [
-        "125 of 129 gauges fresh",
+        "126 of 130 gauges fresh",
         "Heaviest 1 h: 0.0 mm; heaviest 24 h: 0.0 mm",
-        "Outlying rain data is stale"
+        "Outlying rain: 1 of 471 stations wet, 0 heavy, rain approaching"
       ],
       "ok": true,
-      "updated_utc": "2026-12-14T10:35:00Z",
+      "updated_utc": "2026-12-14T10:40:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
         "max_1h": 0.0,
         "wet": 0,
-        "fresh": 125
+        "fresh": 126
       },
-      "level_since_utc": "2026-12-14T08:30:22Z"
+      "level_since_utc": "2026-12-14T10:45:26Z"
     },
     "roads": {
       "level": "watch",
