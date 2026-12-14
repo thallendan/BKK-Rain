@@ -32,14 +32,23 @@
       "value": "0",
       "detail": "0 critical, 0 warning",
       "level": "normal"
+    },
+    {
+      "id": "roads",
+      "site": null,
+      "label": "Flooded road sensors (BMA)",
+      "value": "0",
+      "detail": "of 241 active sensors",
+      "level": "normal",
+      "updated_utc": "2026-12-14T08:00:00Z",
+      "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-14T08:05:15Z",
+  "generated_utc": "2026-12-14T08:10:21Z",
   "overall": {
     "level": "watch",
-    "headline": "Watch: elevated conditions (2 feeds stale or unavailable)",
+    "headline": "Watch: elevated conditions (1 feed stale or unavailable)",
     "not_current": [
-      "roads",
       "klongs"
     ]
   },
@@ -91,7 +100,7 @@
         "Outlying rain: 1 of 469 stations wet, 0 heavy, rain approaching"
       ],
       "ok": true,
-      "updated_utc": "2026-12-14T08:00:00Z",
+      "updated_utc": "2026-12-14T08:05:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -102,15 +111,20 @@
       "level_since_utc": "2026-12-14T07:45:19Z"
     },
     "roads": {
-      "level": "unknown",
-      "headline": "Road sensor data unavailable",
-      "details": [],
-      "ok": false,
-      "updated_utc": null,
+      "level": "normal",
+      "headline": "No flooding reported · 241 of 252 sensors active",
+      "details": [
+        "Depth as reported by BMA (probably cm)"
+      ],
+      "ok": true,
+      "updated_utc": "2026-12-14T08:00:00Z",
       "max_age_min": 100,
-      "stale": true,
-      "metrics": {},
-      "level_since_utc": "2026-12-14T07:05:18Z"
+      "stale": false,
+      "metrics": {
+        "flooded": 0,
+        "active": 241
+      },
+      "level_since_utc": "2026-12-14T08:10:21Z"
     },
     "hydro": {
       "level": "normal",
@@ -122,7 +136,7 @@
         "C.2 Nakhon Sawan 17.88 m MSL, flow 467 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-14T08:00:40Z",
+      "updated_utc": "2026-12-14T08:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
