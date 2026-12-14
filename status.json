@@ -37,14 +37,14 @@
       "id": "roads",
       "site": null,
       "label": "Flooded road sensors (BMA)",
-      "value": "0",
-      "detail": "of 241 active sensors",
-      "level": "normal",
-      "updated_utc": "2026-12-14T05:00:00Z",
+      "value": "1",
+      "detail": "worst: Thanon Ratchawithi, in front of Suan Dusit University, 2.6",
+      "level": "watch",
+      "updated_utc": "2026-12-14T06:00:00Z",
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-14T06:05:17Z",
+  "generated_utc": "2026-12-14T06:10:25Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions",
@@ -98,7 +98,7 @@
         "Outlying rain: 1 of 466 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-14T05:55:00Z",
+      "updated_utc": "2026-12-14T06:05:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -109,20 +109,22 @@
       "level_since_utc": "2026-12-14T04:30:25Z"
     },
     "roads": {
-      "level": "normal",
-      "headline": "No flooding reported · 241 of 252 sensors active",
+      "level": "watch",
+      "headline": "1 sensor report water · 242 of 252 sensors active",
       "details": [
+        "Deepest: Thanon Ratchawithi, in front of Suan Dusit University (Dusit), 2.6",
+        "Districts: Dusit",
         "Depth as reported by BMA (probably cm)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-14T05:00:00Z",
+      "updated_utc": "2026-12-14T06:00:00Z",
       "max_age_min": 100,
       "stale": false,
       "metrics": {
-        "flooded": 0,
-        "active": 241
+        "flooded": 1,
+        "active": 242
       },
-      "level_since_utc": "2026-12-10T01:05:17Z"
+      "level_since_utc": "2026-12-14T06:10:25Z"
     },
     "hydro": {
       "level": "watch",
@@ -134,7 +136,7 @@
         "C.2 Nakhon Sawan 17.88 m MSL, flow 467 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-14T06:00:40Z",
+      "updated_utc": "2026-12-14T06:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
