@@ -5,8 +5,8 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "4 mm/h",
-      "detail": "1 of 127 gauges wet",
+      "value": "2 mm/h",
+      "detail": "0 of 127 gauges wet",
       "level": "normal"
     },
     {
@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-15T08:55:22Z",
+  "generated_utc": "2026-12-15T09:00:27Z",
   "overall": {
     "level": "critical",
     "headline": "Critical: act on local alerts",
@@ -90,19 +90,19 @@
     },
     "gauges": {
       "level": "watch",
-      "headline": "1 of 127 gauges wet · max 4 mm/h (Bang Rak) · rain at Bangkok edge",
+      "headline": "0 of 127 gauges wet · max 2 mm/h (Dusit) · rain at Bangkok edge",
       "details": [
         "127 of 130 gauges fresh",
-        "Heaviest 1 h: 3.5 mm; heaviest 24 h: 37.5 mm",
+        "Heaviest 1 h: 1.5 mm; heaviest 24 h: 37.5 mm",
         "Outlying rain: 15 of 474 stations wet, 1 heavy, rain arrived"
       ],
       "ok": true,
-      "updated_utc": "2026-12-15T08:50:00Z",
+      "updated_utc": "2026-12-15T08:55:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 3.5,
-        "wet": 1,
+        "max_1h": 1.5,
+        "wet": 0,
         "fresh": 127
       },
       "level_since_utc": "2026-12-15T08:25:16Z"
