@@ -5,9 +5,9 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "29 mm/h",
-      "detail": "27 of 127 gauges wet",
-      "level": "watch"
+      "value": "34 mm/h",
+      "detail": "29 of 127 gauges wet",
+      "level": "warning"
     },
     {
       "id": "rain_24h",
@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-15T07:45:19Z",
+  "generated_utc": "2026-12-15T07:50:19Z",
   "overall": {
     "level": "warning",
     "headline": "Warning: significant conditions",
@@ -89,23 +89,23 @@
       "level_since_utc": "2026-11-24T14:15:22Z"
     },
     "gauges": {
-      "level": "watch",
-      "headline": "27 of 127 gauges wet · max 29 mm/h (Thon Buri) · rain approaching",
+      "level": "warning",
+      "headline": "29 of 127 gauges wet · max 34 mm/h (Thon Buri) · rain approaching",
       "details": [
         "127 of 130 gauges fresh",
-        "Heaviest 1 h: 29.0 mm; heaviest 24 h: 29.0 mm",
+        "Heaviest 1 h: 34.5 mm; heaviest 24 h: 34.5 mm",
         "Outlying rain: 5 of 473 stations wet, 1 heavy, rain approaching"
       ],
       "ok": true,
-      "updated_utc": "2026-12-15T07:40:00Z",
+      "updated_utc": "2026-12-15T07:45:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 29.0,
-        "wet": 27,
+        "max_1h": 34.5,
+        "wet": 29,
         "fresh": 127
       },
-      "level_since_utc": "2026-12-15T06:15:28Z"
+      "level_since_utc": "2026-12-15T07:50:19Z"
     },
     "roads": {
       "level": "normal",
