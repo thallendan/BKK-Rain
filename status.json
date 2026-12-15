@@ -36,7 +36,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-15T14:45:27Z",
+  "generated_utc": "2026-12-15T14:50:19Z",
   "overall": {
     "level": "warning",
     "headline": "Warning: significant conditions",
@@ -89,7 +89,7 @@
         "Outlying rain data is stale"
       ],
       "ok": true,
-      "updated_utc": "2026-12-15T14:40:00Z",
+      "updated_utc": "2026-12-15T14:45:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
