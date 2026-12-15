@@ -5,8 +5,8 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "15 mm/h",
-      "detail": "2 of 127 gauges wet",
+      "value": "12 mm/h",
+      "detail": "1 of 127 gauges wet",
       "level": "watch"
     },
     {
@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-15T08:35:19Z",
+  "generated_utc": "2026-12-15T08:40:20Z",
   "overall": {
     "level": "critical",
     "headline": "Critical: act on local alerts",
@@ -90,19 +90,19 @@
     },
     "gauges": {
       "level": "watch",
-      "headline": "2 of 127 gauges wet · max 15 mm/h (Bangkok Yai)",
+      "headline": "1 of 127 gauges wet · max 12 mm/h (Thon Buri)",
       "details": [
         "127 of 130 gauges fresh",
-        "Heaviest 1 h: 15.0 mm; heaviest 24 h: 37.5 mm",
+        "Heaviest 1 h: 12.0 mm; heaviest 24 h: 37.5 mm",
         "Outlying rain data is stale"
       ],
       "ok": true,
-      "updated_utc": "2026-12-15T08:30:00Z",
+      "updated_utc": "2026-12-15T08:35:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 15.0,
-        "wet": 2,
+        "max_1h": 12.0,
+        "wet": 1,
         "fresh": 127
       },
       "level_since_utc": "2026-12-15T08:25:16Z"
