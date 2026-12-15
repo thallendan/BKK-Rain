@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-15T09:25:19Z",
+  "generated_utc": "2026-12-15T09:30:31Z",
   "overall": {
     "level": "critical",
     "headline": "Critical: act on local alerts",
@@ -89,15 +89,15 @@
       "level_since_utc": "2026-11-24T14:15:22Z"
     },
     "gauges": {
-      "level": "watch",
-      "headline": "0 of 127 gauges wet · max 0 mm/h (Thawi Watthana) · rain at Bangkok edge",
+      "level": "normal",
+      "headline": "0 of 127 gauges wet · max 0 mm/h (Phra Nakhon)",
       "details": [
         "127 of 130 gauges fresh",
         "Heaviest 1 h: 0.5 mm; heaviest 24 h: 37.5 mm",
-        "Outlying rain: 18 of 445 stations wet, 1 heavy, rain arrived"
+        "Outlying rain data is stale"
       ],
       "ok": true,
-      "updated_utc": "2026-12-15T09:20:00Z",
+      "updated_utc": "2026-12-15T09:25:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -105,7 +105,7 @@
         "wet": 0,
         "fresh": 127
       },
-      "level_since_utc": "2026-12-15T08:25:16Z"
+      "level_since_utc": "2026-12-15T09:30:31Z"
     },
     "roads": {
       "level": "normal",
