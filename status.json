@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-15T11:35:19Z",
+  "generated_utc": "2026-12-15T11:45:23Z",
   "overall": {
     "level": "warning",
     "headline": "Warning: significant conditions",
@@ -89,15 +89,15 @@
       "level_since_utc": "2026-11-24T14:15:22Z"
     },
     "gauges": {
-      "level": "normal",
-      "headline": "0 of 127 gauges wet",
+      "level": "watch",
+      "headline": "0 of 127 gauges wet · rain at Bangkok edge",
       "details": [
         "127 of 130 gauges fresh",
         "Heaviest 1 h: 0.0 mm; heaviest 24 h: 38.0 mm",
-        "Outlying rain data is stale"
+        "Outlying rain: 8 of 474 stations wet, 2 heavy, rain arrived"
       ],
       "ok": true,
-      "updated_utc": "2026-12-15T11:30:00Z",
+      "updated_utc": "2026-12-15T11:40:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -105,7 +105,7 @@
         "wet": 0,
         "fresh": 127
       },
-      "level_since_utc": "2026-12-15T11:30:24Z"
+      "level_since_utc": "2026-12-15T11:45:23Z"
     },
     "roads": {
       "level": "normal",
