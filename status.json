@@ -5,7 +5,7 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "6 mm/h",
+      "value": "8 mm/h",
       "detail": "4 of 125 gauges wet",
       "level": "normal"
     },
@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-15T06:05:15Z",
+  "generated_utc": "2026-12-15T06:10:19Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions (1 feed stale or unavailable)",
@@ -92,18 +92,18 @@
     },
     "gauges": {
       "level": "normal",
-      "headline": "4 of 125 gauges wet · max 6 mm/h (Thawi Watthana)",
+      "headline": "4 of 125 gauges wet · max 8 mm/h (Thawi Watthana)",
       "details": [
-        "125 of 130 gauges fresh",
-        "Heaviest 1 h: 6.0 mm; heaviest 24 h: 6.0 mm",
+        "125 of 129 gauges fresh",
+        "Heaviest 1 h: 7.5 mm; heaviest 24 h: 7.5 mm",
         "Outlying rain: 7 of 472 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-15T06:00:00Z",
+      "updated_utc": "2026-12-15T06:05:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 6.0,
+        "max_1h": 7.5,
         "wet": 4,
         "fresh": 125
       },
