@@ -5,9 +5,9 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "31 mm/h",
-      "detail": "15 of 127 gauges wet",
-      "level": "warning"
+      "value": "26 mm/h",
+      "detail": "7 of 127 gauges wet",
+      "level": "watch"
     },
     {
       "id": "rain_24h",
@@ -44,11 +44,13 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-15T08:20:27Z",
+  "generated_utc": "2026-12-15T08:25:16Z",
   "overall": {
     "level": "warning",
-    "headline": "Warning: significant conditions",
-    "not_current": []
+    "headline": "Warning: significant conditions (1 feed stale or unavailable)",
+    "not_current": [
+      "klongs"
+    ]
   },
   "sites": {
     "macro": {
@@ -89,23 +91,23 @@
       "level_since_utc": "2026-11-24T14:15:22Z"
     },
     "gauges": {
-      "level": "warning",
-      "headline": "15 of 127 gauges wet · max 31 mm/h (Bangkok Yai) · rain approaching",
+      "level": "watch",
+      "headline": "7 of 127 gauges wet · max 26 mm/h (Bangkok Yai) · rain approaching",
       "details": [
         "127 of 130 gauges fresh",
-        "Heaviest 1 h: 31.0 mm; heaviest 24 h: 37.5 mm",
+        "Heaviest 1 h: 25.5 mm; heaviest 24 h: 37.5 mm",
         "Outlying rain: 5 of 473 stations wet, 1 heavy, rain approaching"
       ],
       "ok": true,
-      "updated_utc": "2026-12-15T08:15:00Z",
+      "updated_utc": "2026-12-15T08:20:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 31.0,
-        "wet": 15,
+        "max_1h": 25.5,
+        "wet": 7,
         "fresh": 127
       },
-      "level_since_utc": "2026-12-15T07:50:19Z"
+      "level_since_utc": "2026-12-15T08:25:16Z"
     },
     "roads": {
       "level": "normal",
@@ -150,7 +152,7 @@
       "ok": true,
       "updated_utc": "2026-12-15T07:40:00Z",
       "max_age_min": 45,
-      "stale": false,
+      "stale": true,
       "metrics": {
         "critical": 0,
         "warning": 0,
