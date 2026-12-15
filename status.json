@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "14 mm/h",
-      "detail": "28 of 126 gauges wet",
+      "detail": "27 of 127 gauges wet",
       "level": "watch"
     },
     {
@@ -44,10 +44,10 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-15T07:20:26Z",
+  "generated_utc": "2026-12-15T07:25:17Z",
   "overall": {
-    "level": "watch",
-    "headline": "Watch: elevated conditions",
+    "level": "warning",
+    "headline": "Warning: significant conditions",
     "not_current": []
   },
   "sites": {
@@ -90,20 +90,20 @@
     },
     "gauges": {
       "level": "watch",
-      "headline": "28 of 126 gauges wet · max 14 mm/h (Bang Khae)",
+      "headline": "27 of 127 gauges wet · max 14 mm/h (Bang Khae)",
       "details": [
-        "126 of 130 gauges fresh",
+        "127 of 130 gauges fresh",
         "Heaviest 1 h: 14.5 mm; heaviest 24 h: 22.5 mm",
         "Outlying rain: 4 of 465 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-15T07:15:00Z",
+      "updated_utc": "2026-12-15T07:20:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
         "max_1h": 14.5,
-        "wet": 28,
-        "fresh": 126
+        "wet": 27,
+        "fresh": 127
       },
       "level_since_utc": "2026-12-15T06:15:28Z"
     },
@@ -124,20 +124,21 @@
       "level_since_utc": "2026-12-14T20:20:19Z"
     },
     "hydro": {
-      "level": "watch",
-      "headline": "klong nodes normal · Pak Nam +1.03 m",
+      "level": "warning",
+      "headline": "0 critical · 1 warning (Khlong Bang Phrom, Thanon Kanchanaphisek) · Pak Nam +1.03 m",
       "details": [
+        "Warning: Khlong Bang Phrom, Thanon Kanchanaphisek at 0.65 m (warning 0.6, critical 0.7)",
         "15 of 15 klong nodes found, 1 offline",
         "Pak Nam +1.030 m MSL, surge risk MODERATE",
         "Dams near full (95%+): srinagarind",
         "C.2 Nakhon Sawan 17.96 m MSL, flow 484 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-15T07:04:17Z",
+      "updated_utc": "2026-12-15T07:35:00Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
-      "level_since_utc": "2026-12-15T05:35:21Z"
+      "level_since_utc": "2026-12-15T07:25:17Z"
     },
     "klongs": {
       "level": "normal",
@@ -147,7 +148,7 @@
         "0 level sensors reporting offline (-99)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-15T06:40:00Z",
+      "updated_utc": "2026-12-15T07:40:00Z",
       "max_age_min": 45,
       "stale": false,
       "metrics": {
