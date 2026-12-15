@@ -40,11 +40,11 @@
       "value": "0",
       "detail": "of 242 active sensors",
       "level": "normal",
-      "updated_utc": "2026-12-15T09:00:00Z",
+      "updated_utc": "2026-12-15T10:00:00Z",
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-15T10:00:28Z",
+  "generated_utc": "2026-12-15T10:05:19Z",
   "overall": {
     "level": "critical",
     "headline": "Critical: act on local alerts",
@@ -63,7 +63,7 @@
         "Pak Nam tide +0.820 m MSL, surge risk LOW"
       ],
       "ok": true,
-      "updated_utc": "2026-12-15T09:58:24Z",
+      "updated_utc": "2026-12-15T10:00:42Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -74,17 +74,17 @@
     },
     "monsoon": {
       "level": "normal",
-      "headline": "E 7.0 m/s · 1 mm next 24 h · no cyclone",
+      "headline": "E 7.7 m/s · 1 mm next 24 h · no cyclone",
       "details": [
-        "Regime E, 850 hPa wind 7.0 m/s",
+        "Regime E, 850 hPa wind 7.7 m/s",
         "Model rain for Bangkok, next 24 h: 1 mm"
       ],
       "ok": true,
-      "updated_utc": "2026-12-15T09:00:31Z",
+      "updated_utc": "2026-12-15T10:00:25Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "rain24": 1.0
+        "rain24": 0.6
       },
       "level_since_utc": "2026-11-24T14:15:22Z"
     },
@@ -97,7 +97,7 @@
         "Outlying rain: 10 of 466 stations wet, 1 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-15T09:55:00Z",
+      "updated_utc": "2026-12-15T10:00:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -114,7 +114,7 @@
         "Depth as reported by BMA (probably cm)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-15T09:00:00Z",
+      "updated_utc": "2026-12-15T10:00:00Z",
       "max_age_min": 100,
       "stale": false,
       "metrics": {
@@ -134,7 +134,7 @@
         "C.2 Nakhon Sawan 17.94 m MSL, flow 480 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-15T09:58:24Z",
+      "updated_utc": "2026-12-15T10:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
