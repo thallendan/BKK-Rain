@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-15T05:35:21Z",
+  "generated_utc": "2026-12-15T05:45:19Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions (2 feeds stale or unavailable)",
@@ -97,7 +97,7 @@
       "details": [
         "123 of 128 gauges fresh",
         "Heaviest 1 h: 3.5 mm; heaviest 24 h: 3.5 mm",
-        "Outlying rain data is stale"
+        "Outlying rain: 7 of 472 stations wet, 0 heavy"
       ],
       "ok": true,
       "updated_utc": "2026-12-15T05:10:00Z",
