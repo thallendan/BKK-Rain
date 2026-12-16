@@ -38,13 +38,13 @@
       "site": null,
       "label": "Flooded road sensors (BMA)",
       "value": "0",
-      "detail": "of 241 active sensors",
+      "detail": "of 242 active sensors",
       "level": "normal",
-      "updated_utc": "2026-12-16T09:00:00Z",
+      "updated_utc": "2026-12-16T10:00:00Z",
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-16T10:05:18Z",
+  "generated_utc": "2026-12-16T10:10:25Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions",
@@ -97,7 +97,7 @@
         "Outlying rain: 2 of 462 stations wet, 0 heavy, rain approaching"
       ],
       "ok": true,
-      "updated_utc": "2026-12-16T10:00:00Z",
+      "updated_utc": "2026-12-16T10:05:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -109,17 +109,17 @@
     },
     "roads": {
       "level": "normal",
-      "headline": "No flooding reported · 241 of 252 sensors active",
+      "headline": "No flooding reported · 242 of 252 sensors active",
       "details": [
         "Depth as reported by BMA (probably cm)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-16T09:00:00Z",
+      "updated_utc": "2026-12-16T10:00:00Z",
       "max_age_min": 100,
       "stale": false,
       "metrics": {
         "flooded": 0,
-        "active": 241
+        "active": 242
       },
       "level_since_utc": "2026-12-14T20:20:19Z"
     },
@@ -133,7 +133,7 @@
         "C.2 Nakhon Sawan 17.94 m MSL, flow 480 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-16T10:00:42Z",
+      "updated_utc": "2026-12-16T10:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
