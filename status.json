@@ -21,7 +21,7 @@
       "id": "tide",
       "site": "macro",
       "label": "Pak Nam tide",
-      "value": "+1.63 m",
+      "value": "+1.60 m",
       "detail": "surge risk high",
       "level": "warning"
     },
@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-16T03:55:15Z",
+  "generated_utc": "2026-12-16T04:05:16Z",
   "overall": {
     "level": "warning",
     "headline": "Warning: significant conditions",
@@ -53,21 +53,21 @@
   "sites": {
     "macro": {
       "level": "warning",
-      "headline": "Monsoon -15% drier · 4-dam 72% · Pak Nam +1.63 m",
+      "headline": "Monsoon -15% drier · 4-dam 72% · Pak Nam +1.60 m",
       "details": [
         "Bangkok-zone net teleconnection anomaly -15.0%",
         "MJO phase 3 (amp 2.96)",
         "Nino 3.4 +3.20 C",
         "Chao Phraya 4-dam storage 72.0%",
         "Near full (95%+): srinagarind",
-        "Pak Nam tide +1.630 m MSL, surge risk HIGH"
+        "Pak Nam tide +1.600 m MSL, surge risk HIGH"
       ],
       "ok": true,
-      "updated_utc": "2026-12-16T03:30:38Z",
+      "updated_utc": "2026-12-16T04:00:52Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "tide_msl": 1.63,
+        "tide_msl": 1.6,
         "surge_risk": "HIGH"
       },
       "level_since_utc": "2026-12-16T02:35:17Z"
@@ -97,7 +97,7 @@
         "Outlying rain: 0 of 458 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-16T03:50:00Z",
+      "updated_utc": "2026-12-16T03:55:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -125,15 +125,15 @@
     },
     "hydro": {
       "level": "warning",
-      "headline": "klong nodes normal · Pak Nam +1.63 m",
+      "headline": "klong nodes normal · Pak Nam +1.60 m",
       "details": [
         "15 of 15 klong nodes found, 1 offline",
-        "Pak Nam +1.630 m MSL, surge risk HIGH",
+        "Pak Nam +1.600 m MSL, surge risk HIGH",
         "Dams near full (95%+): srinagarind",
         "C.2 Nakhon Sawan 17.98 m MSL, flow 489 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-16T03:30:38Z",
+      "updated_utc": "2026-12-16T04:00:52Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
