@@ -44,10 +44,10 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-16T09:40:20Z",
+  "generated_utc": "2026-12-16T09:45:21Z",
   "overall": {
-    "level": "normal",
-    "headline": "All current feeds normal",
+    "level": "watch",
+    "headline": "Watch: elevated conditions",
     "not_current": []
   },
   "sites": {
@@ -89,15 +89,15 @@
       "level_since_utc": "2026-11-24T14:15:22Z"
     },
     "gauges": {
-      "level": "normal",
-      "headline": "0 of 127 gauges wet · max 0 mm/h (Bang Bon)",
+      "level": "watch",
+      "headline": "0 of 127 gauges wet · max 0 mm/h (Bang Bon) · rain approaching",
       "details": [
         "127 of 130 gauges fresh",
         "Heaviest 1 h: 0.5 mm; heaviest 24 h: 4.0 mm",
-        "Outlying rain data is stale"
+        "Outlying rain: 2 of 462 stations wet, 0 heavy, rain approaching"
       ],
       "ok": true,
-      "updated_utc": "2026-12-16T09:30:00Z",
+      "updated_utc": "2026-12-16T09:40:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -105,7 +105,7 @@
         "wet": 0,
         "fresh": 127
       },
-      "level_since_utc": "2026-12-15T13:30:24Z"
+      "level_since_utc": "2026-12-16T09:45:21Z"
     },
     "roads": {
       "level": "normal",
