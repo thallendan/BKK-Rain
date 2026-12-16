@@ -44,13 +44,11 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-16T03:35:16Z",
+  "generated_utc": "2026-12-16T03:40:27Z",
   "overall": {
     "level": "warning",
-    "headline": "Warning: significant conditions (1 feed stale or unavailable)",
-    "not_current": [
-      "klongs"
-    ]
+    "headline": "Warning: significant conditions",
+    "not_current": []
   },
   "sites": {
     "macro": {
@@ -92,14 +90,14 @@
     },
     "gauges": {
       "level": "normal",
-      "headline": "1 of 127 gauges wet · max 0 mm/h (Bangkok Yai)",
+      "headline": "1 of 127 gauges wet · max 0 mm/h (Bang Khun Thian)",
       "details": [
         "127 of 130 gauges fresh",
         "Heaviest 1 h: 0.5 mm; heaviest 24 h: 38.0 mm",
         "Outlying rain data is stale"
       ],
       "ok": true,
-      "updated_utc": "2026-12-16T03:30:00Z",
+      "updated_utc": "2026-12-16T03:35:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -149,9 +147,9 @@
         "0 level sensors reporting offline (-99)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-16T02:35:00Z",
+      "updated_utc": "2026-12-16T03:35:00Z",
       "max_age_min": 45,
-      "stale": true,
+      "stale": false,
       "metrics": {
         "critical": 0,
         "warning": 0,
