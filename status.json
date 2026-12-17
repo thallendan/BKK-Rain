@@ -5,8 +5,8 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "23 mm/h",
-      "detail": "1 of 123 gauges wet",
+      "value": "18 mm/h",
+      "detail": "0 of 122 gauges wet",
       "level": "watch"
     },
     {
@@ -44,11 +44,13 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-17T08:20:19Z",
+  "generated_utc": "2026-12-17T08:25:17Z",
   "overall": {
     "level": "watch",
-    "headline": "Watch: elevated conditions",
-    "not_current": []
+    "headline": "Watch: elevated conditions (1 feed stale or unavailable)",
+    "not_current": [
+      "klongs"
+    ]
   },
   "sites": {
     "macro": {
@@ -90,20 +92,20 @@
     },
     "gauges": {
       "level": "watch",
-      "headline": "1 of 123 gauges wet · max 23 mm/h (Bang Khun Thian)",
+      "headline": "0 of 122 gauges wet · max 18 mm/h (Bang Khun Thian)",
       "details": [
-        "123 of 126 gauges fresh",
-        "Heaviest 1 h: 23.0 mm; heaviest 24 h: 35.5 mm",
+        "122 of 125 gauges fresh",
+        "Heaviest 1 h: 18.5 mm; heaviest 24 h: 35.5 mm",
         "Outlying rain: 1 of 469 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-17T08:15:00Z",
+      "updated_utc": "2026-12-17T08:20:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 23.0,
-        "wet": 1,
-        "fresh": 123
+        "max_1h": 18.5,
+        "wet": 0,
+        "fresh": 122
       },
       "level_since_utc": "2026-12-17T08:20:19Z"
     },
@@ -151,7 +153,7 @@
       "ok": true,
       "updated_utc": "2026-12-17T07:40:00Z",
       "max_age_min": 45,
-      "stale": false,
+      "stale": true,
       "metrics": {
         "critical": 0,
         "warning": 0,
