@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-17T12:10:20Z",
+  "generated_utc": "2026-12-17T12:15:30Z",
   "overall": {
     "level": "warning",
     "headline": "Warning: significant conditions",
@@ -94,10 +94,10 @@
       "details": [
         "127 of 130 gauges fresh",
         "Heaviest 1 h: 0.0 mm; heaviest 24 h: 35.5 mm",
-        "Outlying rain: 0 of 471 stations wet, 0 heavy"
+        "Outlying rain: 0 of 443 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-17T12:05:00Z",
+      "updated_utc": "2026-12-17T12:10:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
