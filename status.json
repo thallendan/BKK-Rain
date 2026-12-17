@@ -21,7 +21,7 @@
       "id": "tide",
       "site": "macro",
       "label": "Pak Nam tide",
-      "value": "+0.58 m",
+      "value": "+0.49 m",
       "detail": "surge risk low",
       "level": "normal"
     },
@@ -37,54 +37,54 @@
       "id": "roads",
       "site": null,
       "label": "Flooded road sensors (BMA)",
-      "value": "1",
-      "detail": "worst: Thanon Bang Khun Thian, Soi 10 *, 15.0",
-      "level": "watch",
-      "updated_utc": "2026-12-17T08:00:00Z",
+      "value": "0",
+      "detail": "of 240 active sensors",
+      "level": "normal",
+      "updated_utc": "2026-12-17T09:00:00Z",
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-17T08:55:17Z",
+  "generated_utc": "2026-12-17T09:05:16Z",
   "overall": {
-    "level": "watch",
-    "headline": "Watch: elevated conditions",
+    "level": "normal",
+    "headline": "All current feeds normal",
     "not_current": []
   },
   "sites": {
     "macro": {
       "level": "normal",
-      "headline": "Monsoon -17% drier · 4-dam 72% · Pak Nam +0.58 m",
+      "headline": "Monsoon -17% drier · 4-dam 72% · Pak Nam +0.49 m",
       "details": [
         "Bangkok-zone net teleconnection anomaly -16.9%",
         "MJO phase 3 (amp 2.76)",
         "Nino 3.4 +3.20 C",
         "Chao Phraya 4-dam storage 71.8%",
         "Near full (95%+): srinagarind",
-        "Pak Nam tide +0.580 m MSL, surge risk LOW"
+        "Pak Nam tide +0.490 m MSL, surge risk LOW"
       ],
       "ok": true,
-      "updated_utc": "2026-12-17T08:30:39Z",
+      "updated_utc": "2026-12-17T09:00:37Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "tide_msl": 0.58,
+        "tide_msl": 0.49,
         "surge_risk": "LOW"
       },
       "level_since_utc": "2026-12-17T07:05:19Z"
     },
     "monsoon": {
       "level": "normal",
-      "headline": "NE 5.2 m/s · 2 mm next 24 h · no cyclone",
+      "headline": "E 5.2 m/s · 2 mm next 24 h · no cyclone",
       "details": [
-        "Regime NE, 850 hPa wind 5.2 m/s",
+        "Regime E, 850 hPa wind 5.2 m/s",
         "Model rain for Bangkok, next 24 h: 2 mm"
       ],
       "ok": true,
-      "updated_utc": "2026-12-17T08:00:24Z",
+      "updated_utc": "2026-12-17T09:00:25Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "rain24": 2.0
+        "rain24": 1.9
       },
       "level_since_utc": "2026-11-24T14:15:22Z"
     },
@@ -97,7 +97,7 @@
         "Outlying rain: 2 of 471 stations wet, 1 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-17T08:50:00Z",
+      "updated_utc": "2026-12-17T08:55:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -108,34 +108,32 @@
       "level_since_utc": "2026-12-17T08:30:42Z"
     },
     "roads": {
-      "level": "watch",
-      "headline": "1 sensor report water · 240 of 252 sensors active",
+      "level": "normal",
+      "headline": "No flooding reported · 240 of 252 sensors active",
       "details": [
-        "Deepest: Thanon Bang Khun Thian, Soi 10 * (Bang Bon), 15.0",
-        "Districts: Bang Bon",
         "Depth as reported by BMA (probably cm)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-17T08:00:00Z",
+      "updated_utc": "2026-12-17T09:00:00Z",
       "max_age_min": 100,
       "stale": false,
       "metrics": {
-        "flooded": 1,
+        "flooded": 0,
         "active": 240
       },
-      "level_since_utc": "2026-12-17T07:05:19Z"
+      "level_since_utc": "2026-12-17T09:05:16Z"
     },
     "hydro": {
       "level": "normal",
-      "headline": "klong nodes normal · Pak Nam +0.58 m",
+      "headline": "klong nodes normal · Pak Nam +0.49 m",
       "details": [
         "15 of 15 klong nodes found, 0 offline",
-        "Pak Nam +0.580 m MSL, surge risk LOW",
+        "Pak Nam +0.490 m MSL, surge risk LOW",
         "Dams near full (95%+): srinagarind",
-        "C.2 Nakhon Sawan 17.98 m MSL, flow 489 m3/s"
+        "C.2 Nakhon Sawan 17.95 m MSL, flow 482 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-17T08:35:00Z",
+      "updated_utc": "2026-12-17T09:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
