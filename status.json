@@ -5,8 +5,8 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "25 mm/h",
-      "detail": "2 of 124 gauges wet",
+      "value": "26 mm/h",
+      "detail": "4 of 124 gauges wet",
       "level": "watch"
     },
     {
@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-17T07:05:19Z",
+  "generated_utc": "2026-12-17T07:10:19Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions",
@@ -90,19 +90,19 @@
     },
     "gauges": {
       "level": "watch",
-      "headline": "2 of 124 gauges wet · max 25 mm/h (Bang Bon) · rain at Bangkok edge",
+      "headline": "4 of 124 gauges wet · max 26 mm/h (Bang Bon) · rain at Bangkok edge",
       "details": [
         "124 of 128 gauges fresh",
-        "Heaviest 1 h: 25.0 mm; heaviest 24 h: 25.5 mm",
+        "Heaviest 1 h: 25.5 mm; heaviest 24 h: 26.0 mm",
         "Outlying rain: 4 of 465 stations wet, 1 heavy, rain arrived"
       ],
       "ok": true,
-      "updated_utc": "2026-12-17T07:00:00Z",
+      "updated_utc": "2026-12-17T07:05:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 25.0,
-        "wet": 2,
+        "max_1h": 25.5,
+        "wet": 4,
         "fresh": 124
       },
       "level_since_utc": "2026-12-17T06:45:28Z"
