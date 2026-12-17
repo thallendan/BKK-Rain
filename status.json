@@ -5,8 +5,8 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "36 mm/h",
-      "detail": "2 of 123 gauges wet",
+      "value": "31 mm/h",
+      "detail": "1 of 123 gauges wet",
       "level": "warning"
     },
     {
@@ -37,14 +37,14 @@
       "id": "roads",
       "site": null,
       "label": "Flooded road sensors (BMA)",
-      "value": "2",
-      "detail": "worst: Thanon Bang Khun Thian, Soi 10 *, 5.0",
+      "value": "1",
+      "detail": "worst: Thanon Bang Khun Thian, Soi 10 *, 15.0",
       "level": "watch",
-      "updated_utc": "2026-12-17T07:00:00Z",
+      "updated_utc": "2026-12-17T08:00:00Z",
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-17T08:05:15Z",
+  "generated_utc": "2026-12-17T08:10:20Z",
   "overall": {
     "level": "warning",
     "headline": "Warning: significant conditions",
@@ -90,38 +90,38 @@
     },
     "gauges": {
       "level": "warning",
-      "headline": "2 of 123 gauges wet · max 36 mm/h (Bang Khun Thian)",
+      "headline": "1 of 123 gauges wet · max 31 mm/h (Bang Khun Thian)",
       "details": [
         "123 of 126 gauges fresh",
-        "Heaviest 1 h: 35.5 mm; heaviest 24 h: 35.5 mm",
+        "Heaviest 1 h: 31.0 mm; heaviest 24 h: 35.5 mm",
         "Outlying rain: 1 of 470 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-17T08:00:00Z",
+      "updated_utc": "2026-12-17T08:05:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 35.5,
-        "wet": 2,
+        "max_1h": 31.0,
+        "wet": 1,
         "fresh": 123
       },
       "level_since_utc": "2026-12-17T07:40:19Z"
     },
     "roads": {
       "level": "watch",
-      "headline": "2 sensors report water · 239 of 252 sensors active",
+      "headline": "1 sensor report water · 240 of 252 sensors active",
       "details": [
-        "Deepest: Thanon Bang Khun Thian, Soi 10 * (Bang Bon), 5.0",
-        "Districts: Bang Bon, Dusit",
+        "Deepest: Thanon Bang Khun Thian, Soi 10 * (Bang Bon), 15.0",
+        "Districts: Bang Bon",
         "Depth as reported by BMA (probably cm)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-17T07:00:00Z",
+      "updated_utc": "2026-12-17T08:00:00Z",
       "max_age_min": 100,
       "stale": false,
       "metrics": {
-        "flooded": 2,
-        "active": 239
+        "flooded": 1,
+        "active": 240
       },
       "level_since_utc": "2026-12-17T07:05:19Z"
     },
@@ -135,7 +135,7 @@
         "C.2 Nakhon Sawan 17.98 m MSL, flow 489 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-17T08:00:39Z",
+      "updated_utc": "2026-12-17T08:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
