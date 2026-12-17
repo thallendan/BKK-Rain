@@ -5,15 +5,15 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "22 mm/h",
-      "detail": "2 of 123 gauges wet",
+      "value": "25 mm/h",
+      "detail": "2 of 124 gauges wet",
       "level": "watch"
     },
     {
       "id": "rain_24h",
       "site": "monsoon",
       "label": "Model rain, next 24 h",
-      "value": "1 mm",
+      "value": "2 mm",
       "detail": "Bangkok, weather model",
       "level": "normal"
     },
@@ -21,9 +21,9 @@
       "id": "tide",
       "site": "macro",
       "label": "Pak Nam tide",
-      "value": "+1.01 m",
-      "detail": "surge risk moderate",
-      "level": "watch"
+      "value": "+0.90 m",
+      "detail": "surge risk low",
+      "level": "normal"
     },
     {
       "id": "klongs",
@@ -37,14 +37,14 @@
       "id": "roads",
       "site": null,
       "label": "Flooded road sensors (BMA)",
-      "value": "0",
-      "detail": "of 240 active sensors",
-      "level": "normal",
-      "updated_utc": "2026-12-17T06:00:00Z",
+      "value": "2",
+      "detail": "worst: Thanon Bang Khun Thian, Soi 10 *, 5.0",
+      "level": "watch",
+      "updated_utc": "2026-12-17T07:00:00Z",
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-17T07:00:29Z",
+  "generated_utc": "2026-12-17T07:05:19Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions",
@@ -52,92 +52,94 @@
   },
   "sites": {
     "macro": {
-      "level": "watch",
-      "headline": "Monsoon -17% drier · 4-dam 72% · Pak Nam +1.01 m",
+      "level": "normal",
+      "headline": "Monsoon -17% drier · 4-dam 72% · Pak Nam +0.90 m",
       "details": [
         "Bangkok-zone net teleconnection anomaly -16.9%",
         "MJO phase 3 (amp 2.76)",
         "Nino 3.4 +3.20 C",
         "Chao Phraya 4-dam storage 71.8%",
         "Near full (95%+): srinagarind",
-        "Pak Nam tide +1.010 m MSL, surge risk MODERATE"
+        "Pak Nam tide +0.900 m MSL, surge risk LOW"
       ],
       "ok": true,
-      "updated_utc": "2026-12-17T06:30:46Z",
+      "updated_utc": "2026-12-17T07:00:46Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "tide_msl": 1.01,
-        "surge_risk": "MODERATE"
+        "tide_msl": 0.9,
+        "surge_risk": "LOW"
       },
-      "level_since_utc": "2026-12-17T02:05:25Z"
+      "level_since_utc": "2026-12-17T07:05:19Z"
     },
     "monsoon": {
       "level": "normal",
-      "headline": "NE 5.9 m/s · 1 mm next 24 h · no cyclone",
+      "headline": "NE 5.3 m/s · 2 mm next 24 h · no cyclone",
       "details": [
-        "Regime NE, 850 hPa wind 5.9 m/s",
-        "Model rain for Bangkok, next 24 h: 1 mm"
+        "Regime NE, 850 hPa wind 5.3 m/s",
+        "Model rain for Bangkok, next 24 h: 2 mm"
       ],
       "ok": true,
-      "updated_utc": "2026-12-17T06:00:26Z",
+      "updated_utc": "2026-12-17T07:00:32Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "rain24": 1.1
+        "rain24": 2.2
       },
       "level_since_utc": "2026-11-24T14:15:22Z"
     },
     "gauges": {
       "level": "watch",
-      "headline": "2 of 123 gauges wet · max 22 mm/h (Bang Bon) · rain at Bangkok edge",
+      "headline": "2 of 124 gauges wet · max 25 mm/h (Bang Bon) · rain at Bangkok edge",
       "details": [
-        "123 of 129 gauges fresh",
-        "Heaviest 1 h: 22.5 mm; heaviest 24 h: 23.0 mm",
+        "124 of 128 gauges fresh",
+        "Heaviest 1 h: 25.0 mm; heaviest 24 h: 25.5 mm",
         "Outlying rain: 4 of 465 stations wet, 1 heavy, rain arrived"
       ],
       "ok": true,
-      "updated_utc": "2026-12-17T06:55:00Z",
+      "updated_utc": "2026-12-17T07:00:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 22.5,
+        "max_1h": 25.0,
         "wet": 2,
-        "fresh": 123
+        "fresh": 124
       },
       "level_since_utc": "2026-12-17T06:45:28Z"
     },
     "roads": {
-      "level": "normal",
-      "headline": "No flooding reported · 240 of 252 sensors active",
+      "level": "watch",
+      "headline": "2 sensors report water · 239 of 252 sensors active",
       "details": [
+        "Deepest: Thanon Bang Khun Thian, Soi 10 * (Bang Bon), 5.0",
+        "Districts: Bang Bon, Dusit",
         "Depth as reported by BMA (probably cm)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-17T06:00:00Z",
+      "updated_utc": "2026-12-17T07:00:00Z",
       "max_age_min": 100,
       "stale": false,
       "metrics": {
-        "flooded": 0,
-        "active": 240
+        "flooded": 2,
+        "active": 239
       },
-      "level_since_utc": "2026-12-17T06:05:18Z"
+      "level_since_utc": "2026-12-17T07:05:19Z"
     },
     "hydro": {
-      "level": "watch",
-      "headline": "klong nodes normal · Pak Nam +1.01 m",
+      "level": "normal",
+      "headline": "klong nodes normal · Pak Nam +0.90 m",
       "details": [
         "15 of 15 klong nodes found, 0 offline",
-        "Pak Nam +1.010 m MSL, surge risk MODERATE",
+        "Pak Nam +0.900 m MSL, surge risk LOW",
         "Dams near full (95%+): srinagarind",
         "C.2 Nakhon Sawan 17.98 m MSL, flow 489 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-17T06:35:00Z",
+      "updated_utc": "2026-12-17T07:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
-      "level_since_utc": "2026-12-17T02:05:25Z"
+      "level_since_utc": "2026-12-17T07:05:19Z"
     },
     "klongs": {
       "level": "normal",
