@@ -21,7 +21,7 @@
       "id": "tide",
       "site": "macro",
       "label": "Pak Nam tide",
-      "value": "+1.33 m",
+      "value": "+1.30 m",
       "detail": "surge risk moderate",
       "level": "watch"
     },
@@ -44,30 +44,32 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-18T04:30:28Z",
+  "generated_utc": "2026-12-18T04:35:32Z",
   "overall": {
     "level": "watch",
-    "headline": "Watch: elevated conditions",
-    "not_current": []
+    "headline": "Watch: elevated conditions (1 feed stale or unavailable)",
+    "not_current": [
+      "klongs"
+    ]
   },
   "sites": {
     "macro": {
       "level": "watch",
-      "headline": "Monsoon -19% drier · 4-dam 72% · Pak Nam +1.33 m",
+      "headline": "Monsoon -19% drier · 4-dam 72% · Pak Nam +1.30 m",
       "details": [
         "Bangkok-zone net teleconnection anomaly -18.6%",
         "MJO phase 3 (amp 2.58)",
         "Nino 3.4 +3.20 C",
         "Chao Phraya 4-dam storage 71.6%",
         "Near full (95%+): srinagarind",
-        "Pak Nam tide +1.330 m MSL, surge risk MODERATE"
+        "Pak Nam tide +1.300 m MSL, surge risk MODERATE"
       ],
       "ok": true,
-      "updated_utc": "2026-12-18T04:01:02Z",
+      "updated_utc": "2026-12-18T04:30:33Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "tide_msl": 1.33,
+        "tide_msl": 1.3,
         "surge_risk": "MODERATE"
       },
       "level_since_utc": "2026-12-18T01:35:24Z"
@@ -125,15 +127,15 @@
     },
     "hydro": {
       "level": "watch",
-      "headline": "klong nodes normal · Pak Nam +1.33 m",
+      "headline": "klong nodes normal · Pak Nam +1.30 m",
       "details": [
         "15 of 15 klong nodes found, 0 offline",
-        "Pak Nam +1.330 m MSL, surge risk MODERATE",
+        "Pak Nam +1.300 m MSL, surge risk MODERATE",
         "Dams near full (95%+): srinagarind",
         "C.2 Nakhon Sawan 17.98 m MSL, flow 489 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-18T04:30:00Z",
+      "updated_utc": "2026-12-18T04:30:33Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
@@ -147,9 +149,9 @@
         "0 level sensors reporting offline (-99)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-18T04:35:00Z",
+      "updated_utc": "2026-12-18T03:35:00Z",
       "max_age_min": 45,
-      "stale": false,
+      "stale": true,
       "metrics": {
         "critical": 0,
         "warning": 0,
