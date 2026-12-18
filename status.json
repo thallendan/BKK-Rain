@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "1 mm/h",
-      "detail": "1 of 125 gauges wet",
+      "detail": "2 of 125 gauges wet",
       "level": "normal"
     },
     {
@@ -44,13 +44,11 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-18T04:25:21Z",
+  "generated_utc": "2026-12-18T04:30:28Z",
   "overall": {
     "level": "watch",
-    "headline": "Watch: elevated conditions (1 feed stale or unavailable)",
-    "not_current": [
-      "klongs"
-    ]
+    "headline": "Watch: elevated conditions",
+    "not_current": []
   },
   "sites": {
     "macro": {
@@ -91,23 +89,23 @@
       "level_since_utc": "2026-11-24T14:15:22Z"
     },
     "gauges": {
-      "level": "watch",
-      "headline": "1 of 125 gauges wet · max 1 mm/h (Bang Na) · rain approaching",
+      "level": "normal",
+      "headline": "2 of 125 gauges wet · max 1 mm/h (Bang Na)",
       "details": [
         "125 of 128 gauges fresh",
         "Heaviest 1 h: 1.0 mm; heaviest 24 h: 35.5 mm",
-        "Outlying rain: 1 of 458 stations wet, 0 heavy, rain approaching"
+        "Outlying rain data is stale"
       ],
       "ok": true,
-      "updated_utc": "2026-12-18T04:20:00Z",
+      "updated_utc": "2026-12-18T04:25:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
         "max_1h": 1.0,
-        "wet": 1,
+        "wet": 2,
         "fresh": 125
       },
-      "level_since_utc": "2026-12-18T03:45:26Z"
+      "level_since_utc": "2026-12-18T04:30:28Z"
     },
     "roads": {
       "level": "normal",
@@ -135,7 +133,7 @@
         "C.2 Nakhon Sawan 17.98 m MSL, flow 489 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-18T04:04:17Z",
+      "updated_utc": "2026-12-18T04:30:00Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
@@ -149,9 +147,9 @@
         "0 level sensors reporting offline (-99)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-18T03:35:00Z",
+      "updated_utc": "2026-12-18T04:35:00Z",
       "max_age_min": 45,
-      "stale": true,
+      "stale": false,
       "metrics": {
         "critical": 0,
         "warning": 0,
