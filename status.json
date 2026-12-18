@@ -6,14 +6,14 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "2 mm/h",
-      "detail": "3 of 125 gauges wet",
+      "detail": "2 of 125 gauges wet",
       "level": "normal"
     },
     {
       "id": "rain_24h",
       "site": "monsoon",
       "label": "Model rain, next 24 h",
-      "value": "5 mm",
+      "value": "4 mm",
       "detail": "Bangkok, weather model",
       "level": "normal"
     },
@@ -40,11 +40,11 @@
       "value": "0",
       "detail": "of 240 active sensors",
       "level": "normal",
-      "updated_utc": "2026-12-18T04:00:00Z",
+      "updated_utc": "2026-12-18T05:00:00Z",
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-18T05:00:29Z",
+  "generated_utc": "2026-12-18T05:05:22Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions",
@@ -63,7 +63,7 @@
         "Pak Nam tide +1.260 m MSL, surge risk MODERATE"
       ],
       "ok": true,
-      "updated_utc": "2026-12-18T05:00:08Z",
+      "updated_utc": "2026-12-18T05:01:21Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -74,35 +74,35 @@
     },
     "monsoon": {
       "level": "normal",
-      "headline": "E 6.4 m/s · 5 mm next 24 h · no cyclone",
+      "headline": "E 5.8 m/s · 4 mm next 24 h · no cyclone",
       "details": [
-        "Regime E, 850 hPa wind 6.4 m/s",
-        "Model rain for Bangkok, next 24 h: 5 mm"
+        "Regime E, 850 hPa wind 5.8 m/s",
+        "Model rain for Bangkok, next 24 h: 4 mm"
       ],
       "ok": true,
-      "updated_utc": "2026-12-18T04:00:28Z",
+      "updated_utc": "2026-12-18T05:00:49Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "rain24": 4.6
+        "rain24": 4.5
       },
       "level_since_utc": "2026-11-24T14:15:22Z"
     },
     "gauges": {
       "level": "normal",
-      "headline": "3 of 125 gauges wet · max 2 mm/h (Phra Khanong)",
+      "headline": "2 of 125 gauges wet · max 2 mm/h (Phra Khanong)",
       "details": [
         "125 of 129 gauges fresh",
         "Heaviest 1 h: 2.5 mm; heaviest 24 h: 36.0 mm",
         "Outlying rain: 2 of 467 stations wet, 1 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-18T04:55:00Z",
+      "updated_utc": "2026-12-18T05:00:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
         "max_1h": 2.5,
-        "wet": 3,
+        "wet": 2,
         "fresh": 125
       },
       "level_since_utc": "2026-12-18T04:30:28Z"
@@ -114,7 +114,7 @@
         "Depth as reported by BMA (probably cm)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-18T04:00:00Z",
+      "updated_utc": "2026-12-18T05:00:00Z",
       "max_age_min": 100,
       "stale": false,
       "metrics": {
@@ -133,7 +133,7 @@
         "C.2 Nakhon Sawan 17.98 m MSL, flow 489 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-18T05:00:08Z",
+      "updated_utc": "2026-12-18T05:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
