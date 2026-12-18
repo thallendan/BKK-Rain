@@ -37,14 +37,14 @@
       "id": "roads",
       "site": null,
       "label": "Flooded road sensors (BMA)",
-      "value": "1",
-      "detail": "worst: Soi Sukhumvit 26, Thanon Sukhumvit *, 5.0",
-      "level": "watch",
-      "updated_utc": "2026-12-18T03:00:00Z",
+      "value": "0",
+      "detail": "of 240 active sensors",
+      "level": "normal",
+      "updated_utc": "2026-12-18T04:00:00Z",
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-18T04:00:30Z",
+  "generated_utc": "2026-12-18T04:05:23Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions",
@@ -63,7 +63,7 @@
         "Pak Nam tide +1.330 m MSL, surge risk MODERATE"
       ],
       "ok": true,
-      "updated_utc": "2026-12-18T03:30:48Z",
+      "updated_utc": "2026-12-18T04:01:02Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -74,17 +74,17 @@
     },
     "monsoon": {
       "level": "normal",
-      "headline": "E 7.0 m/s · 5 mm next 24 h · no cyclone",
+      "headline": "E 6.4 m/s · 5 mm next 24 h · no cyclone",
       "details": [
-        "Regime E, 850 hPa wind 7.0 m/s",
+        "Regime E, 850 hPa wind 6.4 m/s",
         "Model rain for Bangkok, next 24 h: 5 mm"
       ],
       "ok": true,
-      "updated_utc": "2026-12-18T03:00:29Z",
+      "updated_utc": "2026-12-18T04:00:28Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "rain24": 4.7
+        "rain24": 4.6
       },
       "level_since_utc": "2026-11-24T14:15:22Z"
     },
@@ -97,7 +97,7 @@
         "Outlying rain: 1 of 460 stations wet, 0 heavy, rain approaching"
       ],
       "ok": true,
-      "updated_utc": "2026-12-18T03:55:00Z",
+      "updated_utc": "2026-12-18T04:00:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -108,22 +108,20 @@
       "level_since_utc": "2026-12-18T03:45:26Z"
     },
     "roads": {
-      "level": "watch",
-      "headline": "1 sensor report water · 240 of 252 sensors active",
+      "level": "normal",
+      "headline": "No flooding reported · 240 of 252 sensors active",
       "details": [
-        "Deepest: Soi Sukhumvit 26, Thanon Sukhumvit * (Khlong Toei), 5.0",
-        "Districts: Khlong Toei",
         "Depth as reported by BMA (probably cm)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-18T03:00:00Z",
+      "updated_utc": "2026-12-18T04:00:00Z",
       "max_age_min": 100,
       "stale": false,
       "metrics": {
-        "flooded": 1,
+        "flooded": 0,
         "active": 240
       },
-      "level_since_utc": "2026-12-17T15:05:18Z"
+      "level_since_utc": "2026-12-18T04:05:23Z"
     },
     "hydro": {
       "level": "watch",
@@ -135,7 +133,7 @@
         "C.2 Nakhon Sawan 17.98 m MSL, flow 489 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-18T03:30:48Z",
+      "updated_utc": "2026-12-18T04:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
