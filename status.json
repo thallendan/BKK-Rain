@@ -5,9 +5,9 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "2 mm/h",
-      "detail": "4 of 126 gauges wet",
-      "level": "normal"
+      "value": "10 mm/h",
+      "detail": "9 of 126 gauges wet",
+      "level": "watch"
     },
     {
       "id": "rain_24h",
@@ -44,10 +44,10 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-18T07:05:22Z",
+  "generated_utc": "2026-12-18T07:10:24Z",
   "overall": {
-    "level": "normal",
-    "headline": "All current feeds normal",
+    "level": "watch",
+    "headline": "Watch: elevated conditions",
     "not_current": []
   },
   "sites": {
@@ -89,23 +89,23 @@
       "level_since_utc": "2026-11-24T14:15:22Z"
     },
     "gauges": {
-      "level": "normal",
-      "headline": "4 of 126 gauges wet · max 2 mm/h (Ratchathewi)",
+      "level": "watch",
+      "headline": "9 of 126 gauges wet · max 10 mm/h (Ratchathewi)",
       "details": [
         "126 of 130 gauges fresh",
-        "Heaviest 1 h: 2.0 mm; heaviest 24 h: 36.0 mm",
+        "Heaviest 1 h: 10.5 mm; heaviest 24 h: 36.0 mm",
         "Outlying rain: 4 of 442 stations wet, 2 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-18T07:00:00Z",
+      "updated_utc": "2026-12-18T07:05:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 2.0,
-        "wet": 4,
+        "max_1h": 10.5,
+        "wet": 9,
         "fresh": 126
       },
-      "level_since_utc": "2026-12-18T04:30:28Z"
+      "level_since_utc": "2026-12-18T07:10:24Z"
     },
     "roads": {
       "level": "normal",
