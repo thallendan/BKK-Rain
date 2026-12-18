@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-18T00:05:22Z",
+  "generated_utc": "2026-12-18T00:10:25Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions",
@@ -74,17 +74,17 @@
     },
     "monsoon": {
       "level": "normal",
-      "headline": "E 7.3 m/s · 5 mm next 24 h · no cyclone",
+      "headline": "E 7.6 m/s · 5 mm next 24 h · no cyclone",
       "details": [
-        "Regime E, 850 hPa wind 7.3 m/s",
+        "Regime E, 850 hPa wind 7.6 m/s",
         "Model rain for Bangkok, next 24 h: 5 mm"
       ],
       "ok": true,
-      "updated_utc": "2026-12-17T22:07:27Z",
+      "updated_utc": "2026-12-18T00:00:39Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "rain24": 5.1
+        "rain24": 5.2
       },
       "level_since_utc": "2026-11-24T14:15:22Z"
     },
@@ -97,7 +97,7 @@
         "Outlying rain: 0 of 459 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-18T00:00:00Z",
+      "updated_utc": "2026-12-18T00:05:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
