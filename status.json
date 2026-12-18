@@ -5,8 +5,8 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "11 mm/h",
-      "detail": "12 of 125 gauges wet",
+      "value": "20 mm/h",
+      "detail": "13 of 126 gauges wet",
       "level": "watch"
     },
     {
@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-18T08:40:25Z",
+  "generated_utc": "2026-12-18T08:45:20Z",
   "overall": {
     "level": "warning",
     "headline": "Warning: significant conditions",
@@ -90,20 +90,20 @@
     },
     "gauges": {
       "level": "watch",
-      "headline": "12 of 125 gauges wet · max 11 mm/h (Bang Sue)",
+      "headline": "13 of 126 gauges wet · max 20 mm/h (Bang Na)",
       "details": [
-        "125 of 130 gauges fresh",
-        "Heaviest 1 h: 11.0 mm; heaviest 24 h: 21.0 mm",
-        "Outlying rain data is stale"
+        "126 of 130 gauges fresh",
+        "Heaviest 1 h: 20.0 mm; heaviest 24 h: 21.5 mm",
+        "Outlying rain: 2 of 471 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-18T08:35:00Z",
+      "updated_utc": "2026-12-18T08:40:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 11.0,
-        "wet": 12,
-        "fresh": 125
+        "max_1h": 20.0,
+        "wet": 13,
+        "fresh": 126
       },
       "level_since_utc": "2026-12-18T07:10:24Z"
     },
