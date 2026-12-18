@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "0 mm/h",
-      "detail": "0 of 125 gauges wet",
+      "detail": "1 of 125 gauges wet",
       "level": "normal"
     },
     {
@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-18T05:55:21Z",
+  "generated_utc": "2026-12-18T06:00:31Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions",
@@ -90,19 +90,19 @@
     },
     "gauges": {
       "level": "normal",
-      "headline": "0 of 125 gauges wet · max 0 mm/h (Phra Khanong)",
+      "headline": "1 of 125 gauges wet · max 0 mm/h (Bang Na)",
       "details": [
         "125 of 129 gauges fresh",
         "Heaviest 1 h: 0.5 mm; heaviest 24 h: 36.0 mm",
         "Outlying rain: 0 of 468 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-18T05:50:00Z",
+      "updated_utc": "2026-12-18T05:55:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
         "max_1h": 0.5,
-        "wet": 0,
+        "wet": 1,
         "fresh": 125
       },
       "level_since_utc": "2026-12-18T04:30:28Z"
