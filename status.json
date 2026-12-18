@@ -5,7 +5,7 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "1 mm/h",
+      "value": "0 mm/h",
       "detail": "1 of 127 gauges wet",
       "level": "normal"
     },
@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-18T10:40:22Z",
+  "generated_utc": "2026-12-18T10:45:24Z",
   "overall": {
     "level": "warning",
     "headline": "Warning: significant conditions (1 feed stale or unavailable)",
@@ -91,23 +91,23 @@
       "level_since_utc": "2026-12-18T08:05:23Z"
     },
     "gauges": {
-      "level": "normal",
-      "headline": "1 of 127 gauges wet · max 1 mm/h (Bangkok Noi)",
+      "level": "watch",
+      "headline": "1 of 127 gauges wet · max 0 mm/h (Taling Chan) · rain at Bangkok edge",
       "details": [
         "127 of 130 gauges fresh",
-        "Heaviest 1 h: 1.0 mm; heaviest 24 h: 30.0 mm",
-        "Outlying rain data is stale"
+        "Heaviest 1 h: 0.5 mm; heaviest 24 h: 30.0 mm",
+        "Outlying rain: 7 of 472 stations wet, 2 heavy, rain arrived"
       ],
       "ok": true,
-      "updated_utc": "2026-12-18T10:35:00Z",
+      "updated_utc": "2026-12-18T10:40:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 1.0,
+        "max_1h": 0.5,
         "wet": 1,
         "fresh": 127
       },
-      "level_since_utc": "2026-12-18T10:30:27Z"
+      "level_since_utc": "2026-12-18T10:45:24Z"
     },
     "roads": {
       "level": "normal",
