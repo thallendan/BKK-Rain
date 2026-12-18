@@ -40,11 +40,11 @@
       "value": "1",
       "detail": "worst: Soi Sukhumvit 26, Thanon Sukhumvit *, 5.0",
       "level": "watch",
-      "updated_utc": "2026-12-18T01:00:00Z",
+      "updated_utc": "2026-12-18T02:00:00Z",
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-18T02:05:15Z",
+  "generated_utc": "2026-12-18T02:10:18Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions",
@@ -97,7 +97,7 @@
         "Outlying rain: 0 of 461 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-18T02:00:00Z",
+      "updated_utc": "2026-12-18T02:05:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -116,7 +116,7 @@
         "Depth as reported by BMA (probably cm)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-18T01:00:00Z",
+      "updated_utc": "2026-12-18T02:00:00Z",
       "max_age_min": 100,
       "stale": false,
       "metrics": {
@@ -135,7 +135,7 @@
         "C.2 Nakhon Sawan 17.94 m MSL, flow 480 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-18T02:00:51Z",
+      "updated_utc": "2026-12-18T02:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
