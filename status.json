@@ -5,8 +5,8 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "16 mm/h",
-      "detail": "11 of 126 gauges wet",
+      "value": "18 mm/h",
+      "detail": "13 of 127 gauges wet",
       "level": "watch"
     },
     {
@@ -44,11 +44,13 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-18T07:15:25Z",
+  "generated_utc": "2026-12-18T07:20:21Z",
   "overall": {
     "level": "watch",
-    "headline": "Watch: elevated conditions",
-    "not_current": []
+    "headline": "Watch: elevated conditions (1 feed stale or unavailable)",
+    "not_current": [
+      "klongs"
+    ]
   },
   "sites": {
     "macro": {
@@ -90,20 +92,20 @@
     },
     "gauges": {
       "level": "watch",
-      "headline": "11 of 126 gauges wet · max 16 mm/h (Ratchathewi)",
+      "headline": "13 of 127 gauges wet · max 18 mm/h (Pathum Wan)",
       "details": [
-        "126 of 130 gauges fresh",
-        "Heaviest 1 h: 15.5 mm; heaviest 24 h: 31.5 mm",
+        "127 of 130 gauges fresh",
+        "Heaviest 1 h: 18.5 mm; heaviest 24 h: 19.0 mm",
         "Outlying rain: 4 of 440 stations wet, 2 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-18T07:10:00Z",
+      "updated_utc": "2026-12-18T07:15:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 15.5,
-        "wet": 11,
-        "fresh": 126
+        "max_1h": 18.5,
+        "wet": 13,
+        "fresh": 127
       },
       "level_since_utc": "2026-12-18T07:10:24Z"
     },
@@ -149,7 +151,7 @@
       "ok": true,
       "updated_utc": "2026-12-18T06:35:00Z",
       "max_age_min": 45,
-      "stale": false,
+      "stale": true,
       "metrics": {
         "critical": 0,
         "warning": 0,
