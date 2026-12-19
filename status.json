@@ -5,8 +5,8 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "3 mm/h",
-      "detail": "5 of 124 gauges wet",
+      "value": "4 mm/h",
+      "detail": "6 of 123 gauges wet",
       "level": "normal"
     },
     {
@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-19T06:40:24Z",
+  "generated_utc": "2026-12-19T06:45:44Z",
   "overall": {
     "level": "warning",
     "headline": "Warning: significant conditions",
@@ -90,20 +90,20 @@
     },
     "gauges": {
       "level": "normal",
-      "headline": "5 of 124 gauges wet · max 3 mm/h (Ratchathewi)",
+      "headline": "6 of 123 gauges wet · max 4 mm/h (Ratchathewi)",
       "details": [
-        "124 of 130 gauges fresh",
-        "Heaviest 1 h: 3.0 mm; heaviest 24 h: 28.0 mm",
-        "Outlying rain data is stale"
+        "123 of 130 gauges fresh",
+        "Heaviest 1 h: 3.5 mm; heaviest 24 h: 28.0 mm",
+        "Outlying rain: 2 of 449 stations wet, 1 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-19T06:35:00Z",
+      "updated_utc": "2026-12-19T06:40:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 3.0,
-        "wet": 5,
-        "fresh": 124
+        "max_1h": 3.5,
+        "wet": 6,
+        "fresh": 123
       },
       "level_since_utc": "2026-12-19T05:55:22Z"
     },
