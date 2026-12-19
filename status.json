@@ -37,14 +37,14 @@
       "id": "roads",
       "site": null,
       "label": "Flooded road sensors (BMA)",
-      "value": "0",
-      "detail": "of 240 active sensors",
-      "level": "normal",
-      "updated_utc": "2026-12-19T03:00:00Z",
+      "value": "1",
+      "detail": "worst: Thanon Ratchawithi, in front of Suan Dusit University, 2.6",
+      "level": "watch",
+      "updated_utc": "2026-12-19T04:00:00Z",
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-19T04:05:18Z",
+  "generated_utc": "2026-12-19T04:10:36Z",
   "overall": {
     "level": "warning",
     "headline": "Warning: significant conditions",
@@ -97,7 +97,7 @@
         "Outlying rain: 0 of 445 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-19T04:00:00Z",
+      "updated_utc": "2026-12-19T04:05:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -108,20 +108,22 @@
       "level_since_utc": "2026-12-19T02:30:28Z"
     },
     "roads": {
-      "level": "normal",
-      "headline": "No flooding reported · 240 of 252 sensors active",
+      "level": "watch",
+      "headline": "1 sensor report water · 240 of 252 sensors active",
       "details": [
+        "Deepest: Thanon Ratchawithi, in front of Suan Dusit University (Dusit), 2.6",
+        "Districts: Dusit",
         "Depth as reported by BMA (probably cm)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-19T03:00:00Z",
+      "updated_utc": "2026-12-19T04:00:00Z",
       "max_age_min": 100,
       "stale": false,
       "metrics": {
-        "flooded": 0,
+        "flooded": 1,
         "active": 240
       },
-      "level_since_utc": "2026-12-19T02:30:28Z"
+      "level_since_utc": "2026-12-19T04:10:36Z"
     },
     "hydro": {
       "level": "warning",
@@ -134,7 +136,7 @@
         "C.2 Nakhon Sawan 17.84 m MSL, flow 458 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-19T04:01:01Z",
+      "updated_utc": "2026-12-19T04:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
