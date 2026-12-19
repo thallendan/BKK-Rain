@@ -40,11 +40,11 @@
       "value": "0",
       "detail": "of 239 active sensors",
       "level": "normal",
-      "updated_utc": "2026-12-19T16:00:00Z",
+      "updated_utc": "2026-12-19T17:00:00Z",
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-19T17:00:33Z",
+  "generated_utc": "2026-12-19T17:05:25Z",
   "overall": {
     "level": "normal",
     "headline": "All current feeds normal",
@@ -63,7 +63,7 @@
         "Pak Nam tide +0.310 m MSL, surge risk LOW"
       ],
       "ok": true,
-      "updated_utc": "2026-12-19T16:54:13Z",
+      "updated_utc": "2026-12-19T17:00:42Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -74,13 +74,13 @@
     },
     "monsoon": {
       "level": "normal",
-      "headline": "NE 6.3 m/s · 0 mm next 24 h · no cyclone",
+      "headline": "NE 6.0 m/s · 0 mm next 24 h · no cyclone",
       "details": [
-        "Regime NE, 850 hPa wind 6.3 m/s",
+        "Regime NE, 850 hPa wind 6.0 m/s",
         "Model rain for Bangkok, next 24 h: 0 mm"
       ],
       "ok": true,
-      "updated_utc": "2026-12-19T16:00:30Z",
+      "updated_utc": "2026-12-19T17:00:28Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -97,7 +97,7 @@
         "Outlying rain: 0 of 466 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-19T16:55:00Z",
+      "updated_utc": "2026-12-19T17:00:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -114,7 +114,7 @@
         "Depth as reported by BMA (probably cm)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-19T16:00:00Z",
+      "updated_utc": "2026-12-19T17:00:00Z",
       "max_age_min": 100,
       "stale": false,
       "metrics": {
@@ -133,7 +133,7 @@
         "C.2 Nakhon Sawan 17.76 m MSL, flow 441 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-19T16:54:13Z",
+      "updated_utc": "2026-12-19T17:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
