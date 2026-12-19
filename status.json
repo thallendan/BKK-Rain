@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "8 mm/h",
-      "detail": "4 of 124 gauges wet",
+      "detail": "5 of 125 gauges wet",
       "level": "normal"
     },
     {
@@ -38,13 +38,13 @@
       "site": null,
       "label": "Flooded road sensors (BMA)",
       "value": "1",
-      "detail": "worst: Thanon Ratchawithi, in front of Suan Dusit University, 2.6",
+      "detail": "worst: Thanon Ratchawithi, in front of Suan Dusit University, 2.7",
       "level": "watch",
-      "updated_utc": "2026-12-19T04:00:00Z",
+      "updated_utc": "2026-12-19T05:00:00Z",
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-19T05:00:40Z",
+  "generated_utc": "2026-12-19T05:05:22Z",
   "overall": {
     "level": "warning",
     "headline": "Warning: significant conditions",
@@ -63,7 +63,7 @@
         "Pak Nam tide +1.180 m MSL, surge risk MODERATE"
       ],
       "ok": true,
-      "updated_utc": "2026-12-19T04:54:39Z",
+      "updated_utc": "2026-12-19T05:00:46Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -74,54 +74,54 @@
     },
     "monsoon": {
       "level": "normal",
-      "headline": "NE 5.1 m/s · 1 mm next 24 h · no cyclone",
+      "headline": "NE 5.3 m/s · 1 mm next 24 h · no cyclone",
       "details": [
-        "Regime NE, 850 hPa wind 5.1 m/s",
+        "Regime NE, 850 hPa wind 5.3 m/s",
         "Model rain for Bangkok, next 24 h: 1 mm"
       ],
       "ok": true,
-      "updated_utc": "2026-12-19T04:00:26Z",
+      "updated_utc": "2026-12-19T05:00:33Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "rain24": 0.9
+        "rain24": 0.8
       },
       "level_since_utc": "2026-12-18T19:50:25Z"
     },
     "gauges": {
       "level": "normal",
-      "headline": "4 of 124 gauges wet · max 8 mm/h (Bang Khun Thian)",
+      "headline": "5 of 125 gauges wet · max 8 mm/h (Bang Khun Thian)",
       "details": [
-        "124 of 130 gauges fresh",
+        "125 of 130 gauges fresh",
         "Heaviest 1 h: 8.5 mm; heaviest 24 h: 28.0 mm",
         "Outlying rain: 0 of 472 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-19T04:55:00Z",
+      "updated_utc": "2026-12-19T05:00:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
         "max_1h": 8.5,
-        "wet": 4,
-        "fresh": 124
+        "wet": 5,
+        "fresh": 125
       },
       "level_since_utc": "2026-12-19T02:30:28Z"
     },
     "roads": {
       "level": "watch",
-      "headline": "1 sensor report water · 240 of 252 sensors active",
+      "headline": "1 sensor report water · 239 of 252 sensors active",
       "details": [
-        "Deepest: Thanon Ratchawithi, in front of Suan Dusit University (Dusit), 2.6",
+        "Deepest: Thanon Ratchawithi, in front of Suan Dusit University (Dusit), 2.7",
         "Districts: Dusit",
         "Depth as reported by BMA (probably cm)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-19T04:00:00Z",
+      "updated_utc": "2026-12-19T05:00:00Z",
       "max_age_min": 100,
       "stale": false,
       "metrics": {
         "flooded": 1,
-        "active": 240
+        "active": 239
       },
       "level_since_utc": "2026-12-19T04:10:36Z"
     },
@@ -136,7 +136,7 @@
         "C.2 Nakhon Sawan 17.84 m MSL, flow 458 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-19T04:54:39Z",
+      "updated_utc": "2026-12-19T05:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
