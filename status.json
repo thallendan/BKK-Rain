@@ -5,7 +5,7 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "6 mm/h",
+      "value": "5 mm/h",
       "detail": "0 of 124 gauges wet",
       "level": "normal"
     },
@@ -21,7 +21,7 @@
       "id": "tide",
       "site": "macro",
       "label": "Pak Nam tide",
-      "value": "+1.11 m",
+      "value": "+1.06 m",
       "detail": "surge risk moderate",
       "level": "watch"
     },
@@ -40,11 +40,11 @@
       "value": "1",
       "detail": "worst: Thanon Ratchawithi, in front of Suan Dusit University, 2.7",
       "level": "watch",
-      "updated_utc": "2026-12-19T05:00:00Z",
+      "updated_utc": "2026-12-19T06:00:00Z",
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-19T06:00:44Z",
+  "generated_utc": "2026-12-19T06:05:20Z",
   "overall": {
     "level": "warning",
     "headline": "Warning: significant conditions",
@@ -53,55 +53,55 @@
   "sites": {
     "macro": {
       "level": "watch",
-      "headline": "Monsoon -22% drier · 4-dam 71% · Pak Nam +1.11 m",
+      "headline": "Monsoon -22% drier · 4-dam 71% · Pak Nam +1.06 m",
       "details": [
         "Bangkok-zone net teleconnection anomaly -21.8%",
         "MJO phase 3 (amp 2.24)",
         "Nino 3.4 +3.20 C",
         "Chao Phraya 4-dam storage 71.4%",
         "Near full (95%+): srinagarind",
-        "Pak Nam tide +1.110 m MSL, surge risk MODERATE"
+        "Pak Nam tide +1.060 m MSL, surge risk MODERATE"
       ],
       "ok": true,
-      "updated_utc": "2026-12-19T05:30:39Z",
+      "updated_utc": "2026-12-19T06:00:46Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "tide_msl": 1.11,
+        "tide_msl": 1.06,
         "surge_risk": "MODERATE"
       },
       "level_since_utc": "2026-12-19T02:35:19Z"
     },
     "monsoon": {
       "level": "normal",
-      "headline": "NE 5.3 m/s · 1 mm next 24 h · no cyclone",
+      "headline": "NE 5.4 m/s · 1 mm next 24 h · no cyclone",
       "details": [
-        "Regime NE, 850 hPa wind 5.3 m/s",
+        "Regime NE, 850 hPa wind 5.4 m/s",
         "Model rain for Bangkok, next 24 h: 1 mm"
       ],
       "ok": true,
-      "updated_utc": "2026-12-19T05:00:33Z",
+      "updated_utc": "2026-12-19T06:00:29Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "rain24": 0.8
+        "rain24": 0.9
       },
       "level_since_utc": "2026-12-18T19:50:25Z"
     },
     "gauges": {
       "level": "normal",
-      "headline": "0 of 124 gauges wet · max 6 mm/h (Bang Khun Thian)",
+      "headline": "0 of 124 gauges wet · max 5 mm/h (Suan Luang)",
       "details": [
         "124 of 130 gauges fresh",
-        "Heaviest 1 h: 6.5 mm; heaviest 24 h: 28.0 mm",
+        "Heaviest 1 h: 5.0 mm; heaviest 24 h: 28.0 mm",
         "Outlying rain: 2 of 471 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-19T05:55:00Z",
+      "updated_utc": "2026-12-19T06:00:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 6.5,
+        "max_1h": 5.0,
         "wet": 0,
         "fresh": 124
       },
@@ -116,7 +116,7 @@
         "Depth as reported by BMA (probably cm)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-19T05:00:00Z",
+      "updated_utc": "2026-12-19T06:00:00Z",
       "max_age_min": 100,
       "stale": false,
       "metrics": {
@@ -127,16 +127,16 @@
     },
     "hydro": {
       "level": "warning",
-      "headline": "0 critical · 1 warning (Khlong Bang Phrom, Thanon Kanchanaphisek) · Pak Nam +1.11 m",
+      "headline": "0 critical · 1 warning (Khlong Bang Phrom, Thanon Kanchanaphisek) · Pak Nam +1.06 m",
       "details": [
         "Warning: Khlong Bang Phrom, Thanon Kanchanaphisek at 0.62 m (warning 0.6, critical 0.7)",
         "15 of 15 klong nodes found, 0 offline",
-        "Pak Nam +1.110 m MSL, surge risk MODERATE",
+        "Pak Nam +1.060 m MSL, surge risk MODERATE",
         "Dams near full (95%+): srinagarind",
-        "C.2 Nakhon Sawan 17.84 m MSL, flow 458 m3/s"
+        "C.2 Nakhon Sawan 17.82 m MSL, flow 454 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-19T05:35:00Z",
+      "updated_utc": "2026-12-19T06:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
