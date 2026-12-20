@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-20T19:20:21Z",
+  "generated_utc": "2026-12-20T19:25:24Z",
   "overall": {
     "level": "normal",
     "headline": "All current feeds normal",
@@ -80,7 +80,7 @@
         "Model rain for Bangkok, next 24 h: 0 mm"
       ],
       "ok": true,
-      "updated_utc": "2026-12-20T19:00:28Z",
+      "updated_utc": "2026-12-20T19:21:05Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -97,7 +97,7 @@
         "Outlying rain: 22 of 442 stations wet, 2 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-20T19:15:00Z",
+      "updated_utc": "2026-12-20T19:20:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -133,7 +133,7 @@
         "C.2 Nakhon Sawan 17.74 m MSL, flow 437 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-20T19:04:17Z",
+      "updated_utc": "2026-12-20T19:35:00Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
@@ -147,7 +147,7 @@
         "0 level sensors reporting offline (-99)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-20T18:40:00Z",
+      "updated_utc": "2026-12-20T19:40:00Z",
       "max_age_min": 45,
       "stale": false,
       "metrics": {
