@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-20T20:40:23Z",
+  "generated_utc": "2026-12-20T20:43:35Z",
   "overall": {
     "level": "normal",
     "headline": "All current feeds normal",
@@ -94,10 +94,10 @@
       "details": [
         "124 of 130 gauges fresh",
         "Heaviest 1 h: 0.0 mm; heaviest 24 h: 0.5 mm",
-        "Outlying rain data is stale"
+        "Outlying rain: 15 of 465 stations wet, 6 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-20T20:35:00Z",
+      "updated_utc": "2026-12-20T20:40:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
