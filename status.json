@@ -37,14 +37,14 @@
       "id": "roads",
       "site": null,
       "label": "Flooded road sensors (BMA)",
-      "value": "0",
-      "detail": "of 237 active sensors",
-      "level": "normal",
-      "updated_utc": "2026-12-20T04:00:00Z",
+      "value": "1",
+      "detail": "worst: Thanon Ratchawithi, in front of Suan Dusit University, 2.6",
+      "level": "watch",
+      "updated_utc": "2026-12-20T05:00:00Z",
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-20T05:05:18Z",
+  "generated_utc": "2026-12-20T05:10:21Z",
   "overall": {
     "level": "warning",
     "headline": "Warning: significant conditions",
@@ -80,7 +80,7 @@
         "Model rain for Bangkok, next 24 h: 0 mm"
       ],
       "ok": true,
-      "updated_utc": "2026-12-20T05:00:28Z",
+      "updated_utc": "2026-12-20T05:04:43Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -97,7 +97,7 @@
         "Outlying rain: 2 of 472 stations wet, 0 heavy, rain approaching"
       ],
       "ok": true,
-      "updated_utc": "2026-12-20T04:55:00Z",
+      "updated_utc": "2026-12-20T05:00:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -108,20 +108,22 @@
       "level_since_utc": "2026-12-20T04:45:25Z"
     },
     "roads": {
-      "level": "normal",
-      "headline": "No flooding reported · 237 of 252 sensors active",
+      "level": "watch",
+      "headline": "1 sensor report water · 237 of 252 sensors active",
       "details": [
+        "Deepest: Thanon Ratchawithi, in front of Suan Dusit University (Dusit), 2.6",
+        "Districts: Dusit",
         "Depth as reported by BMA (probably cm)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-20T04:00:00Z",
+      "updated_utc": "2026-12-20T05:00:00Z",
       "max_age_min": 100,
       "stale": false,
       "metrics": {
-        "flooded": 0,
+        "flooded": 1,
         "active": 237
       },
-      "level_since_utc": "2026-12-19T09:05:22Z"
+      "level_since_utc": "2026-12-20T05:10:21Z"
     },
     "hydro": {
       "level": "warning",
@@ -134,7 +136,7 @@
         "C.2 Nakhon Sawan 17.80 m MSL, flow 450 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-20T05:00:42Z",
+      "updated_utc": "2026-12-20T05:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
