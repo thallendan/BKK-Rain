@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-20T04:55:30Z",
+  "generated_utc": "2026-12-20T05:00:33Z",
   "overall": {
     "level": "warning",
     "headline": "Warning: significant conditions",
@@ -97,7 +97,7 @@
         "Outlying rain: 2 of 472 stations wet, 0 heavy, rain approaching"
       ],
       "ok": true,
-      "updated_utc": "2026-12-20T04:50:00Z",
+      "updated_utc": "2026-12-20T04:55:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
