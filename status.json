@@ -38,13 +38,13 @@
       "site": null,
       "label": "Flooded road sensors (BMA)",
       "value": "1",
-      "detail": "worst: Thanon Ratchawithi, in front of Suan Dusit University, 2.7",
+      "detail": "worst: Thanon Ratchawithi, in front of Suan Dusit University, 2.6",
       "level": "watch",
-      "updated_utc": "2026-12-20T09:00:00Z",
+      "updated_utc": "2026-12-20T10:00:00Z",
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-20T10:05:19Z",
+  "generated_utc": "2026-12-20T10:10:22Z",
   "overall": {
     "level": "warning",
     "headline": "Warning: significant conditions",
@@ -97,7 +97,7 @@
         "Outlying rain: 4 of 443 stations wet, 0 heavy, rain approaching"
       ],
       "ok": true,
-      "updated_utc": "2026-12-20T10:00:00Z",
+      "updated_utc": "2026-12-20T10:05:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -109,19 +109,19 @@
     },
     "roads": {
       "level": "watch",
-      "headline": "1 sensor report water · 236 of 252 sensors active",
+      "headline": "1 sensor report water · 237 of 252 sensors active",
       "details": [
-        "Deepest: Thanon Ratchawithi, in front of Suan Dusit University (Dusit), 2.7",
+        "Deepest: Thanon Ratchawithi, in front of Suan Dusit University (Dusit), 2.6",
         "Districts: Dusit",
         "Depth as reported by BMA (probably cm)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-20T09:00:00Z",
+      "updated_utc": "2026-12-20T10:00:00Z",
       "max_age_min": 100,
       "stale": false,
       "metrics": {
         "flooded": 1,
-        "active": 236
+        "active": 237
       },
       "level_since_utc": "2026-12-20T05:10:21Z"
     },
@@ -137,7 +137,7 @@
         "C.2 Nakhon Sawan 17.77 m MSL, flow 443 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-20T10:00:40Z",
+      "updated_utc": "2026-12-20T10:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
