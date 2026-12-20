@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-20T05:25:21Z",
+  "generated_utc": "2026-12-20T05:30:25Z",
   "overall": {
     "level": "warning",
     "headline": "Warning: significant conditions (1 feed stale or unavailable)",
@@ -91,15 +91,15 @@
       "level_since_utc": "2026-12-18T19:50:25Z"
     },
     "gauges": {
-      "level": "watch",
-      "headline": "0 of 124 gauges wet · max 0 mm/h (Bangkok Yai) · rain approaching",
+      "level": "normal",
+      "headline": "0 of 124 gauges wet · max 0 mm/h (Bangkok Yai)",
       "details": [
         "124 of 130 gauges fresh",
         "Heaviest 1 h: 0.5 mm; heaviest 24 h: 30.0 mm",
-        "Outlying rain: 2 of 471 stations wet, 0 heavy, rain approaching"
+        "Outlying rain data is stale"
       ],
       "ok": true,
-      "updated_utc": "2026-12-20T05:20:00Z",
+      "updated_utc": "2026-12-20T05:25:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -107,7 +107,7 @@
         "wet": 0,
         "fresh": 124
       },
-      "level_since_utc": "2026-12-20T04:45:25Z"
+      "level_since_utc": "2026-12-20T05:30:25Z"
     },
     "roads": {
       "level": "watch",
