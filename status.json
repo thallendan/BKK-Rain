@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-21T12:24:20Z",
+  "generated_utc": "2026-12-21T12:25:40Z",
   "overall": {
     "level": "warning",
     "headline": "Warning: significant conditions",
@@ -134,7 +134,7 @@
         "C.2 Nakhon Sawan 17.80 m MSL, flow 450 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-21T12:04:17Z",
+      "updated_utc": "2026-12-21T12:35:00Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
@@ -148,7 +148,7 @@
         "0 level sensors reporting offline (-99)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-21T11:40:00Z",
+      "updated_utc": "2026-12-21T12:40:00Z",
       "max_age_min": 45,
       "stale": false,
       "metrics": {
