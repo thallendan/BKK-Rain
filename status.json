@@ -5,7 +5,7 @@
       "id": "rain_now",
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
-      "value": "1 mm/h",
+      "value": "2 mm/h",
       "detail": "1 of 123 gauges wet",
       "level": "normal"
     },
@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-21T00:50:41Z",
+  "generated_utc": "2026-12-21T00:55:26Z",
   "overall": {
     "level": "normal",
     "headline": "All current feeds normal",
@@ -90,18 +90,18 @@
     },
     "gauges": {
       "level": "normal",
-      "headline": "1 of 123 gauges wet · max 1 mm/h (Lak Si)",
+      "headline": "1 of 123 gauges wet · max 2 mm/h (Lak Si)",
       "details": [
         "123 of 130 gauges fresh",
-        "Heaviest 1 h: 1.0 mm; heaviest 24 h: 1.0 mm",
+        "Heaviest 1 h: 2.0 mm; heaviest 24 h: 2.0 mm",
         "Outlying rain: 0 of 456 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-21T00:45:00Z",
+      "updated_utc": "2026-12-21T00:50:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
-        "max_1h": 1.0,
+        "max_1h": 2.0,
         "wet": 1,
         "fresh": 123
       },
