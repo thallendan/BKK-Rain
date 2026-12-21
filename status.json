@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-21T23:30:29Z",
+  "generated_utc": "2026-12-21T23:35:21Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions (1 feed stale or unavailable)",
@@ -55,17 +55,17 @@
   "sites": {
     "macro": {
       "level": "watch",
-      "headline": "Monsoon -32% drier · 4-dam 71% · Pak Nam +1.41 m",
+      "headline": "Monsoon -35% drier · 4-dam 71% · Pak Nam +1.41 m",
       "details": [
-        "Bangkok-zone net teleconnection anomaly -31.9%",
-        "MJO phase 3 (amp 1.16)",
+        "Bangkok-zone net teleconnection anomaly -35.4%",
+        "MJO phase 3 (amp 0.78)",
         "Nino 3.4 +3.20 C",
         "Chao Phraya 4-dam storage 71.0%",
         "Near full (95%+): srinagarind",
         "Pak Nam tide +1.410 m MSL, surge risk MODERATE"
       ],
       "ok": true,
-      "updated_utc": "2026-12-21T23:00:44Z",
+      "updated_utc": "2026-12-21T23:30:39Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -99,7 +99,7 @@
         "Outlying rain data is stale"
       ],
       "ok": true,
-      "updated_utc": "2026-12-21T23:25:00Z",
+      "updated_utc": "2026-12-21T23:30:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -135,7 +135,7 @@
         "C.2 Nakhon Sawan 17.80 m MSL, flow 450 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-21T23:04:17Z",
+      "updated_utc": "2026-12-21T23:30:39Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
