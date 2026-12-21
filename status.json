@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-21T01:15:24Z",
+  "generated_utc": "2026-12-21T01:20:23Z",
   "overall": {
     "level": "normal",
     "headline": "All current feeds normal",
@@ -97,7 +97,7 @@
         "Outlying rain: 2 of 455 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-21T01:10:00Z",
+      "updated_utc": "2026-12-21T01:15:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
