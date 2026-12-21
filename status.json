@@ -21,7 +21,7 @@
       "id": "tide",
       "site": "macro",
       "label": "Pak Nam tide",
-      "value": "+0.85 m",
+      "value": "+0.97 m",
       "detail": "surge risk low",
       "level": "normal"
     },
@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-21T20:30:31Z",
+  "generated_utc": "2026-12-21T20:35:21Z",
   "overall": {
     "level": "normal",
     "headline": "All current feeds normal",
@@ -53,21 +53,21 @@
   "sites": {
     "macro": {
       "level": "normal",
-      "headline": "Monsoon -32% drier · 4-dam 71% · Pak Nam +0.85 m",
+      "headline": "Monsoon -32% drier · 4-dam 71% · Pak Nam +0.97 m",
       "details": [
         "Bangkok-zone net teleconnection anomaly -31.9%",
         "MJO phase 3 (amp 1.16)",
         "Nino 3.4 +3.20 C",
         "Chao Phraya 4-dam storage 71.0%",
         "Near full (95%+): srinagarind",
-        "Pak Nam tide +0.850 m MSL, surge risk LOW"
+        "Pak Nam tide +0.970 m MSL, surge risk LOW"
       ],
       "ok": true,
-      "updated_utc": "2026-12-21T20:00:47Z",
+      "updated_utc": "2026-12-21T20:30:39Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "tide_msl": 0.85,
+        "tide_msl": 0.97,
         "surge_risk": "LOW"
       },
       "level_since_utc": "2026-12-21T07:05:21Z"
@@ -97,7 +97,7 @@
         "Outlying rain data is stale"
       ],
       "ok": true,
-      "updated_utc": "2026-12-21T20:25:00Z",
+      "updated_utc": "2026-12-21T20:30:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -125,15 +125,15 @@
     },
     "hydro": {
       "level": "normal",
-      "headline": "klong nodes normal · Pak Nam +0.85 m",
+      "headline": "klong nodes normal · Pak Nam +0.97 m",
       "details": [
         "15 of 15 klong nodes found, 0 offline",
-        "Pak Nam +0.850 m MSL, surge risk LOW",
+        "Pak Nam +0.970 m MSL, surge risk LOW",
         "Dams near full (95%+): srinagarind",
         "C.2 Nakhon Sawan 17.80 m MSL, flow 450 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-21T20:30:00Z",
+      "updated_utc": "2026-12-21T20:30:39Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
