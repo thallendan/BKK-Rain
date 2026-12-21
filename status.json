@@ -21,7 +21,7 @@
       "id": "tide",
       "site": "macro",
       "label": "Pak Nam tide",
-      "value": "+1.02 m",
+      "value": "+1.04 m",
       "detail": "surge risk moderate",
       "level": "watch"
     },
@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-21T05:10:23Z",
+  "generated_utc": "2026-12-21T05:15:34Z",
   "overall": {
     "level": "warning",
     "headline": "Warning: significant conditions",
@@ -53,21 +53,21 @@
   "sites": {
     "macro": {
       "level": "watch",
-      "headline": "Monsoon -32% drier · 4-dam 71% · Pak Nam +1.02 m",
+      "headline": "Monsoon -32% drier · 4-dam 71% · Pak Nam +1.04 m",
       "details": [
         "Bangkok-zone net teleconnection anomaly -31.9%",
         "MJO phase 3 (amp 1.16)",
         "Nino 3.4 +3.20 C",
         "Chao Phraya 4-dam storage 71.0%",
         "Near full (95%+): srinagarind",
-        "Pak Nam tide +1.020 m MSL, surge risk MODERATE"
+        "Pak Nam tide +1.040 m MSL, surge risk MODERATE"
       ],
       "ok": true,
-      "updated_utc": "2026-12-21T05:00:40Z",
+      "updated_utc": "2026-12-21T05:14:05Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "tide_msl": 1.02,
+        "tide_msl": 1.04,
         "surge_risk": "MODERATE"
       },
       "level_since_utc": "2026-12-21T05:05:21Z"
@@ -94,10 +94,10 @@
       "details": [
         "123 of 127 gauges fresh",
         "Heaviest 1 h: 0.0 mm; heaviest 24 h: 2.0 mm",
-        "Outlying rain: 3 of 468 stations wet, 1 heavy"
+        "Outlying rain: 3 of 466 stations wet, 1 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-21T05:05:00Z",
+      "updated_utc": "2026-12-21T05:10:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -125,16 +125,16 @@
     },
     "hydro": {
       "level": "warning",
-      "headline": "0 critical · 1 warning (Khlong Bang Phrom, Thanon Kanchanaphisek) · Pak Nam +1.02 m",
+      "headline": "0 critical · 1 warning (Khlong Bang Phrom, Thanon Kanchanaphisek) · Pak Nam +1.04 m",
       "details": [
         "Warning: Khlong Bang Phrom, Thanon Kanchanaphisek at 0.60 m (warning 0.6, critical 0.7)",
         "15 of 15 klong nodes found, 0 offline",
-        "Pak Nam +1.020 m MSL, surge risk MODERATE",
+        "Pak Nam +1.040 m MSL, surge risk MODERATE",
         "Dams near full (95%+): srinagarind",
-        "C.2 Nakhon Sawan 17.82 m MSL, flow 454 m3/s"
+        "C.2 Nakhon Sawan 17.83 m MSL, flow 456 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-21T05:04:17Z",
+      "updated_utc": "2026-12-21T05:14:05Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
