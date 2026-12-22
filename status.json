@@ -44,11 +44,13 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-22T14:15:26Z",
+  "generated_utc": "2026-12-22T14:20:33Z",
   "overall": {
     "level": "warning",
-    "headline": "Warning: significant conditions",
-    "not_current": []
+    "headline": "Warning: significant conditions (1 feed stale or unavailable)",
+    "not_current": [
+      "klongs"
+    ]
   },
   "sites": {
     "macro": {
@@ -97,7 +99,7 @@
         "Outlying rain: 0 of 463 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-22T14:05:00Z",
+      "updated_utc": "2026-12-22T14:10:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -150,7 +152,7 @@
       "ok": true,
       "updated_utc": "2026-12-22T13:35:00Z",
       "max_age_min": 45,
-      "stale": false,
+      "stale": true,
       "metrics": {
         "critical": 0,
         "warning": 0,
