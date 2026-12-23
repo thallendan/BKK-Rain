@@ -21,7 +21,7 @@
       "id": "tide",
       "site": "macro",
       "label": "Pak Nam tide",
-      "value": "+1.08 m",
+      "value": "+1.03 m",
       "detail": "surge risk moderate",
       "level": "watch"
     },
@@ -37,14 +37,14 @@
       "id": "roads",
       "site": null,
       "label": "Flooded road sensors (BMA)",
-      "value": "1",
-      "detail": "worst: Thanon Ratchawithi, in front of Suan Dusit University, 2.6",
-      "level": "watch",
-      "updated_utc": "2026-12-23T07:00:00Z",
+      "value": "0",
+      "detail": "of 240 active sensors",
+      "level": "normal",
+      "updated_utc": "2026-12-23T08:00:00Z",
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-23T08:00:32Z",
+  "generated_utc": "2026-12-23T08:05:20Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions",
@@ -53,34 +53,34 @@
   "sites": {
     "macro": {
       "level": "watch",
-      "headline": "Monsoon -45% drier · 4-dam 70% · Pak Nam +1.08 m",
+      "headline": "Monsoon -45% drier · 4-dam 70% · Pak Nam +1.03 m",
       "details": [
         "Bangkok-zone net teleconnection anomaly -45.4%",
         "MJO phase 2 (amp 0.41)",
         "Nino 3.4 +3.20 C",
         "Chao Phraya 4-dam storage 70.5%",
         "Near full (95%+): srinagarind",
-        "Pak Nam tide +1.080 m MSL, surge risk MODERATE"
+        "Pak Nam tide +1.030 m MSL, surge risk MODERATE"
       ],
       "ok": true,
-      "updated_utc": "2026-12-23T07:30:49Z",
+      "updated_utc": "2026-12-23T08:00:42Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "tide_msl": 1.08,
+        "tide_msl": 1.03,
         "surge_risk": "MODERATE"
       },
       "level_since_utc": "2026-12-23T02:05:21Z"
     },
     "monsoon": {
       "level": "normal",
-      "headline": "NE 4.0 m/s · 0 mm next 24 h · no cyclone",
+      "headline": "NE 4.2 m/s · 0 mm next 24 h · no cyclone",
       "details": [
-        "Regime NE, 850 hPa wind 4.0 m/s",
+        "Regime NE, 850 hPa wind 4.2 m/s",
         "Model rain for Bangkok, next 24 h: 0 mm"
       ],
       "ok": true,
-      "updated_utc": "2026-12-23T07:00:29Z",
+      "updated_utc": "2026-12-23T08:00:28Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -97,7 +97,7 @@
         "Outlying rain: 2 of 466 stations wet, 1 heavy, rain approaching"
       ],
       "ok": true,
-      "updated_utc": "2026-12-23T07:55:00Z",
+      "updated_utc": "2026-12-23T08:00:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -108,34 +108,32 @@
       "level_since_utc": "2026-12-23T07:45:24Z"
     },
     "roads": {
-      "level": "watch",
-      "headline": "1 sensor report water · 240 of 252 sensors active",
+      "level": "normal",
+      "headline": "No flooding reported · 240 of 252 sensors active",
       "details": [
-        "Deepest: Thanon Ratchawithi, in front of Suan Dusit University (Dusit), 2.6",
-        "Districts: Dusit",
         "Depth as reported by BMA (probably cm)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-23T07:00:00Z",
+      "updated_utc": "2026-12-23T08:00:00Z",
       "max_age_min": 100,
       "stale": false,
       "metrics": {
-        "flooded": 1,
+        "flooded": 0,
         "active": 240
       },
-      "level_since_utc": "2026-12-23T06:05:28Z"
+      "level_since_utc": "2026-12-23T08:05:20Z"
     },
     "hydro": {
       "level": "watch",
-      "headline": "klong nodes normal · Pak Nam +1.08 m",
+      "headline": "klong nodes normal · Pak Nam +1.03 m",
       "details": [
         "15 of 15 klong nodes found, 0 offline",
-        "Pak Nam +1.080 m MSL, surge risk MODERATE",
+        "Pak Nam +1.030 m MSL, surge risk MODERATE",
         "Dams near full (95%+): srinagarind",
         "C.2 Nakhon Sawan 17.65 m MSL, flow 417 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-23T07:35:00Z",
+      "updated_utc": "2026-12-23T08:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
