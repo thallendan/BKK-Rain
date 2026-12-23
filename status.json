@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-23T08:30:29Z",
+  "generated_utc": "2026-12-23T08:35:22Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions (1 feed stale or unavailable)",
@@ -65,7 +65,7 @@
         "Pak Nam tide +1.030 m MSL, surge risk MODERATE"
       ],
       "ok": true,
-      "updated_utc": "2026-12-23T08:00:42Z",
+      "updated_utc": "2026-12-23T08:30:41Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -99,7 +99,7 @@
         "Outlying rain data is stale"
       ],
       "ok": true,
-      "updated_utc": "2026-12-23T08:25:00Z",
+      "updated_utc": "2026-12-23T08:30:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -135,7 +135,7 @@
         "C.2 Nakhon Sawan 17.65 m MSL, flow 417 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-23T08:04:17Z",
+      "updated_utc": "2026-12-23T08:30:41Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
