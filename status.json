@@ -40,11 +40,11 @@
       "value": "1",
       "detail": "worst: Thanon Ratchawithi, in front of Suan Dusit University, 2.7",
       "level": "watch",
-      "updated_utc": "2026-12-24T05:00:00Z",
+      "updated_utc": "2026-12-24T06:00:00Z",
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-24T06:05:21Z",
+  "generated_utc": "2026-12-24T06:10:30Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions",
@@ -97,7 +97,7 @@
         "Outlying rain: 4 of 471 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-24T06:00:00Z",
+      "updated_utc": "2026-12-24T06:05:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -109,19 +109,19 @@
     },
     "roads": {
       "level": "watch",
-      "headline": "1 sensor report water · 239 of 250 sensors active",
+      "headline": "1 sensor report water · 240 of 250 sensors active",
       "details": [
         "Deepest: Thanon Ratchawithi, in front of Suan Dusit University (Dusit), 2.7",
         "Districts: Dusit",
         "Depth as reported by BMA (probably cm)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-24T05:00:00Z",
+      "updated_utc": "2026-12-24T06:00:00Z",
       "max_age_min": 100,
       "stale": false,
       "metrics": {
         "flooded": 1,
-        "active": 239
+        "active": 240
       },
       "level_since_utc": "2026-12-24T05:05:19Z"
     },
@@ -135,7 +135,7 @@
         "C.2 Nakhon Sawan 17.60 m MSL, flow 407 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-24T06:00:44Z",
+      "updated_utc": "2026-12-24T06:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
