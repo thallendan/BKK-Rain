@@ -40,11 +40,11 @@
       "value": "0",
       "detail": "of 243 active sensors",
       "level": "normal",
-      "updated_utc": "2026-12-25T10:00:00Z",
+      "updated_utc": "2026-12-25T11:00:00Z",
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-25T11:05:20Z",
+  "generated_utc": "2026-12-25T11:10:24Z",
   "overall": {
     "level": "normal",
     "headline": "All current feeds normal",
@@ -97,7 +97,7 @@
         "Outlying rain: 3 of 458 stations wet, 1 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-25T11:00:00Z",
+      "updated_utc": "2026-12-25T11:05:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -114,7 +114,7 @@
         "Depth as reported by BMA (probably cm)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-25T10:00:00Z",
+      "updated_utc": "2026-12-25T11:00:00Z",
       "max_age_min": 100,
       "stale": false,
       "metrics": {
@@ -133,7 +133,7 @@
         "C.2 Nakhon Sawan 17.50 m MSL, flow 385 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-25T11:00:43Z",
+      "updated_utc": "2026-12-25T11:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
