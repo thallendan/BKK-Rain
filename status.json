@@ -21,9 +21,9 @@
       "id": "tide",
       "site": "macro",
       "label": "Pak Nam tide",
-      "value": "+1.51 m",
-      "detail": "surge risk high",
-      "level": "warning"
+      "value": "+1.41 m",
+      "detail": "surge risk moderate",
+      "level": "watch"
     },
     {
       "id": "klongs",
@@ -44,33 +44,33 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-25T04:30:26Z",
+  "generated_utc": "2026-12-25T04:35:21Z",
   "overall": {
-    "level": "warning",
-    "headline": "Warning: significant conditions",
+    "level": "watch",
+    "headline": "Watch: elevated conditions",
     "not_current": []
   },
   "sites": {
     "macro": {
-      "level": "warning",
-      "headline": "Monsoon -39% drier · 4-dam 70% · Pak Nam +1.51 m",
+      "level": "watch",
+      "headline": "Monsoon -39% drier · 4-dam 70% · Pak Nam +1.41 m",
       "details": [
         "Bangkok-zone net teleconnection anomaly -39.0%",
         "MJO phase 3 (amp 0.40)",
         "Nino 3.4 +3.20 C",
         "Chao Phraya 4-dam storage 70.1%",
         "Near full (95%+): srinagarind",
-        "Pak Nam tide +1.510 m MSL, surge risk HIGH"
+        "Pak Nam tide +1.410 m MSL, surge risk MODERATE"
       ],
       "ok": true,
-      "updated_utc": "2026-12-25T04:00:47Z",
+      "updated_utc": "2026-12-25T04:30:37Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "tide_msl": 1.51,
-        "surge_risk": "HIGH"
+        "tide_msl": 1.41,
+        "surge_risk": "MODERATE"
       },
-      "level_since_utc": "2026-12-25T02:35:36Z"
+      "level_since_utc": "2026-12-25T04:35:21Z"
     },
     "monsoon": {
       "level": "normal",
@@ -97,7 +97,7 @@
         "Outlying rain data is stale"
       ],
       "ok": true,
-      "updated_utc": "2026-12-25T04:25:00Z",
+      "updated_utc": "2026-12-25T04:30:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -124,11 +124,11 @@
       "level_since_utc": "2026-12-24T10:05:23Z"
     },
     "hydro": {
-      "level": "warning",
-      "headline": "klong nodes normal · Pak Nam +1.51 m",
+      "level": "watch",
+      "headline": "klong nodes normal · Pak Nam +1.41 m",
       "details": [
         "15 of 15 klong nodes found, 0 offline",
-        "Pak Nam +1.510 m MSL, surge risk HIGH",
+        "Pak Nam +1.410 m MSL, surge risk MODERATE",
         "Dams near full (95%+): srinagarind",
         "C.2 Nakhon Sawan 17.57 m MSL, flow 400 m3/s"
       ],
@@ -137,7 +137,7 @@
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
-      "level_since_utc": "2026-12-25T02:35:36Z"
+      "level_since_utc": "2026-12-25T04:35:21Z"
     },
     "klongs": {
       "level": "normal",
