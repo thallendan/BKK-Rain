@@ -40,15 +40,17 @@
       "value": "1",
       "detail": "worst: Thanon Suan Phlu, Suan Phlu Market, 6.9",
       "level": "watch",
-      "updated_utc": "2026-12-27T12:00:00Z",
+      "updated_utc": "2026-12-27T13:00:00Z",
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-27T13:00:33Z",
+  "generated_utc": "2026-12-27T13:05:20Z",
   "overall": {
     "level": "warning",
-    "headline": "Warning: significant conditions",
-    "not_current": []
+    "headline": "Warning: significant conditions (1 feed stale or unavailable)",
+    "not_current": [
+      "klongs"
+    ]
   },
   "sites": {
     "macro": {
@@ -63,7 +65,7 @@
         "Pak Nam tide +0.910 m MSL, surge risk LOW"
       ],
       "ok": true,
-      "updated_utc": "2026-12-27T12:59:49Z",
+      "updated_utc": "2026-12-27T13:00:44Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -74,13 +76,13 @@
     },
     "monsoon": {
       "level": "normal",
-      "headline": "NE 7.2 m/s · 0 mm next 24 h · no cyclone",
+      "headline": "NE 6.8 m/s · 0 mm next 24 h · no cyclone",
       "details": [
-        "Regime NE, 850 hPa wind 7.2 m/s",
+        "Regime NE, 850 hPa wind 6.8 m/s",
         "Model rain for Bangkok, next 24 h: 0 mm"
       ],
       "ok": true,
-      "updated_utc": "2026-12-27T12:00:30Z",
+      "updated_utc": "2026-12-27T13:00:28Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -97,7 +99,7 @@
         "Outlying rain: 0 of 463 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-27T12:55:00Z",
+      "updated_utc": "2026-12-27T13:00:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -116,7 +118,7 @@
         "Depth as reported by BMA (probably cm)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-27T12:00:00Z",
+      "updated_utc": "2026-12-27T13:00:00Z",
       "max_age_min": 100,
       "stale": false,
       "metrics": {
@@ -136,7 +138,7 @@
         "C.2 Nakhon Sawan 17.63 m MSL, flow 413 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-27T12:59:49Z",
+      "updated_utc": "2026-12-27T13:04:18Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
@@ -152,7 +154,7 @@
       "ok": true,
       "updated_utc": "2026-12-27T12:20:00Z",
       "max_age_min": 45,
-      "stale": false,
+      "stale": true,
       "metrics": {
         "critical": 0,
         "warning": 0,
