@@ -38,13 +38,13 @@
       "site": null,
       "label": "Flooded road sensors (BMA)",
       "value": "1",
-      "detail": "worst: Thanon Suan Phlu, Suan Phlu Market, 7.9",
+      "detail": "worst: Thanon Suan Phlu, Suan Phlu Market, 7.4",
       "level": "watch",
-      "updated_utc": "2026-12-27T14:00:00Z",
+      "updated_utc": "2026-12-27T15:00:00Z",
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-27T15:05:19Z",
+  "generated_utc": "2026-12-27T15:10:24Z",
   "overall": {
     "level": "warning",
     "headline": "Warning: significant conditions",
@@ -97,7 +97,7 @@
         "Outlying rain: 0 of 467 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-27T15:00:00Z",
+      "updated_utc": "2026-12-27T15:05:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -111,12 +111,12 @@
       "level": "watch",
       "headline": "1 sensor report water · 241 of 252 sensors active",
       "details": [
-        "Deepest: Thanon Suan Phlu, Suan Phlu Market (Sathon), 7.9",
+        "Deepest: Thanon Suan Phlu, Suan Phlu Market (Sathon), 7.4",
         "Districts: Sathon",
         "Depth as reported by BMA (probably cm)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-27T14:00:00Z",
+      "updated_utc": "2026-12-27T15:00:00Z",
       "max_age_min": 100,
       "stale": false,
       "metrics": {
@@ -136,7 +136,7 @@
         "C.2 Nakhon Sawan 17.63 m MSL, flow 413 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-27T15:00:42Z",
+      "updated_utc": "2026-12-27T15:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
