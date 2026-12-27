@@ -21,7 +21,7 @@
       "id": "tide",
       "site": "macro",
       "label": "Pak Nam tide",
-      "value": "-1.20 m",
+      "value": "-1.25 m",
       "detail": "surge risk low",
       "level": "normal"
     },
@@ -44,32 +44,30 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-27T19:30:26Z",
+  "generated_utc": "2026-12-27T19:35:26Z",
   "overall": {
     "level": "warning",
-    "headline": "Warning: significant conditions (1 feed stale or unavailable)",
-    "not_current": [
-      "klongs"
-    ]
+    "headline": "Warning: significant conditions",
+    "not_current": []
   },
   "sites": {
     "macro": {
       "level": "normal",
-      "headline": "Monsoon -38% drier · 4-dam 70% · Pak Nam -1.20 m",
+      "headline": "Monsoon -38% drier · 4-dam 70% · Pak Nam -1.25 m",
       "details": [
         "Bangkok-zone net teleconnection anomaly -38.1%",
         "MJO phase 4 (amp 0.49)",
         "Nino 3.4 +3.20 C",
         "Chao Phraya 4-dam storage 69.7%",
         "Near full (95%+): srinagarind",
-        "Pak Nam tide -1.200 m MSL, surge risk LOW"
+        "Pak Nam tide -1.250 m MSL, surge risk LOW"
       ],
       "ok": true,
-      "updated_utc": "2026-12-27T19:00:45Z",
+      "updated_utc": "2026-12-27T19:30:38Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "tide_msl": -1.2,
+        "tide_msl": -1.25,
         "surge_risk": "LOW"
       },
       "level_since_utc": "2026-12-27T13:00:33Z"
@@ -99,7 +97,7 @@
         "Outlying rain data is stale"
       ],
       "ok": true,
-      "updated_utc": "2026-12-27T19:25:00Z",
+      "updated_utc": "2026-12-27T19:30:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -129,16 +127,16 @@
     },
     "hydro": {
       "level": "warning",
-      "headline": "0 critical · 1 warning (Khlong Bang Phrom, Thanon Kanchanaphisek) · Pak Nam -1.20 m",
+      "headline": "0 critical · 1 warning (Khlong Bang Phrom, Thanon Kanchanaphisek) · Pak Nam -1.25 m",
       "details": [
-        "Warning: Khlong Bang Phrom, Thanon Kanchanaphisek at 0.62 m (warning 0.6, critical 0.7)",
+        "Warning: Khlong Bang Phrom, Thanon Kanchanaphisek at 0.61 m (warning 0.6, critical 0.7)",
         "15 of 15 klong nodes found, 0 offline",
-        "Pak Nam -1.200 m MSL, surge risk LOW",
+        "Pak Nam -1.250 m MSL, surge risk LOW",
         "Dams near full (95%+): srinagarind",
         "C.2 Nakhon Sawan 17.63 m MSL, flow 413 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-27T19:04:17Z",
+      "updated_utc": "2026-12-27T19:30:38Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
@@ -152,9 +150,9 @@
         "0 level sensors reporting offline (-99)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-27T18:35:00Z",
+      "updated_utc": "2026-12-27T19:35:00Z",
       "max_age_min": 45,
-      "stale": true,
+      "stale": false,
       "metrics": {
         "critical": 0,
         "warning": 0,
