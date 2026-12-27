@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-27T13:20:32Z",
+  "generated_utc": "2026-12-27T13:25:22Z",
   "overall": {
     "level": "warning",
     "headline": "Warning: significant conditions (1 feed stale or unavailable)",
@@ -82,7 +82,7 @@
         "Model rain for Bangkok, next 24 h: 0 mm"
       ],
       "ok": true,
-      "updated_utc": "2026-12-27T13:00:28Z",
+      "updated_utc": "2026-12-27T13:21:51Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
