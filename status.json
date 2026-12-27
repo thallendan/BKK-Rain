@@ -21,7 +21,7 @@
       "id": "tide",
       "site": "macro",
       "label": "Pak Nam tide",
-      "value": "-1.25 m",
+      "value": "-1.22 m",
       "detail": "surge risk low",
       "level": "normal"
     },
@@ -38,13 +38,13 @@
       "site": null,
       "label": "Flooded road sensors (BMA)",
       "value": "1",
-      "detail": "worst: Thanon Suan Phlu, Suan Phlu Market, 6.7",
+      "detail": "worst: Thanon Suan Phlu, Suan Phlu Market, 7.5",
       "level": "watch",
-      "updated_utc": "2026-12-27T19:00:00Z",
+      "updated_utc": "2026-12-27T20:00:00Z",
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-27T20:00:34Z",
+  "generated_utc": "2026-12-27T20:05:21Z",
   "overall": {
     "level": "warning",
     "headline": "Warning: significant conditions",
@@ -53,21 +53,21 @@
   "sites": {
     "macro": {
       "level": "normal",
-      "headline": "Monsoon -38% drier · 4-dam 70% · Pak Nam -1.25 m",
+      "headline": "Monsoon -38% drier · 4-dam 70% · Pak Nam -1.22 m",
       "details": [
         "Bangkok-zone net teleconnection anomaly -38.1%",
         "MJO phase 4 (amp 0.49)",
         "Nino 3.4 +3.20 C",
         "Chao Phraya 4-dam storage 69.7%",
         "Near full (95%+): srinagarind",
-        "Pak Nam tide -1.250 m MSL, surge risk LOW"
+        "Pak Nam tide -1.220 m MSL, surge risk LOW"
       ],
       "ok": true,
-      "updated_utc": "2026-12-27T19:30:38Z",
+      "updated_utc": "2026-12-27T20:00:42Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "tide_msl": -1.25,
+        "tide_msl": -1.22,
         "surge_risk": "LOW"
       },
       "level_since_utc": "2026-12-27T13:00:33Z"
@@ -97,7 +97,7 @@
         "Outlying rain: 0 of 460 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-27T19:55:00Z",
+      "updated_utc": "2026-12-27T20:00:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -111,12 +111,12 @@
       "level": "watch",
       "headline": "1 sensor report water · 241 of 252 sensors active",
       "details": [
-        "Deepest: Thanon Suan Phlu, Suan Phlu Market (Sathon), 6.7",
+        "Deepest: Thanon Suan Phlu, Suan Phlu Market (Sathon), 7.5",
         "Districts: Sathon",
         "Depth as reported by BMA (probably cm)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-27T19:00:00Z",
+      "updated_utc": "2026-12-27T20:00:00Z",
       "max_age_min": 100,
       "stale": false,
       "metrics": {
@@ -127,16 +127,16 @@
     },
     "hydro": {
       "level": "warning",
-      "headline": "0 critical · 1 warning (Khlong Bang Phrom, Thanon Kanchanaphisek) · Pak Nam -1.25 m",
+      "headline": "0 critical · 1 warning (Khlong Bang Phrom, Thanon Kanchanaphisek) · Pak Nam -1.22 m",
       "details": [
         "Warning: Khlong Bang Phrom, Thanon Kanchanaphisek at 0.61 m (warning 0.6, critical 0.7)",
         "15 of 15 klong nodes found, 0 offline",
-        "Pak Nam -1.250 m MSL, surge risk LOW",
+        "Pak Nam -1.220 m MSL, surge risk LOW",
         "Dams near full (95%+): srinagarind",
         "C.2 Nakhon Sawan 17.63 m MSL, flow 413 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-27T19:30:38Z",
+      "updated_utc": "2026-12-27T20:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
