@@ -40,15 +40,17 @@
       "value": "0",
       "detail": "of 241 active sensors",
       "level": "normal",
-      "updated_utc": "2026-12-28T11:00:00Z",
+      "updated_utc": "2026-12-28T12:00:00Z",
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-28T12:00:35Z",
+  "generated_utc": "2026-12-28T12:05:22Z",
   "overall": {
     "level": "watch",
-    "headline": "Watch: elevated conditions",
-    "not_current": []
+    "headline": "Watch: elevated conditions (1 feed stale or unavailable)",
+    "not_current": [
+      "klongs"
+    ]
   },
   "sites": {
     "macro": {
@@ -63,7 +65,7 @@
         "Pak Nam tide +1.080 m MSL, surge risk MODERATE"
       ],
       "ok": true,
-      "updated_utc": "2026-12-28T11:30:43Z",
+      "updated_utc": "2026-12-28T12:00:48Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -74,13 +76,13 @@
     },
     "monsoon": {
       "level": "normal",
-      "headline": "E 4.2 m/s · 0 mm next 24 h · no cyclone",
+      "headline": "E 4.4 m/s · 0 mm next 24 h · no cyclone",
       "details": [
-        "Regime E, 850 hPa wind 4.2 m/s",
+        "Regime E, 850 hPa wind 4.4 m/s",
         "Model rain for Bangkok, next 24 h: 0 mm"
       ],
       "ok": true,
-      "updated_utc": "2026-12-28T11:35:25Z",
+      "updated_utc": "2026-12-28T12:00:52Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -97,7 +99,7 @@
         "Outlying rain: 0 of 468 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-28T11:55:00Z",
+      "updated_utc": "2026-12-28T12:00:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -114,7 +116,7 @@
         "Depth as reported by BMA (probably cm)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-28T11:00:00Z",
+      "updated_utc": "2026-12-28T12:00:00Z",
       "max_age_min": 100,
       "stale": false,
       "metrics": {
@@ -133,7 +135,7 @@
         "C.2 Nakhon Sawan 17.50 m MSL, flow 385 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-28T11:30:43Z",
+      "updated_utc": "2026-12-28T12:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
@@ -149,7 +151,7 @@
       "ok": true,
       "updated_utc": "2026-12-28T11:20:00Z",
       "max_age_min": 45,
-      "stale": false,
+      "stale": true,
       "metrics": {
         "critical": 0,
         "warning": 0,
