@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "0 mm/h",
-      "detail": "0 of 125 gauges wet",
+      "detail": "0 of 124 gauges wet",
       "level": "normal"
     },
     {
@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-28T01:05:28Z",
+  "generated_utc": "2026-12-28T01:10:25Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions",
@@ -80,7 +80,7 @@
         "Model rain for Bangkok, next 24 h: 0 mm"
       ],
       "ok": true,
-      "updated_utc": "2026-12-28T01:00:35Z",
+      "updated_utc": "2026-12-28T01:08:02Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -90,20 +90,20 @@
     },
     "gauges": {
       "level": "normal",
-      "headline": "0 of 125 gauges wet",
+      "headline": "0 of 124 gauges wet",
       "details": [
-        "125 of 130 gauges fresh",
+        "124 of 130 gauges fresh",
         "Heaviest 1 h: 0.0 mm; heaviest 24 h: 0.0 mm",
         "Outlying rain: 0 of 432 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-28T01:00:00Z",
+      "updated_utc": "2026-12-28T01:05:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
         "max_1h": 0.0,
         "wet": 0,
-        "fresh": 125
+        "fresh": 124
       },
       "level_since_utc": "2026-12-26T08:30:41Z"
     },
