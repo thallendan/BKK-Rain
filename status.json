@@ -37,14 +37,14 @@
       "id": "roads",
       "site": null,
       "label": "Flooded road sensors (BMA)",
-      "value": "1",
-      "detail": "worst: Thanon Suan Phlu, Suan Phlu Market, 3.6",
-      "level": "watch",
-      "updated_utc": "2026-12-28T05:00:00Z",
+      "value": "0",
+      "detail": "of 241 active sensors",
+      "level": "normal",
+      "updated_utc": "2026-12-28T06:00:00Z",
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-28T06:00:34Z",
+  "generated_utc": "2026-12-28T06:05:23Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions",
@@ -63,7 +63,7 @@
         "Pak Nam tide +1.200 m MSL, surge risk MODERATE"
       ],
       "ok": true,
-      "updated_utc": "2026-12-28T05:57:03Z",
+      "updated_utc": "2026-12-28T06:00:48Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -74,13 +74,13 @@
     },
     "monsoon": {
       "level": "normal",
-      "headline": "E 4.7 m/s · 0 mm next 24 h · no cyclone",
+      "headline": "E 4.6 m/s · 0 mm next 24 h · no cyclone",
       "details": [
-        "Regime E, 850 hPa wind 4.7 m/s",
+        "Regime E, 850 hPa wind 4.6 m/s",
         "Model rain for Bangkok, next 24 h: 0 mm"
       ],
       "ok": true,
-      "updated_utc": "2026-12-28T05:00:29Z",
+      "updated_utc": "2026-12-28T06:00:31Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -108,22 +108,20 @@
       "level_since_utc": "2026-12-26T08:30:41Z"
     },
     "roads": {
-      "level": "watch",
-      "headline": "1 sensor report water · 241 of 252 sensors active",
+      "level": "normal",
+      "headline": "No flooding reported · 241 of 252 sensors active",
       "details": [
-        "Deepest: Thanon Suan Phlu, Suan Phlu Market (Sathon), 3.6",
-        "Districts: Sathon",
         "Depth as reported by BMA (probably cm)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-28T05:00:00Z",
+      "updated_utc": "2026-12-28T06:00:00Z",
       "max_age_min": 100,
       "stale": false,
       "metrics": {
-        "flooded": 1,
+        "flooded": 0,
         "active": 241
       },
-      "level_since_utc": "2026-12-27T00:05:24Z"
+      "level_since_utc": "2026-12-28T06:05:23Z"
     },
     "hydro": {
       "level": "watch",
@@ -135,7 +133,7 @@
         "C.2 Nakhon Sawan 17.56 m MSL, flow 398 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-28T05:57:03Z",
+      "updated_utc": "2026-12-28T06:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
