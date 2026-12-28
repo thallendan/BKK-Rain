@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-28T07:55:20Z",
+  "generated_utc": "2026-12-28T08:00:37Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions",
@@ -97,7 +97,7 @@
         "Outlying rain: 3 of 468 stations wet, 0 heavy, rain approaching"
       ],
       "ok": true,
-      "updated_utc": "2026-12-28T07:50:00Z",
+      "updated_utc": "2026-12-28T07:55:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
