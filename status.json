@@ -6,7 +6,7 @@
       "site": "gauges",
       "label": "Rain now (heaviest, 1 h)",
       "value": "0 mm/h",
-      "detail": "0 of 126 gauges wet",
+      "detail": "0 of 125 gauges wet",
       "level": "normal"
     },
     {
@@ -40,11 +40,11 @@
       "value": "0",
       "detail": "of 241 active sensors",
       "level": "normal",
-      "updated_utc": "2026-12-28T07:00:00Z",
+      "updated_utc": "2026-12-28T08:00:00Z",
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-28T08:05:35Z",
+  "generated_utc": "2026-12-28T08:10:23Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions",
@@ -90,20 +90,20 @@
     },
     "gauges": {
       "level": "watch",
-      "headline": "0 of 126 gauges wet · rain approaching",
+      "headline": "0 of 125 gauges wet · rain approaching",
       "details": [
-        "126 of 130 gauges fresh",
+        "125 of 130 gauges fresh",
         "Heaviest 1 h: 0.0 mm; heaviest 24 h: 0.0 mm",
         "Outlying rain: 3 of 468 stations wet, 0 heavy, rain approaching"
       ],
       "ok": true,
-      "updated_utc": "2026-12-28T08:00:00Z",
+      "updated_utc": "2026-12-28T08:05:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
         "max_1h": 0.0,
         "wet": 0,
-        "fresh": 126
+        "fresh": 125
       },
       "level_since_utc": "2026-12-28T07:45:30Z"
     },
@@ -114,7 +114,7 @@
         "Depth as reported by BMA (probably cm)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-28T07:00:00Z",
+      "updated_utc": "2026-12-28T08:00:00Z",
       "max_age_min": 100,
       "stale": false,
       "metrics": {
@@ -133,7 +133,7 @@
         "C.2 Nakhon Sawan 17.56 m MSL, flow 398 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-28T08:00:43Z",
+      "updated_utc": "2026-12-28T08:04:17Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
