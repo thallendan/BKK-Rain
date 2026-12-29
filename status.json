@@ -44,11 +44,13 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-29T12:01:26Z",
+  "generated_utc": "2026-12-29T12:05:22Z",
   "overall": {
     "level": "warning",
-    "headline": "Warning: significant conditions",
-    "not_current": []
+    "headline": "Warning: significant conditions (1 feed stale or unavailable)",
+    "not_current": [
+      "klongs"
+    ]
   },
   "sites": {
     "macro": {
@@ -74,13 +76,13 @@
     },
     "monsoon": {
       "level": "normal",
-      "headline": "E 3.9 m/s · 0 mm next 24 h · no cyclone",
+      "headline": "NE 3.4 m/s · 0 mm next 24 h · no cyclone",
       "details": [
-        "Regime E, 850 hPa wind 3.9 m/s",
+        "Regime NE, 850 hPa wind 3.4 m/s",
         "Model rain for Bangkok, next 24 h: 0 mm"
       ],
       "ok": true,
-      "updated_utc": "2026-12-29T11:00:34Z",
+      "updated_utc": "2026-12-29T12:00:33Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -150,7 +152,7 @@
       "ok": true,
       "updated_utc": "2026-12-29T11:20:00Z",
       "max_age_min": 45,
-      "stale": false,
+      "stale": true,
       "metrics": {
         "critical": 0,
         "warning": 0,
