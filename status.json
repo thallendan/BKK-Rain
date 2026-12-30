@@ -44,13 +44,11 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-30T09:15:25Z",
+  "generated_utc": "2026-12-30T09:25:22Z",
   "overall": {
-    "level": "normal",
-    "headline": "All current feeds normal (1 feed stale or unavailable)",
-    "not_current": [
-      "klongs"
-    ]
+    "level": "critical",
+    "headline": "Critical: act on local alerts",
+    "not_current": []
   },
   "sites": {
     "macro": {
@@ -99,7 +97,7 @@
         "Outlying rain: 1 of 435 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-30T09:10:00Z",
+      "updated_utc": "2026-12-30T09:20:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -135,7 +133,7 @@
         "C.2 Nakhon Sawan 17.55 m MSL, flow 396 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-30T09:04:17Z",
+      "updated_utc": "2026-12-30T09:20:00Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
@@ -145,14 +143,14 @@
       "level": "critical",
       "headline": "42 stations · 1 critical · 0 warning",
       "details": [
-        "Critical: Khlong Bang O Yai, Soi Sukhumvit 66/1 at 0.60 m (warning -0.2, critical 0.0)",
+        "Critical: Khlong Bang O Yai, Soi Sukhumvit 66/1 at 0.58 m (warning -0.2, critical 0.0)",
         "23 level sensors, 2 gates, 17 pump stations",
         "0 level sensors reporting offline (-99)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-30T08:20:00Z",
+      "updated_utc": "2026-12-30T09:20:00Z",
       "max_age_min": 45,
-      "stale": true,
+      "stale": false,
       "metrics": {
         "critical": 1,
         "warning": 0,
