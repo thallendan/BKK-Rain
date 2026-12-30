@@ -29,9 +29,9 @@
       "id": "klongs",
       "site": "klongs",
       "label": "Klong alerts (Bangna)",
-      "value": "1",
-      "detail": "1 critical, 0 warning",
-      "level": "critical"
+      "value": "0",
+      "detail": "0 critical, 0 warning",
+      "level": "normal"
     },
     {
       "id": "roads",
@@ -44,13 +44,11 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-30T11:20:27Z",
+  "generated_utc": "2026-12-30T11:25:22Z",
   "overall": {
     "level": "warning",
-    "headline": "Warning: significant conditions (1 feed stale or unavailable)",
-    "not_current": [
-      "klongs"
-    ]
+    "headline": "Warning: significant conditions",
+    "not_current": []
   },
   "sites": {
     "macro": {
@@ -99,7 +97,7 @@
         "Outlying rain: 0 of 462 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-30T11:15:00Z",
+      "updated_utc": "2026-12-30T11:20:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -136,30 +134,29 @@
         "C.2 Nakhon Sawan 17.55 m MSL, flow 396 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-30T11:04:17Z",
+      "updated_utc": "2026-12-30T11:20:00Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
       "level_since_utc": "2026-12-30T10:40:26Z"
     },
     "klongs": {
-      "level": "critical",
-      "headline": "42 stations · 1 critical · 0 warning",
+      "level": "normal",
+      "headline": "42 stations · 0 critical · 0 warning",
       "details": [
-        "Critical: Khlong Bang O Yai, Soi Sukhumvit 66/1 at 0.57 m (warning -0.2, critical 0.0)",
         "23 level sensors, 2 gates, 17 pump stations",
         "0 level sensors reporting offline (-99)"
       ],
       "ok": true,
-      "updated_utc": "2026-12-30T10:20:00Z",
+      "updated_utc": "2026-12-30T11:20:00Z",
       "max_age_min": 45,
-      "stale": true,
+      "stale": false,
       "metrics": {
-        "critical": 1,
+        "critical": 0,
         "warning": 0,
         "stations": 42
       },
-      "level_since_utc": "2026-12-30T08:25:24Z"
+      "level_since_utc": "2026-12-30T11:25:22Z"
     }
   }
 }
