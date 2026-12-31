@@ -21,7 +21,7 @@
       "id": "tide",
       "site": "macro",
       "label": "Pak Nam tide",
-      "value": "+1.23 m",
+      "value": "+1.04 m",
       "detail": "surge risk moderate",
       "level": "watch"
     },
@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2026-12-31T05:55:17Z",
+  "generated_utc": "2026-12-31T06:00:32Z",
   "overall": {
     "level": "watch",
     "headline": "Watch: elevated conditions",
@@ -53,21 +53,21 @@
   "sites": {
     "macro": {
       "level": "watch",
-      "headline": "Monsoon -47% drier · 4-dam 69% · Pak Nam +1.23 m",
+      "headline": "Monsoon -47% drier · 4-dam 69% · Pak Nam +1.04 m",
       "details": [
         "Bangkok-zone net teleconnection anomaly -46.8%",
         "MJO phase 7 (amp 0.62)",
         "Nino 3.4 +3.20 C",
         "Chao Phraya 4-dam storage 68.8%",
         "Near full (95%+): srinagarind",
-        "Pak Nam tide +1.230 m MSL, surge risk MODERATE"
+        "Pak Nam tide +1.040 m MSL, surge risk MODERATE"
       ],
       "ok": true,
-      "updated_utc": "2026-12-31T05:30:51Z",
+      "updated_utc": "2026-12-31T05:59:32Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
-        "tide_msl": 1.23,
+        "tide_msl": 1.04,
         "surge_risk": "MODERATE"
       },
       "level_since_utc": "2026-12-31T04:35:22Z"
@@ -97,7 +97,7 @@
         "Outlying rain: 1 of 457 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2026-12-31T05:50:00Z",
+      "updated_utc": "2026-12-31T05:55:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
@@ -127,15 +127,15 @@
     },
     "hydro": {
       "level": "watch",
-      "headline": "klong nodes normal · Pak Nam +1.23 m",
+      "headline": "klong nodes normal · Pak Nam +1.04 m",
       "details": [
         "15 of 15 klong nodes found, 0 offline",
-        "Pak Nam +1.230 m MSL, surge risk MODERATE",
+        "Pak Nam +1.040 m MSL, surge risk MODERATE",
         "Dams near full (95%+): srinagarind",
-        "C.2 Nakhon Sawan 17.62 m MSL, flow 411 m3/s"
+        "C.2 Nakhon Sawan 17.66 m MSL, flow 420 m3/s"
       ],
       "ok": true,
-      "updated_utc": "2026-12-31T05:30:51Z",
+      "updated_utc": "2026-12-31T05:59:32Z",
       "max_age_min": 120,
       "stale": false,
       "metrics": {},
