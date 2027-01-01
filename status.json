@@ -44,7 +44,7 @@
       "max_age_min": 100
     }
   ],
-  "generated_utc": "2027-01-01T23:40:34Z",
+  "generated_utc": "2027-01-01T23:45:22Z",
   "overall": {
     "level": "normal",
     "headline": "All current feeds normal",
@@ -80,7 +80,7 @@
         "Model rain for Bangkok, next 24 h: 0 mm"
       ],
       "ok": true,
-      "updated_utc": "2027-01-01T23:00:25Z",
+      "updated_utc": "2027-01-01T23:40:46Z",
       "max_age_min": 360,
       "stale": false,
       "metrics": {
@@ -94,10 +94,10 @@
       "details": [
         "127 of 130 gauges fresh",
         "Heaviest 1 h: 0.0 mm; heaviest 24 h: 0.0 mm",
-        "Outlying rain data is stale"
+        "Outlying rain: 0 of 457 stations wet, 0 heavy"
       ],
       "ok": true,
-      "updated_utc": "2027-01-01T23:35:00Z",
+      "updated_utc": "2027-01-01T23:40:00Z",
       "max_age_min": 20,
       "stale": false,
       "metrics": {
